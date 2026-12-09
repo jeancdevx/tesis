@@ -1,0 +1,44 @@
+# Ficha Bibliográfica: `aussel2024euclid`
+
+## 1. Metadatos y Trazabilidad Gold
+
+- **Gold ID / Record ID:** `GOLD-023` / `REC-0007`
+- **Clave BibTeX:** `aussel2024euclid`
+- **Cohorte:** `ambos`
+- **Categoría en Gold:** `articulos`
+- **Autor(es):** Aussel, B; Kruk, S; Walmsley, M; Huertas-Company, M; Castellano, M; Conselice, CJ; Veneri, MD; Sánchez, HD; Duc, PA; Knapen, JH; Kuchner, U; La Marca, A; Margalef-Bentabol, B; Marleau, FR; Stevens, G; Toba, Y; Tortora, C; Wang, L; Aghanim, N; Altieri, B; Amara, A; Andreon, S; Auricchio, N; Baldi, M; Bardelli, S; Bender, R; Bodendorf, C; Bonino, D; Branchini, E; Brescia, M; Brinchmann, J; Camera, S; Capobianco, V; Carbone, C; Carretero, J; Casas, S; Cavuoti, S; Cimatti, A; Congedo, G; Conversi, L; Copin, Y; Courbin, F; Courtois, HM; Cropper, M; Da Silva, A; Degaudenzi, H; Di Giorgio, AM; Dinis, J; Dubath, F; Dupac, X; Dusini, S; Farina, M; Farrens, S; Ferriol, S; Fotopoulou, S; Frailis, M; Franceschi, E; Franzetti, P; Fumana, M; Galeotta, S; Garilli, B; Gillis, B; Giocoli, C; Grazian, A; Grupp, F; Haugan, SVH; Holmes, W; Hook, I; Hormuth, F; Hornstrup, A; Hudelot, P; Jahnke, K; Keihänen, E; Kermiche, S; Kiessling, A; Kilbinger, M; Kubik, B; Kümmel, M; Kunz, M; Kurki-Suonio, H; Laureijs, R; Ligori, S; Lilje, PB; Lindholm, V; Lloro, I; Maiorano, E; Mansutti, O; Marggraf, O; Markovic, K; Martinet, N; Marulli, F; Massey, R; Maurogordato, S; Medinaceli, E; Mei, S; Mellier, Y; Meneghetti, M; Merlin, E; Meylan, G; Moresco, M; Moscardini, L; Munari, E; Niemi, SM; Padilla, C; Paltani, S; Pasian, F; Pedersen, K; Percival, WJ; Pettorino, V; Pires, S; Polenta, G; Poncet, M; Popa, LA; Pozzetti, L; Raison, F; Rebolo, R; Renzi, A; Rhodes, J; Riccio, G; Romelli, E; Roncarelli, M; Rossetti, E; Saglia, R; Sapone, D; Sartoris, B; Schirmer, M; Schneider, P; Secroun, A; Seidel, G; Serrano, S; Sirignano, C; Sirri, G; Stanco, L; Starck, JL; Tallada-Crespí, P; Taylor, AN; Teplitz, HI; Tereno, I; Toledo-Moreo, R; Torradeflot, F; Tutusaus, I; Valentijn, EA; Valenziano, L; Vassallo, T; Veropalumbo, A; Wang, Y; Weller, J; Zacchei, A; Zamorani, G; Zoubian, J; Zucca, E; Biviano, A; Bolzonella, M; Boucaud, A; Bozzo, E; Burigana, C; Colodro-Conde, C; Di Ferdinando, D; Farinelli, R; Graciá-Carpio, J; Mainetti, G; Marcin, S; Mauri, N; Neissner, C; Nucita, AA; Sakr, Z; Scottez, V; Tenti, M; Viel, M; Wiesmann, M; Akrami, Y; Allevato, V; Anselmi, S; Baccigalupi, C; Ballardini, M; Borgani, S; Borlaff, AS; Bretonnière, H; Bruton, S; Cabanac, R; Calabro, A; Cappi, A; Carvalho, CS; Castignani, G; Castro, T; Cañas-Herrera, G; Chambers, KC; Coupon, J; Cucciati, O; Davini, S; De Lucia, G; Desprez, G; Di Domizio, S; Dole, H; Díaz-Sánchez, A; Vigo, JAE; Escoffier, S; Ferrero, I; Finelli, F; Gabarra, L; Ganga, K; García-Bellido, J; Gaztanaga, E; George, K; Giacomini, F; Gozaliasl, G; Gregorio, A; Guinet, D; Hall, A; Hildebrandt, H; Muñoz, AJ; Kajava, JJE; Kansal, V; Karagiannis, D; Kirkpatrick, CC; Legrand, L; Loureiro, A; Macias-Perez, J; Magliocchetti, M; Maoli, R; Martinelli, M; Martins, CJAP; Matthew, S; Maturi, M; Maurin, L; Metcalf, RB; Migliaccio, M; Monaco, P; Morgante, G; Nadathur, S; Walton, NA; Peel, A; Pezzotta, A; Popa, V; Porciani, C; Potter, D; Pöntinen, M; Reimberg, P; Rocci, PF; Sánchez, AG; Schneider, A; Sefusatti, E; Sereno, M; Simon, P; Mancini, AS; Stanford, SA; Steinwagner, J; Testera, G; Tewes, M; Teyssier, R; Toft, S; Tosi, S; Troja, A; Tucci, M; Valieri, C; Valiviita, J; Vergani, D; Zinchenko, IA; Euclid Collaboration
+- **Año:** 2024
+- **Título:** Euclid preparation: XLIII. Measuring detailed galaxy morphologies for Euclid with machine learning
+- **Revista / Publicación:** Astronomy & Astrophysics
+- **DOI:** https://doi.org/10.1051/0004-6361/202449609
+- **Cuartil verificado (SCImago SJR / JCR):** `Q1`
+- **Estado Open Access:** `gold;green_arxiv`
+- **Archivo PDF en Gold:** [`2024_Aussel_Euclid_XLIII_Zoobot.pdf`](../pdfs/articulos/2024_Aussel_Euclid_XLIII_Zoobot.pdf) (`28` págs., `2177` KB)
+- **SHA-256:** `466542b0eec61fe4883b6daa9f0c73c6c988a6d3d82cd86cdacc23a174072568`
+- **Referencia APA 7.ª edición:**
+  > Aussel, B., Kruk, S., Walmsley, M., Huertas-Company, M., Castellano, M., Conselice, C., Veneri, M., Sánchez, H., Duc, P., Knapen, J., Kuchner, U., La Marca, A., Margalef-Bentabol, B., Marleau, F., Stevens, G., Toba, Y., Tortora, C., Wang, L., Aghanim, N., ... Euclid Collaboration (2024). Euclid preparation: XLIII. Measuring detailed galaxy morphologies for Euclid with machine learning. *Astronomy & Astrophysics*. https://doi.org/10.1051/0004-6361/202449609
+
+## 2. Propósito y Problema Abordado
+
+Adaptar y evaluar la red bayesiana preentrenada Zoobot para medir morfologías visuales detalladas en imágenes emuladas de Euclid (VIS) a partir de HST COSMOS, determinando requisitos de tamaño muestral, cortes de magnitud y pérdida de desempeño por cambio de dominio observacional.
+
+## 3. Metodología, Catálogos y Dominios Observacionales
+
+- **Dominios / Catálogos evaluados:** Preentrenamiento base de Zoobot en ~450 000 galaxias de Galaxy Zoo (GZ2, GZ: DECaLS, GZ: Hubble, GZ: CANDELS); adaptación y prueba sobre imágenes espaciales HST COSMOS (F814W, m_I814W < 23.5) e imágenes emuladas de Euclid VIS (escala 0.1 arcsec/píxel, resolución ~2× inferior a HST y ruido gaussiano añadido) con etiquetas de Galaxy Zoo: Hubble (hasta 60 000 galaxias de entrenamiento y 15 236 en conjunto de prueba completo).
+- **Taxonomía / Variables:** Árbol de decisión GZ: Hubble de 13 preguntas y 40 respuestas (smooth-or-featured, disc-edge-on, has-spiral-arms, bar, bulge-size, how-rounded, bulge-shape, spiral-winding, spiral-arm-count, clumpy-appearance, clump-count, galaxy-symmetrical, clumps-embedded), más adaptación a nueva clase binaria de galaxias peculiares.
+- **Modelo / Metodología:** Fine-tuning de Zoobot (CNN bayesiana con pérdida Dirichlet-Multinomial multietiqueta sobre todas las preguntas simultáneamente) variando N_train (100 a 60 000 galaxias), cortes de magnitud y comparación cruzada inter-dominio (Sec. 5.2.6): entrenamiento HST → prueba HST, entrenamiento HST → prueba Euclid emulado y entrenamiento Euclid emulado → prueba Euclid emulado.
+
+## 4. Resultados y Hallazgos Clave (Verificados en Texto Completo)
+
+Tablas 3–4 (pp. 10–11) y Sec. 5.2.1–5.2.6 (pp. 10–17): En etiquetas de alta confianza (fracción de voto >0.8, Tabla 4), Zoobot logra exactitud >91% en la mayoría de tareas (99.5% en smooth-or-featured, 99.8% en disc-edge-on, 95.0% en has-spiral-arms, 97.7% en bar, 97.9% en how-rounded; 97.0% exactitud y 89.9% F1 para detección global de espirales). En el conjunto de prueba completo (Tabla 3), exactitud de 88.5% en smooth-or-featured, 98.2% en disc-edge-on, 91.6% en has-spiral-arms, 87.8% en bar, 70.9% en spiral-winding y 67.8% en spiral-arm-count. Desviación media de fracción de votos <12% en 35 de 40 respuestas (y <10% con solo 1000 galaxias para clases globales como disc-edge-on y smooth, pero requiere 60 000 para spiral-arms y clumps). Para has-spiral-arms, la desviación crece de <10% en m<20.5 a ~27% en galaxias débiles m>22 (Sec. 5.2.3, p. 12). En Sec. 5.2.6 y Fig. 16 (p. 17), evaluar el modelo entrenado en HST directamente sobre Euclid emulado aumenta sustancialmente las desviaciones en rasgos finos (brazos espirales, barras y grumos), e incluso tras reentrenar en Euclid el desempeño en rasgos finos sigue siendo inferior al de HST por la menor resolución (2×) y mayor ruido.
+
+## 5. Limitaciones y Brechas Identificadas
+
+Las imágenes de Euclid son emuladas a partir de HST COSMOS en banda única (sin datos reales de Euclid ni bandas NIR), no evalúa directamente la taxonomía clásica de Hubble / T-Type y confirma que el desempeño de Zoobot se degrada significativamente en rasgos finos al degradarse resolución y relación señal-ruido.
+
+## 6. Utilidad para el Proyecto de Tesis
+
+- **Eje temático:** `eje_2_zoobot_dl`
+- **Sección(es) destino:** 1.1 Planteamiento; 2.2 Antecedentes; 4. Marco metodológico
+- **Justificación de congelación Gold:** Evidencia empírica directa de transferencia inter-dominio de Zoobot (preentrenado en 450 000 galaxias Galaxy Zoo) hacia imágenes emuladas de Euclid generadas desde HST COSMOS (GZ: Hubble), cuantificando explícitamente en Sec. 5.2.6 la degradación de desempeño al evaluar un modelo HST sobre dominio Euclid (menor resolución y mayor ruido) y su dependencia de magnitud, redshift y clase morfológica.
+- **Citas / datos clave verificados (con sección/página):** 1) Sec. 5.2.6 y Fig. 16 (p. 17): Un modelo Zoobot entrenado en HST sufre incrementos sustanciales en desviación al probarse sobre Euclid emulado (resolución ~2× menor y ruido adicional), afectando especialmente brazos espirales, barras y grumos, mientras disc-edge-on permanece casi invariante. 2) Sec. 5.2.3 (p. 12): En has-spiral-arms, la desviación media de Zoobot salta de <10% en galaxias brillantes (m<20.5) a ~27% en galaxias débiles (m>22).
