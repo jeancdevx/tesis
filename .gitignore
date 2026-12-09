@@ -44,9 +44,13 @@ build/
 
 # Lotes temporales de cribado (el maestro auditable es decisiones-silver.json)
 literatura/silver/_batches/
+literatura/silver/_gold_batches/
 
 # PDFs temporales de descarga Silver (solo gold/ almacena PDFs finales)
 literatura/silver/_pdfs_staging/
+
+# PDFs del corpus Gold: se versionan inventario, hashes, fichas y BibTeX; no los binarios
+literatura/gold/pdfs/**/*.pdf
 
 # Variables de entorno y secretos
 .env
