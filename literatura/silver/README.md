@@ -10,7 +10,7 @@ Contiene los registros provenientes de `../bronze/registros-bronze.csv` evaluado
 
 ## Archivos de esta Capa
 
-- [`registros-silver.csv`](registros-silver.csv): Artículos preseleccionados por título y abstract (`123` registros: `63` prioridad `alta`, `60` prioridad `media`), candidatos a descarga y lectura completa para `../gold/`.
+- [`registros-silver.csv`](registros-silver.csv): Artículos preseleccionados por título y abstract (`125` registros: `65` prioridad `alta`, `60` prioridad `media`), candidatos a descarga y lectura completa para `../gold/`.
 - [`descartados-silver.csv`](descartados-silver.csv): Artículos descartados tras la lectura de título y abstract con código y justificación (`200` registros).
-- [`resumen-silver.md`](resumen-silver.md): Síntesis ejecutiva agrupada por eje temático y prioridad (especialmente los `63` candidatos núcleo de prioridad `alta`).
-- [`decisiones-silver.json`](decisiones-silver.json): Registro JSON maestro auditable con las 323 decisiones individuales de cribado.
+- [`resumen-silver.md`](resumen-silver.md): Síntesis ejecutiva agrupada por eje temático y prioridad (especialmente los `65` candidatos núcleo de prioridad `alta`).
+- [`decisiones-silver.json`](decisiones-silver.json): Registro JSON maestro auditable con las 325 decisiones individuales de cribado.

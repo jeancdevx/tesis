@@ -1,27 +1,27 @@
 # Resumen Ejecutivo — Capa SILVER (Preselección por Título y Abstract)
 
-Candidatos resultantes del cribado intelectual de los **323 registros Bronze** (Q1–Q3 + Open Access + revisados por pares). **Todavía no se han descargado PDFs ni procesado la capa `gold/`.**
+Candidatos resultantes del cribado intelectual de los **325 registros Bronze** (Q1–Q3 + Open Access + revisados por pares). De estos, `125` fueron evaluados a texto completo y `64` se congelaron en `gold/` (ver [`../resumen-prisma.md`](../resumen-prisma.md)).
 
 ## 1. Estadísticas Globales de Silver
 
-- **Evaluados desde Bronze:** `323`
-- **Incluidos en Silver:** **`123`** (`63` prioridad **alta**, `60` prioridad **media**)
+- **Evaluados desde Bronze:** `325`
+- **Incluidos en Silver:** **`125`** (`65` prioridad **alta**, `60` prioridad **media**)
 - **Excluidos en Silver:** **`200`**
-- **Con URL directa a PDF ya detectada:** `116/123`
+- **Con URL directa a PDF ya detectada:** `118/125`
 
-### Distribución de Incluidos (`N = 123`)
+### Distribución de Incluidos (`N = 125`)
 
 | Dimensión | Categoría | Conteo |
 | :--- | :--- | :---: |
 | Eje temático | `eje_2_zoobot_dl` | `56` |
 | Eje temático | `eje_3_domain_shift` | `26` |
 | Eje temático | `eje_1_taxonomia` | `21` |
+| Eje temático | `fundacional` | `12` |
 | Eje temático | `eje_4_metricas_catalogos` | `10` |
-| Eje temático | `fundacional` | `10` |
 | Cohorte | `antecedente_2021_2026` | `61` |
-| Cohorte | `fundacional` | `35` |
+| Cohorte | `fundacional` | `37` |
 | Cohorte | `ambos` | `27` |
-| Cuartil | `Q1` | `101` |
+| Cuartil | `Q1` | `103` |
 | Cuartil | `Q2` | `21` |
 | Cuartil | `DOC_TECNICA_PR` | `1` |
 
@@ -34,7 +34,7 @@ Candidatos resultantes del cribado intelectual de los **323 registros Bronze** (
 | `EXC_RADIO_O_SIMULACION_PURA` | `24` |
 | `EXC_FUERA_DOMINIO` | `21` |
 
-## 2. Candidatos de Prioridad ALTA (`N = 63` — Núcleo Recomendado para Descarga a `gold/`)
+## 2. Candidatos de Prioridad ALTA (`N = 65` — Núcleo Recomendado para Descarga a `gold/`)
 
 ### Eje 3 — Cambio de Dominio (Domain Shift) y Generalización Cross-Survey (`17`)
 
@@ -112,7 +112,7 @@ Candidatos resultantes del cribado intelectual de los **323 registros Bronze** (
 | `REC-0076` | 2023 | `antecedente_2021_2026` | `Q1` | The Astrophysical Journal | Morphological Parameters and Associated Uncertainties for 8 Million Galaxies in the Hyper Suprime-Cam Wide Survey (`10.3847/1538-4357/acd546`) | Presenta GaMPEN para estimar parámetros morfológicos (B/T, radio efectivo) y posteriores bayesianos calibrados (<=5% desviación) en 8 millones de galaxias HSC Wide mediante transfer learning sim-to-real y validación cruzada con catálogos externos. |
 | `REC-0456` | 2026 | `fundacional` | `Q1` | The Astrophysical Journal Supplement Series | Making Euclid VIS Imaging AI-ready: A Scalable Pipeline for Morphology, Anomaly Detection, and Similarity Search (`10.3847/1538-4365/aea223`) | Establece un pipeline escalable y contratos de evaluación reproducibles sobre 365 513 recortes de Galaxy Zoo Euclid Q1 con representaciones preentrenadas DINOv2 ViT-S/14, cuantificando macro-F1, R² y degradación por desbalance en espirales. |
 
-### Obras Fundacionales y Clásicas (Marco Histórico / Bases Teóricas) (`7`)
+### Obras Fundacionales y Clásicas (Marco Histórico / Bases Teóricas) (`9`)
 
 | ID | Año | Cohorte | Cuartil | Revista | Título y DOI | Aporte clave |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
@@ -123,6 +123,8 @@ Candidatos resultantes del cribado intelectual de los **323 registros Bronze** (
 | `REC-0295` | 2008 | `fundacional` | `Q1` | Monthly Notices of the Royal Astronomical Society | Galaxy Zoo: morphologies derived from visual inspection of galaxies from the Sloan Digital Sky Survey ★ (`10.1111/j.1365-2966.2008.13689.x`) | Introduce el proyecto fundacional Galaxy Zoo para inspección visual masiva en SDSS, validando la consistencia frente a astrónomos profesionales y demostrando las limitaciones de usar color o concentración como sustitutos morfológicos. |
 | `REC-0422` | 1996 | `fundacional` | `Q1` | Monthly Notices of the Royal Astronomical Society | Neural computation as a tool for galaxy classification: Methods and examples (`10.1093/mnras/283.1.207`) | Obra seminal que formaliza redes neuronales artificiales y PCA para la clasificación morfológica automatizada de galaxias en escala continua T-Type y probabilidades bayesianas a posteriori, logrando acuerdo comparable al de expertos humanos. |
 | `REC-0492` | 1992 | `fundacional` | `Q1` | Monthly Notices of the Royal Astronomical Society | Morphological Classification of Galaxies by Artificial Neural Networks (`10.1093/mnras/259.1.8p`) | Estudio pionero que introduce por primera vez las redes neuronales artificiales para la clasificación morfológica automatizada de galaxias en cinco clases de Hubble (E, S0, Sa+Sb, Sc+Sd, Irr) interpretadas como probabilidades bayesianas. |
+| `REC-0534` | 1963 | `fundacional` | `Q1` | The Astrophysical Journal Supplement Series | Revised Classification of 1500 Bright Galaxies (`10.1086/190084`) | Artículo fundacional de Gérard de Vaucouleurs (1963, ApJS Q1) que aplica y consolida el sistema revisado de clasificación Hubble–de Vaucouleurs (familias SA/SAB/SB, variedades r/s, etapas S0 a Sm/Im y anillos) sobre 1 500 galaxias brillantes. |
+| `REC-0555` | 1926 | `fundacional` | `Q1` | The Astrophysical Journal | Extragalactic nebulae (`10.1086/143018`) | Artículo fundacional de Edwin Hubble (1926, ApJ Q1) que establece formalmente la secuencia morfológica original de galaxias (elípticas E0–E7, espirales normales Sa–Sc, espirales barradas SBa–SBc e irregulares), piedra angular de toda la taxonomía morfológica moderna. |
 
 ## 3. Candidatos de Prioridad MEDIA (`N = 60`)
 
