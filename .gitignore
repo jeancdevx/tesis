@@ -37,6 +37,9 @@ venv/
 *.run.xml
 build/
 
+# Exportación LaTeX/PDF generada desde los Markdown (la fuente de verdad son los .md)
+proyecto-investigacion/latex/
+
 # Archivos temporales de ofimática
 ~$*
 *.tmp
