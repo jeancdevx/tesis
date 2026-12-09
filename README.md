@@ -48,9 +48,10 @@ tesis/
 ├── literatura/                           # Data Lake de Literatura Blanca (Arquitectura Medallón — Fase 1)
 │   ├── README.md                         # Arquitectura raw → bronze → silver → gold y reglas de calidad
 │   ├── protocolo-busqueda.md             # Protocolo: bases de datos, ejes, peer-reviewed, Q1–Q3, Open Access
-│   ├── registro-busquedas.md             # Bitácora de queries exactas enlazadas a archivos en raw/
+│   ├── cadenas-busqueda.md               # Queries exactas en OpenAlex, WoS, NASA ADS, IEEE Xplore y ScienceDirect
+│   ├── registro-busquedas.md             # Bitácora de queries exactas (Q01–Q19; 775 registros) enlazadas a raw/
 │   ├── resumen-prisma.md                 # Conteo consolidado y trazabilidad de descartes por capa
-│   ├── raw/                              # Volcados crudos inmutables por base de datos (scopus, wos, ieee, nasa-ads, openalex, otras-fuentes)
+│   ├── raw/                              # Volcados crudos inmutables de las 5 bases activas (openalex, wos, nasa-ads, ieee, otras-fuentes [ScienceDirect]; scopus sin uso, reemplazada por OpenAlex)
 │   ├── bronze/                           # Deduplicación + filtros objetivos (peer-reviewed, Q1–Q3, Open Access)
 │   ├── silver/                           # Cribado intelectual por título y abstract
 │   └── gold/                             # ÚNICA capa con PDFs finales (corpus congelado + fichas + matriz + referencias.bib)

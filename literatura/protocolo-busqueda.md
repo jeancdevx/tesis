@@ -15,12 +15,14 @@
 
 | Código | Base de Datos | Tipo de Cobertura | Carpeta en `raw/` | Estado |
 | :--- | :--- | :--- | :--- | :---: |
-| `SCOPUS` | Scopus | Multidisciplinaria (SJR Q1–Q3) | `raw/scopus/` | [ ] Pendiente |
-| `WOS` | Web of Science (Core Collection) | Multidisciplinaria (JCR Q1–Q3) | `raw/wos/` | [ ] Pendiente |
-| `IEEE` | IEEE Xplore | Ingeniería, computación y visión por computador | `raw/ieee/` | [ ] Pendiente |
-| `ADS` | NASA Astrophysics Data System (ADS) | Astrofísica y astronomía (*MNRAS, ApJ, ApJS, A&A, AJ, PASP*) | `raw/nasa-ads/` | [ ] Pendiente |
-| `OPENALEX` | OpenAlex | Metadatos abiertos, estado Open Access y DOIs | `raw/openalex/` | [ ] Pendiente |
-| `OTRAS` | Otras (ScienceDirect, SpringerLink, ACM DL, etc.) | Complementaria / *snowballing* | `raw/otras-fuentes/` | [ ] Pendiente |
+| `OPENALEX` | OpenAlex | Multidisciplinaria abierta, metadatos completos, estado Open Access y DOIs *(reemplazo de Scopus)* | `raw/openalex/` | [x] Completada (`raw/`) |
+| `WOS` | Web of Science (Core Collection) | Multidisciplinaria (JCR Q1–Q3) | `raw/wos/` | [x] Completada (`raw/`) |
+| `ADS` | NASA Astrophysics Data System (ADS) | Astrofísica y astronomía (*MNRAS, ApJ, ApJS, A&A, AJ, PASP*) | `raw/nasa-ads/` | [x] Completada (`raw/`) |
+| `IEEE` | IEEE Xplore | Ingeniería, computación y visión por computador | `raw/ieee/` | [x] Completada (`raw/`) |
+| `SCIENCEDIRECT` | ScienceDirect | Ciencia, computación y astronomía (*Astronomy and Computing, Pattern Recognition, Neural Networks*) | `raw/otras-fuentes/` | [x] Completada (`raw/`) |
+| `SCOPUS` | Scopus | Multidisciplinaria (SJR Q1–Q3) | `raw/scopus/` | [—] No usada (sin acceso; reemplazada por OpenAlex) |
+
+> **Nota metodológica de cobertura:** Las 5 bases efectivamente consultadas en `raw/` son **OpenAlex, Web of Science, NASA ADS, IEEE Xplore y ScienceDirect** (19 archivos crudos; 775 registros totales). Scopus fue sustituido por OpenAlex por falta de acceso institucional, preservando la verificación posterior de cuartiles SJR/JCR Q1–Q3 en la capa `bronze/`.
 
 ## 3. Criterios de Elegibilidad por Capa
 

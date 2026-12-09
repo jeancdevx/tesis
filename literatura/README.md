@@ -13,7 +13,7 @@ Repositorio estructurado con **arquitectura Medallón (`raw` → `bronze` → `s
 
 | Capa | Carpeta | Contenido | Reglas / Criterios de Paso |
 | :--- | :--- | :--- | :--- |
-| **Raw** | [`raw/`](raw/README.md) | Volcados crudos tal cual salen de cada base de datos (`CSV`, `BibTeX`, `RIS`, `JSON`). | Sin filtrar ni deduplicar. Organizado por base de datos (`scopus/`, `wos/`, `ieee/`, `nasa-ads/`, `openalex/`, `otras-fuentes/`). |
+| **Raw** | [`raw/`](raw/README.md) | Volcados crudos tal cual salen de cada base de datos (`CSV`, `RIS`, `BibTeX`). | Sin filtrar ni deduplicar. 5 bases activas consultadas (`openalex/`, `wos/`, `nasa-ads/`, `ieee/`, `otras-fuentes/` [ScienceDirect]); `scopus/` queda sin uso por falta de acceso institucional (reemplazada por OpenAlex). |
 | **Bronze** | [`bronze/`](bronze/README.md) | Metadatos normalizados, deduplicados y filtrados técnicamente (`*.csv`). | Elimina duplicados (DOI/título), descarta **no revisados por pares**, **Q4 / sin cuartil** y documentos **sin acceso abierto (Open Access)** o sin texto completo accesible. |
 | **Silver** | [`silver/`](silver/README.md) | Preselección intelectual por **título y abstract** (`*.csv`). | Evalúa pertinencia temática respecto a la taxonomía Hubble / Hubble–de Vaucouleurs (T-Type), modelos profundos/Zoobot y variación de desempeño entre dominios observacionales. |
 | **Gold** | [`gold/`](gold/README.md) | **ÚNICA capa con PDFs finales** + fichas + matriz de estado del arte + `referencias.bib`. | Lectura de texto completo aprobada. **Literatura congelada (frozen corpus)** que se citará en todo el proyecto bajo Normas APA 7. |
@@ -21,6 +21,6 @@ Repositorio estructurado con **arquitectura Medallón (`raw` → `bronze` → `s
 ## Documentos de Control de Fase 1
 
 - [protocolo-busqueda.md](protocolo-busqueda.md): Bases de datos, ejes temáticos, criterios de inclusión/exclusión y reglas de cuartil/acceso abierto (`2021–2026` para antecedentes; sin límite de año para obras fundacionales/clásicas).
-- [cadenas-busqueda.md](cadenas-busqueda.md): Ecuaciones avanzadas (*Advanced Queries*) listas para copiar y pegar en Scopus, Web of Science, NASA ADS, IEEE Xplore y ScienceDirect.
+- [cadenas-busqueda.md](cadenas-busqueda.md): Ecuaciones avanzadas (*Advanced Queries*) ejecutadas en las 5 bases activas (**OpenAlex, Web of Science, NASA ADS, IEEE Xplore y ScienceDirect**; Scopus reemplazada por OpenAlex).
 - [registro-busquedas.md](registro-busquedas.md): Bitácora exacta de cadenas de búsqueda (*queries*), fechas y archivos crudos generados en `raw/`.
 - [resumen-prisma.md](resumen-prisma.md): Conteo consolidado de registros desde `raw/` hasta `gold/` (listo para documentar rigor metodológico).
