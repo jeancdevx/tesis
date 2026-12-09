@@ -42,7 +42,7 @@ def determine_oa(r: dict) -> tuple[bool, str, str]:
 
     status_parts = []
     api_st = (r.get("oa_status_api") or "").strip().lower()
-    if api_st in ("gold", "green", "hybrid", "bronze", "diamond"):
+    if api_st in ("gold", "green", "hybrid", "bronze", "diamond", "green_ads"):
         status_parts.append(api_st)
     if r.get("arxiv_id"):
         status_parts.append("green_arxiv")
@@ -98,7 +98,7 @@ def main() -> None:
         # Aplicar parches verificados externamente (si aplica)
         if rec_id in patches:
             patch = patches[rec_id]
-            for k in ("doi", "venue", "issn", "oa_source_type", "oa_work_type"):
+            for k in ("doi", "venue", "issn", "oa_source_type", "oa_work_type", "oa_is_oa", "oa_status_api", "oa_pdf_url"):
                 if k in patch:
                     r[k] = patch[k]
             if patch.get("note"):

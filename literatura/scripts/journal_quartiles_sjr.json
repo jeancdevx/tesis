@@ -88,6 +88,28 @@
       "oa_source_type": "repository",
       "oa_work_type": "preprint",
       "note": "Verificado externamente: Parte IV aún es preprint en arXiv (no revisado por pares)."
+    },
+    "REC-0555": {
+      "doi": "10.1086/143018",
+      "venue": "The Astrophysical Journal",
+      "issn": "0004-637X;1538-4357",
+      "oa_source_type": "journal",
+      "oa_work_type": "article",
+      "oa_is_oa": "True",
+      "oa_status_api": "green_ads",
+      "oa_pdf_url": "https://articles.adsabs.harvard.edu/pdf/1926ApJ....64..321H",
+      "note": "Verificado en NASA ADS: artículo fundacional de Hubble (1926) en ApJ (Q1) con PDF legal abierto en NASA ADS Article Service (falso negativo OA en OpenAlex)."
+    },
+    "REC-0534": {
+      "doi": "10.1086/190084",
+      "venue": "The Astrophysical Journal Supplement Series",
+      "issn": "0067-0049;1538-4365",
+      "oa_source_type": "journal",
+      "oa_work_type": "article",
+      "oa_is_oa": "True",
+      "oa_status_api": "green_ads",
+      "oa_pdf_url": "https://articles.adsabs.harvard.edu/pdf/1963ApJS....8...31D",
+      "note": "Verificado en NASA ADS: artículo fundacional de de Vaucouleurs (1963) en ApJS (Q1) con PDF legal abierto en NASA ADS Article Service (falso negativo tipo/OA en OpenAlex)."
     }
   }
 }
