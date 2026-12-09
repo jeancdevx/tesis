@@ -10,21 +10,21 @@
 
 | Sección en `.docx` | Archivo Markdown | Estado |
 | :--- | :--- | :---: |
-| Carátula (incluye Modalidad `P / SP / D`) | [00-caratula.md](00-preliminares/00-caratula.md) | [ ] Pendiente |
-| ÍNDICE DE CONTENIDOS (SDT TOC) | [01-indice-de-contenidos.md](00-preliminares/01-indice-de-contenidos.md) | [ ] Pendiente |
+| Carátula *(sin campo de modalidad `P / SP / D` por normativa vigente)* | [00-caratula.md](00-preliminares/00-caratula.md) | [x] Completado |
+| ÍNDICE DE CONTENIDOS *(retirado en Proyecto de Investigación; solo aplica al Informe Final)* | [01-indice-de-contenidos.md](00-preliminares/01-indice-de-contenidos.md) | [—] Retirado |
 
 ### I. GENERALIDADES
 
 | Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| I.1. | Título | [1-titulo.md](01-generalidades/1-titulo.md) | [ ] Pendiente |
-| I.2. (2.1., 2.2.) | Equipo investigador (Autor (es), Asesor) | [2-equipo-investigador.md](01-generalidades/2-equipo-investigador.md) | [ ] Pendiente |
-| I.3. (3.1., 3.2.) | Tipo de investigación (Orientación o finalidad; Técnica de contrastación) | [3-tipo-de-investigacion.md](01-generalidades/3-tipo-de-investigacion.md) | [ ] Pendiente |
-| I.4. | Línea de investigación | [4-linea-de-investigacion.md](01-generalidades/4-linea-de-investigacion.md) | [ ] Pendiente |
-| I.5. (5.1., 5.2., 5.3.) | Unidad académica (Programa de estudio [SDT], Facultad, UPAO) | [5-unidad-academica.md](01-generalidades/5-unidad-academica.md) | [ ] Pendiente |
-| I.6. | Institución y localidad donde se desarrollará el proyecto | [6-institucion-y-localidad.md](01-generalidades/6-institucion-y-localidad.md) | [ ] Pendiente |
-| I.7. (7.1., 7.2.) | Duración total del proyecto (Fecha de inicio, Fecha de término) | [7-duracion-total-del-proyecto.md](01-generalidades/7-duracion-total-del-proyecto.md) | [ ] Pendiente |
-| I.8. | Horas dedicadas al proyecto | [8-horas-dedicadas-al-proyecto.md](01-generalidades/8-horas-dedicadas-al-proyecto.md) | [ ] Pendiente |
+| I.1. | Título | [1-titulo.md](01-generalidades/1-titulo.md) | [x] Completado |
+| I.2. (2.1., 2.2.) | Equipo investigador (Autores, Asesor) | [2-equipo-investigador.md](01-generalidades/2-equipo-investigador.md) | [x] Completado |
+| I.3. (3.1., 3.2.) | Tipo de investigación (Orientación o finalidad; Técnica de contrastación) | [3-tipo-de-investigacion.md](01-generalidades/3-tipo-de-investigacion.md) | [x] Completado |
+| I.4. | Línea de investigación | [4-linea-de-investigacion.md](01-generalidades/4-linea-de-investigacion.md) | [x] Completado |
+| I.5. (5.1., 5.2., 5.3.) | Unidad académica (Programa de estudio, Facultad, UPAO) | [5-unidad-academica.md](01-generalidades/5-unidad-academica.md) | [x] Completado |
+| I.6. | Institución y localidad donde se desarrollará el proyecto | [6-institucion-y-localidad.md](01-generalidades/6-institucion-y-localidad.md) | [x] Completado |
+| I.7. (7.1., 7.2.) | Duración total del proyecto (Fecha de inicio, Fecha de término) | [7-duracion-total-del-proyecto.md](01-generalidades/7-duracion-total-del-proyecto.md) | [x] Completado |
+| I.8. | Horas dedicadas al proyecto | [8-horas-dedicadas-al-proyecto.md](01-generalidades/8-horas-dedicadas-al-proyecto.md) | [x] Completado |
 
 ### II. PLAN DE INVESTIGACIÓN
 
