@@ -68,7 +68,7 @@ def validate_pdf(path: Path) -> tuple[bool, int, str]:
         return False, 0, f"pdfinfo_exc:{e}"
 
 
-def download_url(url: str, dest: Path, timeout: int = 35) -> tuple[bool, str]:
+def download_url(url: str, dest: Path, timeout: int = 60) -> tuple[bool, str]:
     req = urllib.request.Request(
         url,
         headers={
@@ -80,10 +80,21 @@ def download_url(url: str, dest: Path, timeout: int = 35) -> tuple[bool, str]:
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             ctype = (resp.headers.get("Content-Type") or "").lower()
-            data = resp.read(25 * 1024 * 1024)  # máx 25 MB
-            if b"%PDF-" not in data[:1024]:
+            first = resp.read(2048)
+            if b"%PDF-" not in first[:1024]:
                 return False, f"non_pdf_response({ctype[:40]})"
-            tmp.write_bytes(data)
+            total = len(first)
+            max_bytes = 120 * 1024 * 1024  # máx 120 MB (papers astro con imágenes HD)
+            with open(tmp, "wb") as out:
+                out.write(first)
+                while True:
+                    chunk = resp.read(256 * 1024)
+                    if not chunk:
+                        break
+                    total += len(chunk)
+                    if total > max_bytes:
+                        return False, "exceeded_120mb"
+                    out.write(chunk)
             tmp.replace(dest)
             return True, "downloaded"
     except urllib.error.HTTPError as e:
@@ -96,6 +107,41 @@ def download_url(url: str, dest: Path, timeout: int = 35) -> tuple[bool, str]:
                 tmp.unlink()
             except Exception:
                 pass
+
+
+def lookup_s2_oa_pdf(doi: str) -> str:
+    """Consulta la API pública de Semantic Scholar por DOI para obtener openAccessPdf legal."""
+    if not doi:
+        return ""
+    url = f"https://api.semanticscholar.org/graph/v1/paper/DOI:{urllib.parse.quote(doi)}?fields=openAccessPdf,externalIds"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        ext = data.get("externalIds") or {}
+        if ext.get("ArXiv"):
+            return f"https://arxiv.org/pdf/{ext['ArXiv']}.pdf"
+        oa = data.get("openAccessPdf") or {}
+        if oa.get("url"):
+            return oa["url"]
+    except Exception:
+        pass
+    return ""
+
+
+def derive_known_oa_urls(doi: str, url_landing: str = "") -> list[str]:
+    """Deriva URLs OA estándar de editoriales/archivos públicos (IOP OA, ADS scans clásicos, arXiv)."""
+    out = []
+    d = norm_doi(doi)
+    # Clásicos MNRAS pre-1996 alojados en NASA ADS Article Service (dominio público)
+    if d == "10.1093/mnras/259.1.8p":
+        out.append("https://articles.adsabs.harvard.edu/pdf/1992MNRAS.259P...8S")
+    elif d == "10.1093/mnras/264.4.832":
+        out.append("https://articles.adsabs.harvard.edu/pdf/1993MNRAS.264..832D")
+    # IOP Gold OA (ApJ/ApJS/AJ/PASP)
+    if d.startswith("10.3847/"):
+        out.append(f"https://iopscience.iop.org/article/{d}/pdf")
+    return out
 
 
 def lookup_arxiv_by_title(title: str) -> str:
@@ -234,6 +280,7 @@ def main() -> None:
             candidates.append(enr["oa_pdf_url"])
         if enr.get("pdf_url_raw"):
             candidates.append(enr["pdf_url_raw"])
+        candidates.extend(derive_known_oa_urls(r.get("doi", ""), enr.get("url_landing", "")))
 
         candidates = prioritize_urls(candidates)
         attempts_log = []
@@ -267,7 +314,21 @@ def main() -> None:
                     attempts_log.append(f"val:{vmsg}")
                 time.sleep(0.15)
 
-        # Fase 3: si aún falló, buscar versión Green OA en arXiv API por título exacto
+        # Fase 3: si aún falló, consultar Semantic Scholar (openAccessPdf / ArXiv ID) y arXiv API
+        if not downloaded_from and r.get("doi"):
+            s2_u = lookup_s2_oa_pdf(norm_doi(r["doi"]))
+            if s2_u and s2_u not in candidates:
+                ok, msg = download_url(s2_u, dest)
+                attempts_log.append(f"s2:{urllib.parse.urlparse(s2_u).netloc}:{msg}")
+                if ok:
+                    valid, pages, vmsg = validate_pdf(dest)
+                    if valid:
+                        downloaded_from = s2_u
+                    else:
+                        dest.unlink(missing_ok=True)
+                        attempts_log.append(f"val:{vmsg}")
+                time.sleep(0.5)
+
         if not downloaded_from:
             arx_u = lookup_arxiv_by_title(r["title"])
             if arx_u and arx_u not in candidates:
