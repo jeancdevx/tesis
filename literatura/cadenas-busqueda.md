@@ -11,102 +11,72 @@ Ecuaciones exactas listas para **copiar y pegar** en cada base de datos científ
 
 ---
 
-## 1. SCOPUS (Prioridad Alta — Vinculación directa con Scimago SJR Q1–Q3)
+## 1. OPENALEX (Prioridad Alta — Reemplazo metodológico de Scopus)
 
-- **Dónde pegar:** `Scopus` → *Search* → *Documents* → **Advanced document search**.
-- **Exportación recomendada:** Seleccionar *All* → **Export → CSV** (marcar: *Citation information*, *Bibliographical information*, *Abstract & keywords*, *Funding/Other* incluido **DOI** y **Open Access**).
-- **Destino en Data Lake:** `literatura/raw/scopus/`
+> **Nota metodológica:** **Scopus** no fue utilizado por restricción de acceso institucional y se sustituyó por **OpenAlex**, conservando las mismas ecuaciones lógicas adaptadas a su sintaxis de búsqueda avanzada. La verificación de cuartiles **Q1–Q3 (Scimago SJR / JCR)** se mantiene intacta en la capa `bronze/`. Las 4 cadenas exactas ejecutadas también se preservan literalmente en [`raw/openalex/cadena.txt`](raw/openalex/cadena.txt).
 
-### `SCOPUS-A` — Zoobot, modelos fundacionales y *transfer learning* (2021–2026)
+- **Dónde pegar:** `https://openalex.org/` → barra de búsqueda / constructor de consultas (*Works*).
+- **Exportación utilizada:** **Export → CSV** (metadatos bibliográficos, DOI, estado Open Access, citas y fuente).
+- **Destino en Data Lake:** `literatura/raw/openalex/` *(la carpeta `literatura/raw/scopus/` queda sin uso).*
+
+### `OPENALEX-A` — Zoobot, modelos fundacionales y *transfer learning* (2021–2026)
 ```text
-TITLE-ABS-KEY(
-  ( "galaxy morphology" OR "galaxy morphological classification" OR "morphological classification of galaxies" OR "galaxies" )
-  AND
-  ( "Zoobot" OR "foundation model*" OR "pretrained" OR "pre-trained" OR "transfer learning" OR "fine-tuning" OR "Galaxy Zoo" )
-  AND
-  ( "deep learning" OR "convolutional neural network*" OR "vision transformer*" OR "machine learning" )
-)
-AND PUBYEAR > 2020 AND PUBYEAR < 2027
-AND DOCTYPE(ar OR cp)
-AND LANGUAGE(english OR spanish)
+get works from 2021–2026 about ((stemmed "galaxy morphology" OR stemmed "galaxy morphological classification" OR stemmed "morphological classification of galaxies" OR galaxies) AND (Zoobot OR "foundation model*" OR pretrained OR pre-trained OR stemmed "transfer learning" OR fine-tuning OR stemmed "Galaxy Zoo") AND (stemmed "deep learning" OR "convolutional neural network*" OR "vision transformer*" OR stemmed "machine learning")) where type is ([article](article) or [conference-paper](conference-paper)) and language is ([English](en) or [Spanish](es)), most cited first
 ```
-- **Archivo sugerido:** `2026-12-09_Q01_scopus_bloqueA_zoobot_tl.csv`
+*(Ordenado por **most cited first**; exportados los **top 100** más citados).*
+- **Archivo en `raw/`:** `2026-12-09_Q01_openalex_bloqueA_zoobot_tl.csv`
 
-### `SCOPUS-B` — *Domain shift* y múltiples dominios observacionales / catálogos (2021–2026)
+### `OPENALEX-B` — *Domain shift* y múltiples dominios observacionales / catálogos (2021–2026)
 ```text
-TITLE-ABS-KEY(
-  ( "galaxy morphology" OR "galaxy morphological classification" OR "morphological classification of galaxies" )
-  AND
-  ( "domain shift" OR "domain adaptation" OR "cross-survey" OR "cross-domain" OR "out-of-distribution" OR "generalization" OR "observational domain*" OR "different surveys" OR "multiple surveys" )
-  AND
-  ( "deep learning" OR "neural network*" OR "machine learning" OR "Zoobot" OR "CNN" OR "transformer*" )
-)
-AND PUBYEAR > 2020 AND PUBYEAR < 2027
-AND DOCTYPE(ar OR cp)
-AND LANGUAGE(english OR spanish)
+get works from 2021–2026 about ((stemmed "galaxy morphology" OR stemmed "galaxy morphological classification" OR stemmed "morphological classification of galaxies") AND (stemmed "domain shift" OR stemmed "domain adaptation" OR cross-survey OR cross-domain OR out-of-distribution OR generalization OR "observational domain*" OR stemmed "different surveys" OR stemmed "multiple surveys") AND (stemmed "deep learning" OR "neural network*" OR stemmed "machine learning" OR Zoobot OR CNN OR transformer*)) where type is ([article](article) or [conference-paper](conference-paper)) and language is ([English](en) or [Spanish](es))
 ```
-- **Archivo sugerido:** `2026-12-09_Q02_scopus_bloqueB_domain_shift.csv`
+- **Archivo en `raw/`:** `2026-12-09_Q02_openalex_bloqueB_domain_shift.csv`
 
-### `SCOPUS-C` — Taxonomía de Hubble / Hubble–de Vaucouleurs / T-Type + Deep Learning (2021–2026)
+### `OPENALEX-C` — Taxonomía de Hubble / Hubble–de Vaucouleurs / T-Type + Deep Learning (2021–2026)
 ```text
-TITLE-ABS-KEY(
-  ( "galaxy morphology" OR "morphological classification" )
-  AND
-  ( "Hubble sequence" OR "Hubble taxonomy" OR "Hubble-de Vaucouleurs" OR "de Vaucouleurs" OR "T-Type" OR "T-types" OR "Hubble type*" )
-  AND
-  ( "deep learning" OR "convolutional neural network*" OR "vision transformer*" OR "neural network*" OR "Zoobot" )
-)
-AND PUBYEAR > 2020 AND PUBYEAR < 2027
-AND DOCTYPE(ar OR cp)
-AND LANGUAGE(english OR spanish)
+get works from 2021–2026 about ((stemmed "galaxy morphology" OR stemmed "morphological classification") AND (stemmed "Hubble sequence" OR stemmed "Hubble taxonomy" OR stemmed "Hubble-de Vaucouleurs" OR stemmed "de Vaucouleurs" OR T-Type OR T-types OR "Hubble type*") AND (stemmed "deep learning" OR "convolutional neural network*" OR "vision transformer*" OR "neural network*" OR Zoobot)) where type is ([article](article) or [conference-paper](conference-paper)) and language is ([English](en) or [Spanish](es))
 ```
-- **Archivo sugerido:** `2026-12-09_Q03_scopus_bloqueC_hubble_ttype.csv`
+- **Archivo en `raw/`:** `2026-12-09_Q03_openalex_bloqueC_hubble_ttype.csv`
 
-### `SCOPUS-F` — Obras fundacionales / clásicas y catálogos base (Sin límite de año)
+### `OPENALEX-F` — Obras fundacionales / clásicas y catálogos base (Sin límite de año)
 ```text
-TITLE-ABS-KEY(
-  ( "Hubble sequence" OR "Hubble-de Vaucouleurs" OR "morphological classification of galaxies" OR "Galaxy Zoo" OR "T-Type" )
-  AND
-  ( "catalog*" OR "taxonomy" OR "benchmark" OR "EFIGI" OR "DECaLS" OR "SDSS" OR "Nair and Abraham" OR "Domínguez Sánchez" )
-)
-AND DOCTYPE(ar OR re)
-AND LANGUAGE(english OR spanish)
+get works about ((stemmed "Hubble sequence" OR stemmed "Hubble-de Vaucouleurs" OR stemmed "morphological classification of galaxies" OR stemmed "Galaxy Zoo" OR T-Type) AND (catalog* OR taxonomy OR benchmark OR EFIGI OR DECaLS OR SDSS OR stemmed "Nair and Abraham" OR stemmed "Domínguez Sánchez")) where type is ([article](article) or [review](review)) and language is ([English](en) or [Spanish](es)), most cited first
 ```
-*(Sugerencia en Scopus para `SCOPUS-F`: ordenar por **Cited by (highest)** y exportar los **top 100** más citados).*
-- **Archivo sugerido:** `2026-12-09_Q04_scopus_bloqueF_fundacionales.csv`
+*(Ordenado por **most cited first**; exportados los **top 100** más citados).*
+- **Archivo en `raw/`:** `2026-12-09_Q04_openalex_bloqueF_fundacionales.csv`
 
 ---
 
 ## 2. WEB OF SCIENCE — Core Collection (Prioridad Alta — Autoridad JCR Q1–Q3)
 
 - **Dónde pegar:** `Web of Science Core Collection` → **Advanced Search** (*Query Builder*).
-- **Exportación recomendada:** **Export → Excel** o **Tab delimited file** (Record Content: **Full Record**; guardar/convertir como `.tsv`/`.csv` o también exportar **BibTeX**).
+- **Exportación utilizada:** **Export → RIS (other reference software)** (Record Content: **Full Record**; archivos `.ris`).
 - **Destino en Data Lake:** `literatura/raw/wos/`
 
 ### `WOS-A` — Zoobot, modelos fundacionales y *transfer learning* (2021–2026)
 ```text
 TS=(("galaxy morphology" OR "galaxy morphological classification" OR "morphological classification of galaxies") AND ("Zoobot" OR "foundation model*" OR "pre-trained" OR "pretrained" OR "transfer learning" OR "fine-tuning" OR "Galaxy Zoo") AND ("deep learning" OR "convolutional neural network*" OR "vision transformer*" OR "machine learning")) AND PY=(2021-2026) AND DT=(Article OR Proceedings Paper) AND LA=(English OR Spanish)
 ```
-- **Archivo sugerido:** `2026-12-09_Q05_wos_bloqueA_zoobot_tl.tsv`
+- **Archivo en `raw/`:** `2026-12-09_Q05_wos_bloqueA_zoobot_tl.ris`
 
 ### `WOS-B` — *Domain shift* y múltiples dominios observacionales / catálogos (2021–2026)
 ```text
 TS=(("galaxy morphology" OR "galaxy morphological classification" OR "morphological classification of galaxies") AND ("domain shift" OR "domain adaptation" OR "cross-survey" OR "cross-domain" OR "out-of-distribution" OR "generalization" OR "observational domain*" OR "multiple surveys") AND ("deep learning" OR "neural network*" OR "machine learning" OR "Zoobot" OR "CNN" OR "transformer*")) AND PY=(2021-2026) AND DT=(Article OR Proceedings Paper) AND LA=(English OR Spanish)
 ```
-- **Archivo sugerido:** `2026-12-09_Q06_wos_bloqueB_domain_shift.tsv`
+- **Archivo en `raw/`:** `2026-12-09_Q06_wos_bloqueB_domain_shift.ris`
 
 ### `WOS-C` — Taxonomía de Hubble / Hubble–de Vaucouleurs / T-Type + Deep Learning (2021–2026)
 ```text
 TS=(("galaxy morphology" OR "morphological classification") AND ("Hubble sequence" OR "Hubble taxonomy" OR "Hubble-de Vaucouleurs" OR "de Vaucouleurs" OR "T-Type" OR "T-types" OR "Hubble type*") AND ("deep learning" OR "convolutional neural network*" OR "vision transformer*" OR "neural network*" OR "Zoobot")) AND PY=(2021-2026) AND DT=(Article OR Proceedings Paper) AND LA=(English OR Spanish)
 ```
-- **Archivo sugerido:** `2026-12-09_Q07_wos_bloqueC_hubble_ttype.tsv`
+- **Archivo en `raw/`:** `2026-12-09_Q07_wos_bloqueC_hubble_ttype.ris`
 
 ### `WOS-F` — Obras fundacionales / clásicas y catálogos base (Sin límite de año)
 ```text
 TS=(("Hubble sequence" OR "Hubble-de Vaucouleurs" OR "morphological classification of galaxies" OR "Galaxy Zoo" OR "T-Type") AND ("catalog*" OR "taxonomy" OR "EFIGI" OR "DECaLS" OR "SDSS" OR "Nair" OR "Dominguez Sanchez")) AND DT=(Article OR Review) AND LA=(English OR Spanish)
 ```
 *(Sugerencia en WoS para `WOS-F`: ordenar por **Citations: highest first** y exportar los **top 100**).*
-- **Archivo sugerido:** `2026-12-09_Q08_wos_bloqueF_fundacionales.tsv`
+- **Archivo en `raw/`:** `2026-12-09_Q08_wos_bloqueF_fundacionales.ris`
 
 ---
 
@@ -218,6 +188,6 @@ full:"Zoobot" AND abs:("galaxy" OR "galaxies" OR "morphology") property:refereed
 2. Guarda el archivo en la subcarpeta correspondiente de `literatura/raw/` usando el nombre sugerido (`AAAA-MM-DD_QNN_<base>_<bloque>.<ext>`).
 3. Anota la fecha, la query y el número exacto de resultados crudos en [`registro-busquedas.md`](registro-busquedas.md).
 4. Una vez depositados los archivos en `literatura/raw/`, podemos ejecutar un script en Python para:
-   - Unificar y deduplicar todos los `.csv` / `.tsv` / `.bib` → `bronze/registros-deduplicados.csv`.
+   - Unificar y deduplicar todos los `.csv` / `.ris` / `.bib` → `bronze/registros-deduplicados.csv`.
    - Enriquecer y verificar **revisión por pares + cuartil Q1–Q3 (SJR/JCR) + Open Access** → `bronze/registros-bronze.csv` y `bronze/descartados-bronze.csv`.
    - Preparar la tabla de cribado título + abstract → `silver/`.
