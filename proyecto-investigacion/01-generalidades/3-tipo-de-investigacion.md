@@ -2,7 +2,7 @@
 
 ### 3.1. De acuerdo con la orientación o finalidad
 
-**Investigación aplicada.** El estudio utiliza conocimientos, metodologías y modelos tecnológicos ya establecidos en inteligencia artificial y astroinformática —en particular, el modelo preentrenado de pesos abiertos Zoobot (Walmsley et al., 2023) y la taxonomía morfológica de Hubble–de Vaucouleurs / T-Type (de Vaucouleurs, 1959, 1963; de Vaucouleurs et al., 1991; Hubble, 1926)— para evaluar su comportamiento operativo en un problema concreto de clasificación automática de imágenes astronómicas provenientes de distintos catálogos observacionales, sin pretender formular una nueva teoría fundamental ni diseñar una arquitectura desde cero.
+**Investigación aplicada.** El estudio utiliza conocimientos, metodologías y modelos tecnológicos ya establecidos en inteligencia artificial y astroinformática —en particular, el modelo preentrenado de pesos abiertos Zoobot (Walmsley, Allen, et al., 2023) y la taxonomía morfológica de Hubble–de Vaucouleurs / T-Type (de Vaucouleurs, 1959, 1963; de Vaucouleurs et al., 1991; Hubble, 1926)— para evaluar su comportamiento operativo en un problema concreto de clasificación automática de imágenes astronómicas provenientes de distintos catálogos observacionales, sin pretender formular una nueva teoría fundamental ni diseñar una arquitectura desde cero.
 
 ### 3.2. De acuerdo con la técnica de contrastación
 
