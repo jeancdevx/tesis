@@ -45,6 +45,9 @@ build/
 # Lotes temporales de cribado (el maestro auditable es decisiones-silver.json)
 literatura/silver/_batches/
 
+# PDFs temporales de descarga Silver (solo gold/ almacena PDFs finales)
+literatura/silver/_pdfs_staging/
+
 # Variables de entorno y secretos
 .env
 .env.*
