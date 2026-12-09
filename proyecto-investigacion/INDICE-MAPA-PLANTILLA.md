@@ -1,0 +1,91 @@
+# Índice y Mapa 1:1 de la Plantilla Oficial de Proyecto de Tesis
+
+- **Plantilla fuente:** `docs/templates/1. Formato de proyecto de tesis - Ingeniería.docx`
+- **Institución:** Universidad Privada Antenor Orrego (UPAO) — Facultad de Ingeniería
+- **Norma de citación del proyecto:** Normas APA 7ma edición *(la plantilla `.docx` menciona ISO 690 como nota genérica editable, pero habilita cualquier estilo aprobado por el reglamento y trae Zotero configurado en `apa-no-ampersand`, `es-ES`)*.
+
+## Correspondencia 1:1 y Estado de Avance
+
+### Preliminares
+
+| Sección en `.docx` | Archivo Markdown | Estado |
+| :--- | :--- | :---: |
+| Carátula (incluye Modalidad `P / SP / D`) | [00-caratula.md](00-preliminares/00-caratula.md) | [ ] Pendiente |
+| ÍNDICE DE CONTENIDOS (SDT TOC) | [01-indice-de-contenidos.md](00-preliminares/01-indice-de-contenidos.md) | [ ] Pendiente |
+
+### I. GENERALIDADES
+
+| Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| I.1. | Título | [1-titulo.md](01-generalidades/1-titulo.md) | [ ] Pendiente |
+| I.2. (2.1., 2.2.) | Equipo investigador (Autor (es), Asesor) | [2-equipo-investigador.md](01-generalidades/2-equipo-investigador.md) | [ ] Pendiente |
+| I.3. (3.1., 3.2.) | Tipo de investigación (Orientación o finalidad; Técnica de contrastación) | [3-tipo-de-investigacion.md](01-generalidades/3-tipo-de-investigacion.md) | [ ] Pendiente |
+| I.4. | Línea de investigación | [4-linea-de-investigacion.md](01-generalidades/4-linea-de-investigacion.md) | [ ] Pendiente |
+| I.5. (5.1., 5.2., 5.3.) | Unidad académica (Programa de estudio [SDT], Facultad, UPAO) | [5-unidad-academica.md](01-generalidades/5-unidad-academica.md) | [ ] Pendiente |
+| I.6. | Institución y localidad donde se desarrollará el proyecto | [6-institucion-y-localidad.md](01-generalidades/6-institucion-y-localidad.md) | [ ] Pendiente |
+| I.7. (7.1., 7.2.) | Duración total del proyecto (Fecha de inicio, Fecha de término) | [7-duracion-total-del-proyecto.md](01-generalidades/7-duracion-total-del-proyecto.md) | [ ] Pendiente |
+| I.8. | Horas dedicadas al proyecto | [8-horas-dedicadas-al-proyecto.md](01-generalidades/8-horas-dedicadas-al-proyecto.md) | [ ] Pendiente |
+
+### II. PLAN DE INVESTIGACIÓN
+
+#### 1. PLANTEAMIENTO DEL ESTUDIO
+
+| Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 1.1. (1.1.1., 1.1.2.) | Descripción y delimitación del problema (Formulación del problema; Problema central del estudio) | [1.1-descripcion-y-delimitacion-del-problema.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.1-descripcion-y-delimitacion-del-problema.md) | [ ] Pendiente |
+| 1.2. (1.2.1., 1.2.2.) | Objetivos (Objetivo general; Objetivos específicos) | [1.2-objetivos.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.2-objetivos.md) | [ ] Pendiente |
+| 1.3. | Importancia del estudio | [1.3-importancia-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.3-importancia-del-estudio.md) | [ ] Pendiente |
+| 1.4. | Justificación del estudio (Teórica, Práctica, Metodológica, Social) | [1.4-justificacion-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.4-justificacion-del-estudio.md) | [ ] Pendiente |
+| 1.5. | Limitaciones del estudio | [1.5-limitaciones-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.5-limitaciones-del-estudio.md) | [ ] Pendiente |
+
+#### 2. MARCO TEÓRICO
+
+| Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 2.1. | Marco histórico | [2.1-marco-historico.md](02-plan-de-investigacion/02-marco-teorico/2.1-marco-historico.md) | [ ] Pendiente |
+| 2.2. | Investigaciones antecedentes relacionadas con el tema | [2.2-investigaciones-antecedentes.md](02-plan-de-investigacion/02-marco-teorico/2.2-investigaciones-antecedentes.md) | [ ] Pendiente |
+| 2.3. (2.3.1., 2.3.2.) | Base teórica (Variable independiente; Variable dependiente) | [2.3-base-teorica.md](02-plan-de-investigacion/02-marco-teorico/2.3-base-teorica.md) | [ ] Pendiente |
+| 2.4. | Definición de términos básicos | [2.4-definicion-de-terminos-basicos.md](02-plan-de-investigacion/02-marco-teorico/2.4-definicion-de-terminos-basicos.md) | [ ] Pendiente |
+
+#### 3. HIPÓTESIS Y VARIABLES
+
+| Numeración exacta en `.docx` | Sección / Subsecciones / Tablas | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 3.1. | Supuestos básicos | [3.1-supuestos-basicos.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.1-supuestos-basicos.md) | [ ] Pendiente |
+| 3.2. (3.2.1., 3.2.2.) | Hipótesis (Hipótesis general `Hg`; Hipótesis específicas `H1`..`Hn`) | [3.2-hipotesis.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.2-hipotesis.md) | [ ] Pendiente |
+| 3.3. | Variables — **Tabla 1. Operacionalización de variables** | [3.3-variables.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.3-variables.md) | [ ] Pendiente |
+| 3.4. | Matriz de consistencia (A3 horizontal) — **Tabla 2. Matriz de consistencia de la investigación** | [3.4-matriz-de-consistencia.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.4-matriz-de-consistencia.md) | [ ] Pendiente |
+
+#### 4. MARCO METODOLÓGICO
+
+| Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 4.1. | Tipo de investigación | [4.1-tipo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.1-tipo-de-investigacion.md) | [ ] Pendiente |
+| 4.2. | Método de investigación | [4.2-metodo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.2-metodo-de-investigacion.md) | [ ] Pendiente |
+| 4.3. | Diseño del estudio | [4.3-diseno-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.3-diseno-del-estudio.md) | [ ] Pendiente |
+| 4.4. | Población y muestra | [4.4-poblacion-y-muestra.md](02-plan-de-investigacion/04-marco-metodologico/4.4-poblacion-y-muestra.md) | [ ] Pendiente |
+| 4.5. | Técnicas e instrumentos de recolección de datos | [4.5-tecnicas-e-instrumentos-recoleccion-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.5-tecnicas-e-instrumentos-recoleccion-datos.md) | [ ] Pendiente |
+| 4.6. | Procedimiento de ejecución del estudio | [4.6-procedimiento-de-ejecucion-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.6-procedimiento-de-ejecucion-del-estudio.md) | [ ] Pendiente |
+| 4.7. | Técnicas de procesamiento y análisis de datos | [4.7-tecnicas-de-procesamiento-y-analisis-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.7-tecnicas-de-procesamiento-y-analisis-datos.md) | [ ] Pendiente |
+
+#### 5. ASPECTOS ADMINISTRATIVOS
+
+| Numeración exacta en `.docx` | Sección / Subsecciones / Tablas | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 5.1. | Cronograma de actividades (Tabla `a.`–`e.`) | [5.1-cronograma-de-actividades.md](02-plan-de-investigacion/05-aspectos-administrativos/5.1-cronograma-de-actividades.md) | [ ] Pendiente |
+| 5.2. (5.2.1., 5.2.2.) | Recursos (Recursos humanos; Recursos materiales) | [5.2-recursos.md](02-plan-de-investigacion/05-aspectos-administrativos/5.2-recursos.md) | [ ] Pendiente |
+| 5.3. (5.3.1., 5.3.2.) | Presupuesto (Tabla Bienes; Tabla Servicios) | [5.3-presupuesto.md](02-plan-de-investigacion/05-aspectos-administrativos/5.3-presupuesto.md) | [ ] Pendiente |
+| 5.4. (5.4.1., 5.4.2.) | Financiación (Con recursos propios; Con recursos externos) | [5.4-financiacion.md](02-plan-de-investigacion/05-aspectos-administrativos/5.4-financiacion.md) | [ ] Pendiente |
+
+#### 6. REFERENCIAS BIBLIOGRÁFICAS
+
+| Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 6. | REFERENCIAS BIBLIOGRÁFICAS (Normas APA 7ma edición) | [6-referencias-bibliograficas.md](02-plan-de-investigacion/06-referencias-bibliograficas/6-referencias-bibliograficas.md) | [ ] Pendiente |
+
+#### 7. ANEXOS
+
+| Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
+| :--- | :--- | :--- | :---: |
+| 7. — Anexo 1 | Anexo 1. Instrumentos de recolección de datos | [anexo-1-instrumentos-de-recoleccion-de-datos.md](02-plan-de-investigacion/07-anexos/anexo-1-instrumentos-de-recoleccion-de-datos.md) | [ ] Pendiente |
+| 7. — Anexo 2 | Anexo 2. Otros | [anexo-2-otros.md](02-plan-de-investigacion/07-anexos/anexo-2-otros.md) | [ ] Pendiente |
