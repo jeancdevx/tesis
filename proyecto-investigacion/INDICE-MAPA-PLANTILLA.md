@@ -32,11 +32,11 @@
 
 | Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 1.1. (1.1.1., 1.1.2.) | Descripción y delimitación del problema (Formulación del problema; Problema central del estudio) | [1.1-descripcion-y-delimitacion-del-problema.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.1-descripcion-y-delimitacion-del-problema.md) | [ ] Pendiente |
-| 1.2. (1.2.1., 1.2.2.) | Objetivos (Objetivo general; Objetivos específicos) | [1.2-objetivos.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.2-objetivos.md) | [ ] Pendiente |
-| 1.3. | Importancia del estudio | [1.3-importancia-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.3-importancia-del-estudio.md) | [ ] Pendiente |
-| 1.4. | Justificación del estudio (Teórica, Práctica, Metodológica, Social) | [1.4-justificacion-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.4-justificacion-del-estudio.md) | [ ] Pendiente |
-| 1.5. | Limitaciones del estudio | [1.5-limitaciones-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.5-limitaciones-del-estudio.md) | [ ] Pendiente |
+| 1.1. (1.1.1., 1.1.2.) | Descripción y delimitación del problema (Formulación del problema `PE1–PE5`; Problema central del estudio) | [1.1-descripcion-y-delimitacion-del-problema.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.1-descripcion-y-delimitacion-del-problema.md) | [x] Completado |
+| 1.2. (1.2.1., 1.2.2.) | Objetivos (Objetivo general; Objetivos específicos `OE1–OE5`) | [1.2-objetivos.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.2-objetivos.md) | [x] Completado |
+| 1.3. | Importancia del estudio (5 brechas de investigación vinculadas a `OE1–OE5`) | [1.3-importancia-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.3-importancia-del-estudio.md) | [x] Completado |
+| 1.4. | Justificación del estudio (Teórica, Práctica, Metodológica, Social en prosa APA 7) | [1.4-justificacion-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.4-justificacion-del-estudio.md) | [x] Completado |
+| 1.5. | Limitaciones del estudio (Metodológicas/datos, Técnicas/computacionales, Económicas/temporales) | [1.5-limitaciones-del-estudio.md](02-plan-de-investigacion/01-planteamiento-del-estudio/1.5-limitaciones-del-estudio.md) | [x] Completado |
 
 #### 2. MARCO TEÓRICO
 
