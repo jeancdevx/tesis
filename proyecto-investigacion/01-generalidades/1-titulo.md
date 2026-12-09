@@ -2,4 +2,4 @@
 
 ## 1. Título
 
-<!-- Redactar aquí el título definitivo del proyecto de tesis (debe coincidir exactamente con la carátula y la Tabla 2: Matriz de consistencia). -->
+Desempeño del modelo Zoobot en la clasificación morfológica de galaxias según la taxonomía Hubble–de Vaucouleurs bajo diferentes dominios observacionales
