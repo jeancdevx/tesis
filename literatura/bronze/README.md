@@ -10,6 +10,8 @@ Contiene la consolidación normalizada de `raw/` tras aplicar únicamente **filt
 
 ## Archivos de esta Capa
 
-- [`registros-deduplicados.csv`](registros-deduplicados.csv): Todos los registros únicos consolidados desde `raw/` antes de aplicar filtros de calidad/OA.
-- [`registros-bronze.csv`](registros-bronze.csv): Subconjunto aprobado que pasa a cribado de título y abstract en `../silver/`.
-- [`descartados-bronze.csv`](descartados-bronze.csv): Registro auditable de cada artículo descartado y su motivo exacto.
+- [`registros-deduplicados.csv`](registros-deduplicados.csv): Todos los registros únicos consolidados desde `raw/` (`555` registros únicos tras fusionar `220` duplicados).
+- [`duplicados-eliminados.csv`](duplicados-eliminados.csv): Log exacto de los `220` duplicados absorbidos (`138` por DOI, `82` por título normalizado).
+- [`registros-enriquecidos.csv`](registros-enriquecidos.csv): Consolidado enriquecido vía OpenAlex API (DOIs, revistas, ISSNs, abstracts y estado Open Access).
+- [`registros-bronze.csv`](registros-bronze.csv): Subconjunto aprobado (`323` registros: `283` Q1, `39` Q2, `1` doc. técnica arbitrada JOSS) que pasa a cribado en `../silver/`.
+- [`descartados-bronze.csv`](descartados-bronze.csv): Registro auditable de cada artículo descartado (`452` filas: `220` duplicados + `232` descartes técnicos).
