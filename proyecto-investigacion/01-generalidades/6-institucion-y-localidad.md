@@ -1,6 +1,4 @@
 ## 6. Institución y localidad donde se desarrollará el proyecto
 
-<!-- Completar según la estructura de dos viñetas del formato oficial. -->
-
-- **Trabajo de campo o aplicación:** <!-- Indicar institución/entorno y ubicación, o precisar si aplica -->
-- **Tareas de gabinete:** <!-- En la plantilla figura: "Universidad Privada Antenor Orrego ubicada en Trujillo." -->
+- **Trabajo de campo o aplicación:** No aplica trabajo de campo presencial; la evaluación computacional se desarrolla sobre catálogos públicos de imágenes astronómicas de acceso abierto, con validación ejecutada en la Universidad Privada Antenor Orrego, ubicada en la ciudad de Trujillo, departamento de La Libertad, Perú.
+- **Tareas de gabinete:** Universidad Privada Antenor Orrego, ubicada en la ciudad de Trujillo, departamento de La Libertad, Perú.
