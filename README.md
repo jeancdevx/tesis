@@ -2,7 +2,7 @@
 
 Repositorio de planificación y construcción del **Proyecto de Investigación** (etapa previa a Tesis I) para la **Universidad Privada Antenor Orrego (UPAO) — Facultad de Ingeniería — Programa de Estudio de Ingeniería de Computación y Sistemas**.
 
-> **Estado actual:** **Fase 2 en curso.** Literatura blanca congelada en `literatura/gold/` (`67` fuentes verificadas: `64` PDFs Track A + `3` libros clásicos Track B). Ya completados **`00-preliminares/`** (Carátula), **`I. Generalidades` (`1–8`)**, **`II.1. Planteamiento del Estudio` (`1.1–1.5`)** y **`II.2. Marco Teórico` (`2.1–2.4`)**; siguiente paso: **`II.3. Hipótesis y Variables` (`3.1–3.4`)**.
+> **Estado actual:** **Fase 2 en curso.** Literatura blanca congelada en `literatura/gold/` (`67` fuentes verificadas: `64` PDFs Track A + `3` libros clásicos Track B). Ya completados **`00-preliminares/`** (Carátula), **`I. Generalidades` (`1–8`)**, **`II.1. Planteamiento del Estudio` (`1.1–1.5`)**, **`II.2. Marco Teórico` (`2.1–2.4`)** y **`II.3. Hipótesis y Variables` (`3.1–3.4`)**; siguiente paso: **`II.4. Marco Metodológico` (`4.1–4.7`)**.
 
 ---
 

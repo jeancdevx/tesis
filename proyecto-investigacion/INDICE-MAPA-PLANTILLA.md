@@ -51,10 +51,10 @@
 
 | Numeración exacta en `.docx` | Sección / Subsecciones / Tablas | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 3.1. | Supuestos básicos | [3.1-supuestos-basicos.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.1-supuestos-basicos.md) | [ ] Pendiente |
-| 3.2. (3.2.1., 3.2.2.) | Hipótesis (Hipótesis general `Hg`; Hipótesis específicas `H1`..`Hn`) | [3.2-hipotesis.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.2-hipotesis.md) | [ ] Pendiente |
-| 3.3. | Variables — **Tabla 1. Operacionalización de variables** | [3.3-variables.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.3-variables.md) | [ ] Pendiente |
-| 3.4. | Matriz de consistencia (A3 horizontal) — **Tabla 2. Matriz de consistencia de la investigación** | [3.4-matriz-de-consistencia.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.4-matriz-de-consistencia.md) | [ ] Pendiente |
+| 3.1. | Supuestos básicos *(5 supuestos fundamentales en prosa APA 7)* | [3.1-supuestos-basicos.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.1-supuestos-basicos.md) | [x] Completado |
+| 3.2. (3.2.1., 3.2.2.) | Hipótesis *(No aplica — justificado con Hernández-Sampieri y Mendoza, 2018, Tabla 6.2, p. 124)* | [3.2-hipotesis.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.2-hipotesis.md) | [x] Completado |
+| 3.3. | Variables — **Tabla 2. Operacionalización de variables** *(columna `Ítems` en «—»)* | [3.3-variables.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.3-variables.md) | [x] Completado |
+| 3.4. | Matriz de consistencia (A3 horizontal) — **Tabla 3. Matriz de consistencia de la investigación** | [3.4-matriz-de-consistencia.md](02-plan-de-investigacion/03-hipotesis-y-variables/3.4-matriz-de-consistencia.md) | [x] Completado |
 
 #### 4. MARCO METODOLÓGICO
 
