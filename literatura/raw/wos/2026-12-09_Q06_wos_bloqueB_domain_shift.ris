@@ -1,0 +1,638 @@
+﻿TY  - JOUR
+AU  - Ciprijanovic, A
+AU  - Kafkes, D
+AU  - Snyder, G
+AU  - Sánchez, FJ
+AU  - Perdue, GN
+AU  - Pedro, K
+AU  - Nord, B
+AU  - Madireddy, S
+AU  - Wild, SM
+TI  - DeepAdversaries: examining the robustness of deep learning models for galaxy morphology classification
+T2  - MACHINE LEARNING-SCIENCE AND TECHNOLOGY
+LA  - English
+KW  - convolutional neural networks
+KW  - deep learning
+KW  - model robustness
+KW  - adversarial attacks
+KW  - galaxy morphological classification
+KW  - sky surveys
+KW  - ILLUSTRISTNG SIMULATIONS
+KW  - IDENTIFICATION
+KW  - EVOLUTION
+KW  - CLUSTERS
+KW  - MATTER
+KW  - DARK
+KW  - ZOO
+AB  - With increased adoption of supervised deep learning methods for work with cosmological survey data, the assessment of data perturbation effects (that can naturally occur in the data processing and analysis pipelines) and the development of methods that increase model robustness are increasingly important. In the context of morphological classification of galaxies, we study the effects of perturbations in imaging data. In particular, we examine the consequences of using neural networks when training on baseline data and testing on perturbed data. We consider perturbations associated with two primary sources: (a) increased observational noise as represented by higher levels of Poisson noise and (b) data processing noise incurred by steps such as image compression or telescope errors as represented by one-pixel adversarial attacks. We also test the efficacy of domain adaptation techniques in mitigating the perturbation-driven errors. We use classification accuracy, latent space visualizations, and latent space distance to assess model robustness in the face of these perturbations. For deep learning models without domain adaptation, we find that processing pixel-level errors easily flip the classification into an incorrect class and that higher observational noise makes the model trained on low-noise data unable to classify galaxy morphologies. On the other hand, we show that training with domain adaptation improves model robustness and mitigates the effects of these perturbations, improving the classification accuracy up to 23% on data with higher observational noise. Domain adaptation also increases up to a factor of approximate to 2.3 <i the latent space distance between the baseline and the incorrectly classified one-pixel perturbed image, making the model more robust to inadvertent perturbations. Successful development and implementation of methods that increase model robustness in astronomical survey pipelines will help pave the way for many more uses of deep learning for astronomy.
+AD  - Fermilab Natl Accelerator Lab, Batavia, IL 60510 USAAD  - Space Telescope Sci Inst, Baltimore, MD 21218 USAAD  - Univ Chicago, Dept Astron & Astrophys, Chicago, IL 60637 USAAD  - Univ Chicago, Kavli Inst Cosmol Phys, Chicago, IL 60637 USAAD  - Argonne Natl Lab, Math & Comp Sci Div, Lemont, IL 60439 USAC3  - United States Department of Energy (DOE)C3  - University of ChicagoC3  - Fermi National Accelerator LaboratoryC3  - Space Telescope Science InstituteC3  - University of ChicagoC3  - University of ChicagoC3  - United States Department of Energy (DOE)C3  - Argonne National LaboratoryFU  - DOE Office of Science; DOE Office of Science, Office of Advanced Scientific Computing Research [DE-AC02-06CH11357]; Fermi Research Alliance, LLC [DE-AC02-07CH11359]; High Velocity Artificial Intelligence grant as part of the DOE High Energy Physics Computational HEP program; U.S. Department of Energy (DOE), Office of Science, Office of High Energy Physics
+FX  - This manuscript has been supported by Fermi Research Alliance, LLC under Contract No. DE-AC02-07CH11359 with the U.S. Department of Energy (DOE), Office of Science, Office of High Energy Physics. This research has been partially supported by the High Velocity Artificial Intelligence grant as part of the DOE High Energy Physics Computational HEP program. This research has been partially supported by the DOE Office of Science, Office of Advanced Scientific Computing Research, applied mathematics and SciDAC programs under Contract No. DE-AC02-06CH11357. This research used resources of the Argonne Leadership Computing Facility at Argonne National Laboratory, which is a user facility supported by the DOE Office of Science. The authors of this paper have committed themselves to performing this work in an equitable, inclusive, and just environment, and we hold ourselves accountable, believing that the best science is contingent on a good research environment. We acknowledge the Deep Skies Lab as a community of multi-domain experts and collaborators who have facilitated an environment of open discussion, idea-generation, and collaboration. This community was important for the development of this project. We are very thankful to Nic Ford for useful discussion regarding church window plots. Furthermore, we also thank the two anonymous referees who helped improve this manuscript.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 2632-2153
+J9  - MACH LEARN-SCI TECHN
+JI  - Mach. Learn.-Sci. Technol.
+DA  - SEP 1
+PY  - 2022
+VL  - 3
+IS  - 3
+C7  - 035007
+DO  - 10.1088/2632-2153/ac7f1a
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:000828338800001
+N1  - Times Cited in Web of Science Core Collection:  16
+Total Times Cited:  21
+Cited Reference Count:  96
+ER  -
+
+TY  - JOUR
+AU  - Pandya, S
+AU  - Patel, P
+AU  - Nord, BD
+AU  - Walmsley, M
+AU  - Ciprijanovic, A
+TI  - <monospace>SIDDA</monospace>: SInkhorn Dynamic Domain Adaptation for image classification with equivariant neural networks
+T2  - MACHINE LEARNING-SCIENCE AND TECHNOLOGY
+LA  - English
+KW  - domain adaptation
+KW  - optimal transport
+KW  - equivariance
+KW  - galaxy morphology
+KW  - GALAXIES
+AB  - Modern neural networks (NNs) often do not generalize well in the presence of a 'covariate shift'; that is, in situations where the training and test data distributions differ, but the conditional distribution of classification labels given the data remains unchanged. In such cases, NN generalization can be reduced to a problem of learning more robust, domain-invariant features. Domain adaptation (DA) methods include a broad range of techniques aimed at achieving this; however, these methods have struggled with the need for extensive hyperparameter tuning, which then incurs significant computational costs. In this work, we introduce SInkhorn Dynamic Domain Adaptation (SIDDA), an out-of-the-box DA training algorithm built upon the Sinkhorn divergence, that can achieve effective domain alignment with minimal hyperparameter tuning and computational overhead. We demonstrate the efficacy of our method on multiple simulated and real datasets of varying complexity, including simple shapes, handwritten digits, real astronomical observations, and remote sensing data. These datasets exhibit covariate shifts due to noise, blurring, differences between telescopes, and variations in imaging wavelengths. SIDDA is compatible with a variety of NN architectures, and it works particularly well in improving classification accuracy and model calibration when paired with symmetry-aware equivariant NNs (ENNs). We find that SIDDA consistently enhances the generalization capabilities of NNs, achieving up to a approximate to 40% improvement in classification accuracy on unlabeled target data, while also providing a more modest performance gain of less than or similar to 1% on labeled source data. We also study the efficacy of DA on ENNs with respect to the varying group orders of the dihedral group DN, and find that the model performance improves as the degree of equivariance increases. Finally, if SIDDA achieves proper domain alignment, it also enhances model calibration on both source and target data, with the most significant gains in the unlabeled target domain-achieving over an order of magnitude improvement in the expected calibration error and Brier score. SIDDA's versatility across various NN models and datasets, combined with its automated approach to domain alignment, has the potential to significantly advance multi-dataset studies by enabling the development of highly generalizable models.
+AD  - Northeastern Univ, Dept Phys, Boston, MA 02115 USAAD  - NSF AI Inst Artificial Intelligence & Fundamental, Cambridge, MA 02139 USAAD  - Fermilab Natl Accelerator Lab, Batavia, IL 60510 USAAD  - Northeastern Univ, Khoury Coll Comp Sci, Boston, MA 02115 USAAD  - Univ Chicago, Dept Astron & Astrophys, Chicago, IL 60637 USAAD  - Univ Chicago, Kavli Inst Cosmol Phys, Chicago, IL 60637 USAAD  - Univ Toronto, Toronto, ON, CanadaAD  - Univ Manchester, Jodrell Bank Ctr Astrophys, Dept Phys & Astron, Manchester M13 9PL, EnglandAD  - NSF Simons AI Inst Sky SkAI, 172 E Chestnut St, Chicago, IL 60611 USAC3  - Northeastern UniversityC3  - United States Department of Energy (DOE)C3  - University of ChicagoC3  - Fermi National Accelerator LaboratoryC3  - Northeastern UniversityC3  - University of ChicagoC3  - University of ChicagoC3  - University of TorontoC3  - University of ManchesterC3  - Jodrell Bank Centre for AstrophysicsFU  - FAS Division of Science Research Computing Group at Harvard University; Fermilabhttp://dx.doi.org/10.13039/100006230
+FX  - The computations in this paper were run on the FASRC Cannon cluster, supported by the FAS Division of Science Research Computing Group at Harvard University.
+PU  - IOP Publishing Ltd
+PI  - BRISTOL
+PA  - TEMPLE CIRCUS, TEMPLE WAY, BRISTOL BS1 6BE, ENGLAND
+SN  - 2632-2153
+J9  - MACH LEARN-SCI TECHN
+JI  - Mach. Learn.-Sci. Technol.
+DA  - SEP 30
+PY  - 2025
+VL  - 6
+IS  - 3
+C7  - 035032
+DO  - 10.1088/2632-2153/adf701
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001550089700001
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  3
+Cited Reference Count:  92
+ER  -
+
+TY  - JOUR
+AU  - Ye, RH
+AU  - Shen, SY
+AU  - de Souza, RS
+AU  - Xu, QF
+AU  - Chen, M
+AU  - Chen, Z
+AU  - Ishida, EEO
+AU  - Krone-Martins, A
+AU  - Durgesh, R
+TI  - From Galaxy Zoo DECaLS to BASS/MzLS: detailed galaxy morphology classification with unsupervised domain adaption
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: data analysis
+KW  - galaxies: bar
+KW  - galaxies: bulges
+KW  - galaxies: general
+KW  - galaxies: interactions
+KW  - SDSS
+AB  - The Dark Energy Spectroscopic Instrument Legacy Imaging Surveys (DESI-LIS) comprise three distinct surveys: the Dark Energy Camera Legacy Survey (DECaLS), the Beijing-Arizona Sky Survey (BASS), and the Mayall z-band Legacy Survey (MzLS). The citizen science project Galaxy Zoo DECaLS 5 (GZD-5) has provided extensive and detailed morphology labels for a sample of 253 287 galaxies within the DECaLS survey. This data set has been foundational for numerous deep learning-based galaxy morphology classification studies. However, due to differences in signal-to-noise ratios and resolutions between the DECaLS images and those from BASS and MzLS (collectively referred to as BMz), a neural network trained on DECaLS images cannot be directly applied to BMz images due to distributional mismatch. In this study, we explore an unsupervised domain adaptation (UDA) method that fine-tunes a source domain model trained on DECaLS images with GZD-5 labels to BMz images, aiming to reduce bias in galaxy morphology classification within the BMz survey. Our source domain model, used as a starting point for UDA, achieves performance on the DECaLS galaxies' validation set comparable to the results of related works. For BMz galaxies, the fine-tuned target domain model significantly improves performance compared to the direct application of the source domain model, reaching a level comparable to that of the source domain. We also release a catalogue of detailed morphology classifications for 248 088 galaxies within the BMz survey, accompanied by usage recommendations.
+AD  - Chinese Acad Sci, Shanghai Astron Observ, 80 Nandan Rd, Shanghai 200030, Peoples R ChinaAD  - Univ Chinese Acad Sci, Sch Astron & Space Sci, 19A Yuquan Rd, Beijing 100049, Peoples R ChinaAD  - Shanghai Normal Univ, Shanghai Key Lab Astrophys, 100 Guilin Rd, Shanghai 200234, Peoples R ChinaAD  - Univ Hertfordshire, Ctr Astrophys Res, Coll Lane, Hatfield AL10 9AB, EnglandAD  - Univ Clermont Auvergne, LPC, CNRS, IN2P3, F-63000 Clermont Ferrand, FranceAD  - Univ Calif Irvine, Donald Bren Sch Informat & Comp Sci, Irvine, CA 92697 USAAD  - Univ Lisbon, Fac Ciencias, CENTRA, SIM, Ed C8,Campo Grande, P-1749016 Lisbon, PortugalC3  - Chinese Academy of SciencesC3  - Shanghai Astronomical Observatory, CASC3  - Chinese Academy of SciencesC3  - University of Chinese Academy of Sciences, CASC3  - Shanghai Normal UniversityC3  - University of HertfordshireC3  - Centre National de la Recherche Scientifique (CNRS)C3  - Universite Clermont Auvergne (UCA)C3  - CNRS - National Institute of Nuclear and Particle Physics (IN2P3)C3  - University of California SystemC3  - University of California IrvineC3  - Universidade de LisboaFU  - China Manned Space Project; National Key R&D Program of China [2022YFF0503402, 22XD1404200]; National Natural Science Foundation of China [CMS-CSST-2021-A07]; Shanghai Academic/Technology Research Leader [12141302]
+FX  - This work was supported by research grants from the National Key R&D Program of China (No 2022YFF0503402 ), Shanghai Academic/Technology Research Leader (22XD1404200), National Natural Science Foundation of China (No 12141302), and the China Manned Space Project with No. CMS-CSST-2021-A07. We acknowledge the pixinsight software for the analysis of DESI-LIS images.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - JAN 23
+PY  - 2025
+VL  - 537
+IS  - 2
+SP  - 640
+EP  - 649
+DO  - 10.1093/mnras/staf025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001404867200001
+N1  - Times Cited in Web of Science Core Collection:  8
+Total Times Cited:  10
+Cited Reference Count:  60
+ER  -
+
+TY  - JOUR
+AU  - Khramtsov, V
+AU  - Vavilova, IB
+AU  - Dobrycheva, DV
+AU  - Vasylenko, MY
+AU  - Melnyk, OV
+AU  - Elyiv, AA
+AU  - Akhmetov, VS
+AU  - Dmytrenko, AM
+TI  - MACHINE LEARNING TECHNIQUE FOR MORPHOLOGICAL CLASSIFICATION OF GALAXIES FROM THE SDSS. III. THE CNN IMAGE-BASED INFERENCE OF DETAILED FEATURES
+T2  - SPACE SCIENCE AND TECHNOLOGY-KOSMICNA NAUKA I TEHNOLOGIA
+LA  - English
+KW  - galaxies: galaxies
+KW  - morphological classification
+KW  - methods: data analysis
+KW  - Convolutional Neural Network
+KW  - image processing.
+KW  - DIGITAL SKY SURVEY
+KW  - CONVOLUTIONAL NEURAL-NETWORKS
+KW  - COLOR INDEXES
+KW  - PHOTOMETRIC REDSHIFTS
+KW  - STAR-FORMATION
+KW  - ZOO
+KW  - IDENTIFICATION
+KW  - ALGORITHMS
+KW  - CLUSTER
+KW  - BLUE
+AB  - This paper follows a series of our works on the applicability of various machine learning methods to morphological galaxy classification (Vavilova et al., 2021, 2022). We exploited the sample of similar to 315800 low-redshift SDSS DR9 galaxies with absolute stellar magnitudes of -24(m) < M-r < -19.4(m) at 0.003 < z < 0.1 redshifts as a target data set for the CNN classifier. Because it is tightly overlapped with the Galaxy Zoo 2 (GZ2) sample, we use these annotated data as the training data set to classify galaxies into 34 detailed features.
+   In the presence of a pronounced difference in visual parameters between galaxies from the GZ2 training data set and galaxies with-out known morphological parameters, we applied novel procedures, which allowed us for the first time to get rid of this difference for smaller and fainter SDSS galaxies with mr < 17.7. We describe in detail the adversarial validation technique as well as how we man-aged the optimal train-test split of galaxies from the training data set to verify our CNN model based on the DenseNet-201 realistically. We have also found optimal galaxy image transformations, which help increase the classifier's generalization ability.
+   We demonstrate for the first time that implication of the CNN model with a train-test split of data sets and size-changing function simulating a decrease in magnitude and size (data augmentation) significantly improves the classification of smaller and fainter SDSS galaxies. It can be considered as another way to improve the human bias for those galaxy images that had a poor vote classification in the GZ project. Such an approach, like autoimmunization, when the CNN classifier, trained on very good galaxy images, is able to re-train bad images from the same homogeneous sample, can be considered co-planar to other methods of combating such a human bias.
+   The most promising result is related to the CNN prediction probability in the classification of detailed features. The accuracy of the CNN classifier is in the range of 83.3-99.4 % depending on 32 features (exception is for "disturbed" (68.55 %) and "arms winding medium" (77.39 %) features). As a result, for the first time, we assigned the detailed morphological classification for more than 140000 low-redshift galaxies, especially at the fainter end. A visual inspection of the samples of galaxies with certain morphological features allowed us to reveal typical problem points of galaxy image classification by shape and features from the astronomical point of view.
+   The morphological catalogs of low-redshift SDSS galaxies with the most interesting features are available through the UkrVO website (http://ukr-vo.org/galaxies/) and VizieR.
+AD  - V N Karazin Kharkiv Natl Univ, 4 Svoboda Sq, UA-61000 Kharkiv, UkraineAD  - Natl Acad Sci Ukraine, Main Astron Observ, 27 Akad Zabolotny Str, UA-03143 Kiev, UkraineC3  - National Academy of Sciences UkraineC3  - Main Astronomical Observatory of NASUPU  - PUBLISHING HOUSE AKADEMPERIODYKA
+PI  - KYIV
+PA  - PUBLISHING HOUSE AKADEMPERIODYKA, KYIV, 00000, UKRAINE
+SN  - 1561-8889
+SN  - 2518-1459
+J9  - SPACE SCI TECHNOL
+JI  - Space Sci. Technol.
+PY  - 2022
+VL  - 28
+IS  - 5
+SP  - 27
+EP  - 55
+DO  - 10.15407/knit2022.05.027
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000932208800003
+N1  - Times Cited in Web of Science Core Collection:  13
+Total Times Cited:  13
+Cited Reference Count:  140
+ER  -
+
+TY  - JOUR
+AU  - Xu, QF
+AU  - Shen, SY
+AU  - de Souza, RS
+AU  - Chen, M
+AU  - Ye, RH
+AU  - She, YM
+AU  - Chen, Z
+AU  - Ishida, EEO
+AU  - Krone-Martins, A
+AU  - Durgesh, R
+TI  - From images to features: unbiased morphology classification via variational auto-encoders and domain adaptation
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: data analysis
+KW  - techniques: image processing
+KW  - galaxies: bar
+KW  - galaxies: bulges
+KW  - galaxies: disc
+KW  - galaxies: general
+KW  - DIGITAL SKY SURVEY
+KW  - GALAXY MORPHOLOGY
+KW  - DATA RELEASE
+KW  - CANDELS
+KW  - MODELS
+AB  - We present a novel approach for the dimensionality reduction of galaxy images by leveraging a combination of variational auto-encoders (VAEs) and domain adaptation (DA). We demonstrate the effectiveness of this approach using a sample of low-redshift galaxies with detailed morphological type labels from the Galaxy Zoo Dark Energy Camera Legacy Survey (DECaLS) project. We show that 40-dimensional latent variables can effectively reproduce most morphological features in galaxy images. To further validate the effectiveness of our approach, we utilized a classical random forest classifier on the 40-dimensional latent variables to make detailed morphology feature classifications. This approach performs similar to a direct neural network application on galaxy images. We further enhance our model by tuning the VAE network via DA using galaxies in the overlapping footprint of DECaLS and Beijing-Arizona Sky Survey + Mayall z-band Legacy Survey, enabling the unbiased application of our model to galaxy images in both surveys. We observed that DA led to even better morphological feature extraction and classification performance. Overall, this combination of VAE and DA can be applied to achieve image dimensionality reduction, defect image identification, and morphology classification in large optical surveys.
+AD  - Chinese Acad Sci, Key Lab Res Galaxies & Cosmol, Shanghai Astron Observ, 80 Nandan Rd, Shanghai 200030, Peoples R ChinaAD  - Univ Chinese Acad Sci, Sch Astron & Space Sci, 19A Yuquan Rd, Beijing 100049, Peoples R ChinaAD  - Yunnan Minzu Univ, Sch Math & Comp Sci, 2929 Yuehua St, Kunming 650500, Peoples R ChinaAD  - Key Lab Astrophys, Shanghai 200234, Peoples R ChinaAD  - Univ Hertfordshire, Ctr Astrophys Res, Coll Lane, Hatfield AL10 9AB, EnglandAD  - Shanghai Normal Univ, Shanghai Key Lab Astrophys, 100 Guilin Rd, Shanghai 200234, Peoples R ChinaAD  - Univ Clermont Auvergne, LPC, CNRS IN2P3, F-63000 Clermont Ferrand, FranceAD  - Univ Calif Irvine, Donald Bren Sch Informat & Comp Sci, Irvine, CA 92697 USAAD  - Univ Lisbon, Fac Ciencias, CENTRA SIM, Ed C8, P-1749016 Lisbon, PortugalC3  - Chinese Academy of SciencesC3  - Shanghai Astronomical Observatory, CASC3  - Chinese Academy of SciencesC3  - University of Chinese Academy of Sciences, CASC3  - Yunnan Minzu UniversityC3  - University of HertfordshireC3  - Shanghai Normal UniversityC3  - Centre National de la Recherche Scientifique (CNRS)C3  - Universite Clermont Auvergne (UCA)C3  - CNRS - National Institute of Nuclear and Particle Physics (IN2P3)C3  - University of California SystemC3  - University of California IrvineC3  - Universidade de LisboaFU  - China Manned Space [CMS-CSST-2021-A07]; China Manned Space Project [22XD1404200]; Chinese Academy of Sciences Hundred Talents Project; National Key RAMP;D Program of China [E12501100C]; National Natural Science Foundation of China [2019YFA0405501, 2022YFF0503402]; Program of Shanghai Academic/Technology Research Leader [12073059, U2031139]
+FX  - This work was supported by research grants from the China Manned Space Project with No. CMS-CSST-2021-A07 and Program of Shanghai Academic/Technology Research Leader (22XD1404200). We also acknowledge the grants from the National Natural Science Foundation of China (No. 12073059 and No. U2031139), and the National Key R&D Program of China (No. 2019YFA0405501 and No. 2022YFF0503402). RSdS acknowledges the grants from the Chinese Academy of Sciences Hundred Talents Project (E12501100C). We thank the referee for useful comments that have helped improve the paper.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - OCT 20
+PY  - 2023
+VL  - 526
+IS  - 4
+SP  - 6391
+EP  - 6400
+DO  - 10.1093/mnras/stad3181
+C6  - OCT 2023
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001181951600023
+N1  - Times Cited in Web of Science Core Collection:  16
+Total Times Cited:  22
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Luo, ZJ
+AU  - Chen, JZ
+AU  - Chen, Z
+AU  - Zhang, SH
+AU  - Fu, LP
+AU  - Xiao, HB
+AU  - Shu, CG
+TI  - Galaxy Morphology Classification via Deep Semisupervised Learning with Limited Labeled Data
+T2  - ASTROPHYSICAL JOURNAL SUPPLEMENT SERIES
+LA  - English
+KW  - DARK ENERGY SURVEY
+KW  - DIGITAL SKY SURVEY
+KW  - DATA RELEASE
+KW  - NEURAL-NETWORKS
+KW  - STRONG LENSES
+KW  - ZOO
+KW  - IMAGES
+KW  - PARAMETERS
+KW  - MERGERS
+KW  - FIELD
+AB  - Galaxy morphology classification plays a crucial role in understanding the structure and evolution of the Universe. With galaxy observation data growing exponentially, machine learning has become a core technology for this classification task. However, traditional machine learning methods predominantly rely on supervised learning frameworks, and their dependence on large amounts of labeled samples limits practical applications. To address this challenge, we propose an innovative hybrid semisupervised model, Wasserstein GAN for galaxy classification (GC-SWGAN), designed to tackle galaxy morphology classification under conditions of limited labeled data. This model integrates semisupervised generative adversarial networks (GANs) with Wasserstein GAN with gradient penalty, establishing a multitask learning framework. Within this framework, the discriminator and classifier are designed independently while sharing part of the architecture. By collaborating with the generator, the model significantly enhances both classification performance and sample generation capabilities, while also improving convergence and stability during training. Experimental results demonstrate that, on the Galaxy10 DECaLS data set, GC-SWGAN achieves comparable or even superior classification accuracy (exceeding 75%) using only one-fifth of the labeled samples typically required by conventional fully supervised methods. Under identical labeled conditions, the model displays excellent generalization performance, attaining approximately 84% classification accuracy. Notably, in extreme scenarios where only 10% of the data is labeled, GC-SWGAN still achieves high classification accuracy (over 68%), fully demonstrating its stability and effectiveness in low-labeled data environments. Furthermore, galaxy images generated by GC-SWGAN are visually similar to real samples. Our approach provides a new solution to the challenge of needing to manually label large amounts of data in astronomy.
+AD  - Shanghai Normal Univ, Shanghai Key Lab Astrophys, Shanghai 200234, Peoples R ChinaAD  - China Three Gorges Univ, Ctr Astron & Space Sci, Yichang 443000, Peoples R ChinaC3  - Shanghai Normal UniversityC3  - China Three Gorges UniversityFU  - China Manned Space Project [12141302]; MOST divided by National Natural Science Foundation of China (NSFC)https://doi.org/10.13039/501100001809 [20070502400]; National Key Research and Development Program of China [22YF1431500]; National Natural Science Foundation of China [2022YFC2807303]; Program for Professor of Special Appointment (Eastern Scholar) at Shanghai Institutions of Higher Learning [23SG39]; Shanghai Education Development Foundation; Shanghai Municipal Education Commission; Shanghai Science and Technology Foundation Fund [CMS-CSST-2025-A05, CMS-CSST-2025-A07]; Shanghai Science and Technology Fund; Shuguang Program
+FX  - Z.L. acknowledges the support from the Shanghai Science and Technology Foundation Fund (grant No. 20070502400) and the scientific research grants from the China Manned Space Project under grant No. CMS-CSST-2025-A05 and CMS-CSST-2025-A07. S.Z. acknowledges support from the National Natural Science Foundation of China (grant No. 12173026), the National Key Research and Development Program of China (grant No. 2022YFC2807303), the Shanghai Science and Technology Fund (grant No. 23010503900), the Program for Professor of Special Appointment (Eastern Scholar) at Shanghai Institutions of Higher Learning, and the Shuguang Program (23SG39) of the Shanghai Education Development Foundation and Shanghai Municipal Education Commission. L.F. acknowledges the support from the National Natural Science Foundation of China (NSFC 11933002). H.X. acknowledges the support from the National Natural Science Foundation of China (NSFC 12203034), the Shanghai Science and Technology Fund (22YF1431500), and the Shanghai Municipal Education Commission regarding artifical-intelligence-empowered research. This work is also supported by the National Natural Science Foundation of China under grant No. 12141302.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 0067-0049
+SN  - 1538-4365
+J9  - ASTROPHYS J SUPPL S
+JI  - Astrophys. J. Suppl. Ser.
+DA  - JUL 1
+PY  - 2025
+VL  - 279
+IS  - 1
+C7  - 17
+DO  - 10.3847/1538-4365/addb4c
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001520240400001
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  13
+Cited Reference Count:  106
+ER  -
+
+TY  - JOUR
+AU  - Ciprijanovic, A
+AU  - Lewis, A
+AU  - Pedro, K
+AU  - Madireddy, S
+AU  - Nord, B
+AU  - Perdue, GN
+AU  - Wild, SM
+TI  - DeepAstroUDA: semi-supervised universal domain adaptation for cross-survey galaxy morphology classification and anomaly detection
+T2  - MACHINE LEARNING-SCIENCE AND TECHNOLOGY
+LA  - English
+KW  - domain adaptation
+KW  - convolutional neural networks
+KW  - deep learning
+KW  - model robustness
+KW  - galaxy morphological classification
+KW  - sky surveys
+KW  - DARK ENERGY SURVEY
+KW  - ILLUSTRISTNG SIMULATIONS
+KW  - STAR-FORMATION
+KW  - STELLAR MASS
+KW  - ZOO
+KW  - EVOLUTION
+KW  - MATTER
+AB  - Artificial intelligence methods show great promise in increasing the quality and speed of work with large astronomical datasets, but the high complexity of these methods leads to the extraction of dataset-specific, non-robust features. Therefore, such methods do not generalize well across multiple datasets. We present a universal domain adaptation method, DeepAstroUDA, as an approach to overcome this challenge. This algorithm performs semi-supervised domain adaptation (DA) and can be applied to datasets with different data distributions and class overlaps. Non-overlapping classes can be present in any of the two datasets (the labeled source domain, or the unlabeled target domain), and the method can even be used in the presence of unknown classes. We apply our method to three examples of galaxy morphology classification tasks of different complexities (three-class and ten-class problems), with anomaly detection: (1) datasets created after different numbers of observing years from a single survey (Legacy Survey of Space and Time mock data of one and ten years of observations); (2) data from different surveys (Sloan Digital Sky Survey (SDSS) and DECaLS); and (3) data from observing fields with different depths within one survey (wide field and Stripe 82 deep field of SDSS). For the first time, we demonstrate the successful use of DA between very discrepant observational datasets. DeepAstroUDA is capable of bridging the gap between two astronomical surveys, increasing classification accuracy in both domains (up to 40% on the unlabeled data), and making model performance consistent across datasets. Furthermore, our method also performs well as an anomaly detection algorithm and successfully clusters unknown class samples even in the unlabeled target dataset.
+AD  - Fermilab Natl Accelerator Lab, Batavia, IL 60510 USAAD  - Univ Chicago, Dept Astron & Astrophys, Chicago, IL 60637 USAAD  - Argonne Natl Lab, Math & Comp Sci Div, Lemont, IL 60439 USAAD  - Univ Chicago, Kavli Inst Cosmol Phys, Chicago, IL 60637 USAAD  - MIT, Lab Nucl Sci, Cambridge, MA 02139 USAAD  - Lawrence Berkeley Natl Lab, Appl Math & Computat Res Div, Berkeley, CA 94720 USAC3  - United States Department of Energy (DOE)C3  - University of ChicagoC3  - Fermi National Accelerator LaboratoryC3  - University of ChicagoC3  - United States Department of Energy (DOE)C3  - Argonne National LaboratoryC3  - University of ChicagoC3  - Massachusetts Institute of Technology (MIT)C3  - United States Department of Energy (DOE)C3  - Lawrence Berkeley National LaboratoryFU  - DOE Office of Science; DOE Office of Science, Office of Advanced Scientific Computing Research, applied mathematics [DE-AC02-06CH11357]; Fermi Research Alliance, LLC [DE-AC02-07CH11359]; High Velocity AI grant as part of the DOE High Energy Physics Computational HEP program; SciDAC [DE-AC02-06CH11357]; U.S. Department of Energy (DOE), Office of Science, Office of High Energy Physics
+FX  - This manuscript has been supported by Fermi Research Alliance, LLC under Contract No. DE-AC02-07CH11359 with the U.S. Department of Energy (DOE), Office of Science, Office of High Energy Physics. This research has been partially supported by the High Velocity AI grant as part of the DOE High Energy Physics Computational HEP program. This research has been partially supported by the DOE Office of Science, Office of Advanced Scientific Computing Research, applied mathematics and SciDAC programs under Contract No. DE-AC02-06CH11357. This research used resources of the Argonne Leadership Computing Facility at Argonne National Laboratory, which is a user facility supported by the DOE Office of Science.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 2632-2153
+J9  - MACH LEARN-SCI TECHN
+JI  - Mach. Learn.-Sci. Technol.
+DA  - JUN 1
+PY  - 2023
+VL  - 4
+IS  - 2
+C7  - 025013
+DO  - 10.1088/2632-2153/acca5f
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:000978617800001
+N1  - Times Cited in Web of Science Core Collection:  24
+Total Times Cited:  29
+Cited Reference Count:  89
+ER  -
+
+TY  - JOUR
+AU  - Treyer, M
+AU  - Ait-Ouahmed, R
+AU  - Arnouts, S
+AU  - Pasquet, J
+AU  - Bertin, E
+AU  - Desprez, G
+AU  - Picouet, V
+AU  - Sawicki, M
+TI  - The domain adaptation problem in photometric redshift estimation: A solution applied to the HSC Survey
+T2  - ASTRONOMY & ASTROPHYSICS
+LA  - English
+KW  - methods: data analysis
+KW  - methods: numerical
+KW  - galaxies: distances and redshifts
+KW  - GALAXY MORPHOLOGY CLASSIFICATION
+KW  - LEARNING-METHODS
+KW  - DEEP
+KW  - QUASARS
+KW  - DEG(2)
+KW  - CLAUDS
+KW  - LESS
+AB  - Context. The multiband HSC-CLAUDS survey comprises several sky regions with varying observing conditions, only one of which, the COSMOS "Deep", "Ultra Deep" and "Field" (UDF), offers extensive redshift coverage. Aims. We aim to exploit a complete sample of labeled galaxies from the COSMOS UDF at i<25(z less than or similar to 5) to train a convolutional neural network (CNN) and infer more accurate photometric redshifts in the other regions than those currently available from SED-fitting methods. Methods. To address the severe domain mismatch problem that we observed when applying the trained CNN to regions other than the COSMOS UDF, we developed an unsupervised adversarial domain adaptation network that we grafted onto the CNN. The method was validated by three tests: the predicted redshifts were compared to the spectroscopic redshifts that are available for limited samples of mostly bright galaxies; the predicted redshift distributions of the entire galaxy population of a given field in several intervals of magnitude were compared to those of the COSMOS UDF, assumed to be representative; and the redshifts predicted for a sample of galaxies selected by narrow-band filter observations sensitive to [OII] emitters at z similar to 1.47 were compared to those of confirmed [OII] emission line galaxies. Results. The results show successful domain adaptation: the network is able to transfer its redshift classification capability learned from the COSMOS UDF to other regions of HSC-CLAUDS. Accuracy varies depending on magnitude and redshift, following that of the labels we used, but far exceeds that of currently available photometric redshifts. The catalogs of CNN redshifts we inferred for the XMM, DEEP2, and ELAIS fields and for the remaining COSMOS region (similar to 4 million sources in total at i<25) are made public.
+AD  - Aix Marseille Univ, CNRS, CNES, LAM, Marseille, FranceAD  - Univ Montpellier Paul Valery, AMIS, Montpellier, FranceAD  - Univ Montpellier, AgroParisTech, CNRS, Cirad,Inrae,TETIS, Montpellier, FranceAD  - Univ Paris Cite, Univ Paris Saclay, CNRS, CEA,AIM 91191, F-91191 Gif Sur Yvette, FranceAD  - Univ Groningen, Kapteyn Astron Inst, POB 800, NL-9700AV Groningen, NetherlandsAD  - CALTECH, 1200 E Calif Blvd, Pasadena, CA 91125 USAAD  - St Marys Univ, Dept Astron & Phys, 923 Robie St, Halifax, NS B3H 3C3, CanadaAD  - St Marys Univ, Inst Computat Astrophys, 923 Robie St, Halifax, NS B3H 3C3, CanadaC3  - Aix-Marseille UniversiteC3  - Centre National d'Etudes Spatiales (CNES)C3  - Centre National de la Recherche Scientifique (CNRS)C3  - CIRADC3  - Universite de MontpellierC3  - CIRADC3  - Centre National de la Recherche Scientifique (CNRS)C3  - INRAEC3  - Universite Paris SaclayC3  - Universite de MontpellierC3  - AgroParisTechC3  - CEAC3  - Centre National de la Recherche Scientifique (CNRS)C3  - Universite Paris CiteC3  - Universite Paris SaclayC3  - University of GroningenC3  - Kapteyn Astronomical InstituteC3  - California Institute of TechnologyC3  - Saint Marys University - CanadaC3  - Saint Marys University - CanadaFU  -  [ANR-19-CE31-0023]; French National Research Agency (ANR) [2024-AD010414147R1, 2025AD010414147R2, V100]
+FX  - This work was carried out using computing and storage resources at IDRIS thanks to grants 2024-AD010414147R1 and 2025AD010414147R2 awarded by GENCI on the V100 and A100 partitions of the Jean Zay supercomputer. It benefited from the support of the French National Research Agency (ANR) as part of the DEEPDIP project (ANR-19-CE31-0023).
+PU  - EDP SCIENCES S A
+PI  - LES ULIS CEDEX A
+PA  - 17, AVE DU HOGGAR, PA COURTABOEUF, BP 112, F-91944 LES ULIS CEDEX A, FRANCE
+SN  - 0004-6361
+SN  - 1432-0746
+J9  - ASTRON ASTROPHYS
+JI  - Astron. Astrophys.
+DA  - MAR 10
+PY  - 2026
+VL  - 707
+C7  - A105
+DO  - 10.1051/0004-6361/202557504
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001710151000001
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  2
+Cited Reference Count:  60
+ER  -
+
+TY  - JOUR
+AU  - Prakash, P
+AU  - Desai, S
+AU  - Srijith, PK
+TI  - Galaxy morphology classification: Uncertainty modeling and out of distribution detection
+T2  - ASTRONOMY AND COMPUTING
+LA  - English
+KW  - Galaxies
+KW  - Morphology
+KW  - Surveys
+KW  - Machine learning
+KW  - Out of distribution
+KW  - NEURAL-NETWORKS
+KW  - ZOO
+KW  - EVOLUTION
+KW  - IMAGES
+AB  - We present a comprehensive framework for galaxy morphology classification that combines enhanced "out-of-distribution (OOD)" detection with improved uncertainty quantification. Using "Galaxy Zoo DECaLS", we trained a ResNet-34 architecture under three configurations: standard cross-entropy loss as a baseline, IsoMaxPlus (Isotropy Maximization Plus) loss function for OOD detection, and hybrid IsoMaxPlus+Monte Carlo (MC) Dropout for enhanced uncertainty quantification. IsoMaxPlus replaces the conventional SoftMax logits with distance-based class representations, preserving inter-class separability and enabling reliable OOD detection, without requiring additional architectural modifications or hyperparameter tuning. Coalescing IsoMaxPlus with MC Dropout provides a fast Bayesian approximation by performing multiple stochastic forward passes during inference. Our results show that IsoMaxPlus substantially improves OOD detection, increasing TNR@TPR95 by nearly 90% relative to the cross-entropy baseline, while maintaining a competitive accuracy of 97% across nine morphological classes. Additionally, with MC Dropout, the model yields more stable predictions and a reduction in calibration error, providing more reliable uncertainty estimates. The Expected Calibration Error (ECE) is reduced from 0.0095 to 0.0026 (approximate to 73%) for IsoMaxPlus and 0.0033 (approximate to 65%) when combined with MC Dropout, compared to the baseline. Misclassified or underconfident predictions exhibit higher predictive entropy and lower minimum distance scores, providing an interpretable metric for identifying unreliable predictions. IsoMaxPlus does not require additional training or outlier examples during the training process to produce effective separation between "in-distribution (ID)" and OOD samples. These methods are well-suited for current and upcoming large-scale surveys, where reliable automated morphological classification and awareness of uncertainty are essential for identifying rare or previously unseen galaxy morphologies.
+AD  - IIT Hyderabad, Ctr Interdisciplinary Programs, Kandi 502284, Telangana, IndiaAD  - IIT Hyderabad, Dept Phys, Kandi 502284, Telangana, IndiaAD  - IIT Hyderabad, Dept Comp Sci & Engn, Kandi 502284, Telangana, IndiaC3  - Indian Institute of Technology System (IIT System)C3  - Indian Institute of Technology (IIT) - HyderabadC3  - Indian Institute of Technology System (IIT System)C3  - Indian Institute of Technology (IIT) - HyderabadC3  - Indian Institute of Technology System (IIT System)C3  - Indian Institute of Technology (IIT) - HyderabadFU  - IIT Hyderabad; Ministry of Education (MoE), Government of India
+FX  - This work was supported by the Ministry of Education (MoE), Government of India. We appreciate the support of the IIT Hyderabad and Japan International Co-operation Agency (JICA) for access to computing facilities. We are also grateful to the anonymous referee for constructive feedback and many useful comments on the manuscript.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2213-1337
+SN  - 2213-1345
+J9  - ASTRON COMPUT
+JI  - Astron. Comput.
+DA  - JAN
+PY  - 2027
+VL  - 58
+C7  - 101180
+DO  - 10.1016/j.ascom.2026.101180
+C6  - AUG 2026
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001864580600001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Li, GP
+AU  - Xu, TT
+AU  - Li, LP
+AU  - Gao, XJ
+AU  - Liu, ZJ
+AU  - Cao, J
+AU  - Yang, MC
+AU  - Zhou, WH
+TI  - Galaxy morphology classification using multiscale convolution capsule network
+T2  - MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY
+LA  - English
+KW  - methods: data analysis
+KW  - techniques: image processing
+KW  - galaxies: general
+AB  - Classification of galaxy morphology is a hot issue in astronomical research. Although significant progress has been made in the last decade in classifying galaxy morphology using deep learning technology, there are still some deficiencies in spatial feature representation and classification accuracy. In this study, we present a multiscale convolutional capsule network (MSCCN) model for the classification of galaxy morphology. First, this model improves the convolutional layers using a multibranch structure to extract the multiscale hidden features of galaxy images. In order to further explore the hidden information in the features, the multiscale features are encapsulated and fed into the capsule layer. Second, we use a sigmoid function to replace the softmax function in dynamic routing, which can enhance the robustness of MSCCN. Finally, the classification model achieves 97 per cent accuracy, 96 per cent precision, 98 per cent recall, and 97 per cent F1-score under macroscopic averaging. In addition, a more comprehensive model evaluation was accomplished in this study. We visualized the morphological features for the part of sample set that used the t-distributed stochastic neighbour embedding (t-SNE) algorithm. The results show that the model has a better generalization ability and robustness, and it can be effectively used in the galaxy morphological classification.
+AD  - Yunnan Minzu Univ, Sch Math & Comp Sci, Kunming 650504, Peoples R ChinaAD  - Chinese Acad China Sci, Key Lab Struct & Evolut Celestial Objects, Kunming 650011, Peoples R ChinaC3  - Yunnan Minzu UniversityFU  - Astronomical Big Data Joint Research Center; National Astronomical Observatories, Chinese Academy of Sciences and Alibaba Cloud; National Nature Science Foundation of China [61561053]; Scientific Research Foundation Project of Yunnan Education Department [2023J0624]
+FX  - We thank the anonymous referee for valuable and helpful comments and suggestions. This work is supported by the National Nature Science Foundation of China (61561053), and the Scientific Research Foundation Project of Yunnan Education Department (2023J0624). This work is also supported by the Astronomical Big Data Joint Research Center, co-founded by National Astronomical Observatories, Chinese Academy of Sciences and Alibaba Cloud.
+PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 0035-8711
+SN  - 1365-2966
+J9  - MON NOT R ASTRON SOC
+JI  - Mon. Not. Roy. Astron. Soc.
+DA  - MAY 23
+PY  - 2023
+VL  - 523
+IS  - 1
+SP  - 488
+EP  - 497
+DO  - 10.1093/mnras/stad854
+C6  - MAY 2023
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:000995754400013
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  18
+Cited Reference Count:  35
+ER  -
+
+TY  - JOUR
+AU  - Zhu, SW
+AU  - Fang, GW
+AU  - Dai, Y
+AU  - Zhou, CC
+AU  - Zheng, YR
+AU  - Song, J
+AU  - Lu, SY
+AU  - Kong, X
+TI  - Robustness Analysis of USmorph. I. Generalization Efficiency of Unsupervised Strategies and Supervised Learning in Galaxy Morphological Classification
+T2  - ASTROPHYSICAL JOURNAL
+LA  - English
+KW  - AUTOMATIC CLASSIFICATION
+KW  - STAR-FORMATION
+KW  - STELLAR MASS
+KW  - GREEN VALLEY
+KW  - DUST CONTENT
+KW  - EVOLUTION
+KW  - COSMOS
+KW  - ZOO
+KW  - RESOLUTION
+KW  - NETWORKS
+AB  - We conduct a systematic robustness analysis of the hybrid machine learning framework USmorph, which integrates unsupervised and supervised learning for galaxy morphological classification. Although USmorph has already been applied to nearly 100,000 I-band galaxy images in the COSMOS field (0.2 < z < 1.2, I-mag < 25), the stability of its core modules has not been quantitatively assessed. Our tests show that the convolutional autoencoder achieves the best performance in preserving structural information when adopting an intermediate network depth, 5 x 5 convolutional kernels, and a 40D latent representation. The adaptive polar coordinate transform effectively enhances rotational invariance and improves the robustness of downstream tasks. In the unsupervised stage, a bagging clustering number of K = 50 provides the optimal trade-off between classification granularity and labeling efficiency. For supervised learning, we employ GoogLeNet, which exhibits stable performance without overfitting. We validate the reliability of the final classifications through two independent tests: (1) the t-distributed stochastic neighbor embedding visualization reveals clear clustering boundaries in the low-dimensional space; and (2) the morphological classifications are consistent with theoretical expectations of galaxy evolution, with both true and false positives showing unbiased distributions in the parameter space. These results demonstrate the strong robustness of the USmorph algorithm, providing guidance for its future application to the China Space Station Telescope mission.
+AD  - Anqing Normal Univ, Sch Math & Phys, Anqing 246011, Peoples R ChinaAD  - Anqing Normal Univ, Inst Astron & Astrophys, Anqing 246133, Peoples R ChinaAD  - Chinese Acad Sci, Shanghai Astron Observ, 80 Nandan Rd, Shanghai 200030, Peoples R ChinaAD  - Univ Chinese Acad Sci, Sch Astron & Space Sci, 19A Yuquan Rd, Beijing 100049, Peoples R ChinaAD  - Dali Univ, Sch Engn, Dali 671003, Peoples R ChinaAD  - Univ Sci & Technol China, Dept Astron, Hefei 230026, Peoples R ChinaAD  - Univ Sci & Technol China, Sch Astron & Space Sci, Hefei 230026, Peoples R ChinaAD  - Inst Deep Space Sci, Deep Space Explorat Lab, Hefei 230026, Peoples R ChinaAD  - Nanjing Univ, Key Lab Modern Astron & Astrophys, Minist Educ, Nanjing 210093, Peoples R ChinaC3  - Anqing Normal UniversityC3  - Anqing Normal UniversityC3  - Chinese Academy of SciencesC3  - Shanghai Astronomical Observatory, CASC3  - Chinese Academy of SciencesC3  - University of Chinese Academy of Sciences, CASC3  - Dali UniversityC3  - Chinese Academy of SciencesC3  - University of Science & Technology of China, CASC3  - Chinese Academy of SciencesC3  - University of Science & Technology of China, CASC3  - Nanjing UniversityFU  - China Manned Space Program [CMS-CSST-2025-A04]; Cyrus Chun Ying Tang Foundations; Key Laboratory of Modern Astronomy and Astrophysics (Nanjing University) by the Ministry of Education; National Key R&D Program of China [2023YFA1608100]; National Natural Science Foundation of China (NSFC) [12233008, 12503011, 12573012]; Strategic Priority Research Program of the Chinese Academy of Sciences [XDB0550200]; The 111 Project for "Observational and Theoretical Research on Dark Matter and Dark Energy" [B23042]
+FX  - This work is supported by the National Natural Science Foundation of China (NSFC) (grant Nos. 12233008 and 12573012, and Project No. 12503011), the National Key R&D Program of China (grant No. 2023YFA1608100), the Strategic Priority Research Program of the Chinese Academy of Sciences (grant No. XDB0550200), the Cyrus Chun Ying Tang Foundations, and the 111 Project for "Observational and Theoretical Research on Dark Matter and Dark Energy" (B23042), and the China Manned Space Program with grant No. CMS-CSST-2025-A04. S.L. acknowledges the support from the Key Laboratory of Modern Astronomy and Astrophysics (Nanjing University) by the Ministry of Education. The numerical calculations in this paper have been done on the platform of the High Performance Computing of Anqing Normal University.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 0004-637X
+SN  - 1538-4357
+J9  - ASTROPHYS J
+JI  - Astrophys. J.
+DA  - DEC 20
+PY  - 2025
+VL  - 995
+IS  - 2
+C7  - 168
+DO  - 10.3847/1538-4357/ae1979
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001640466000001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  3
+Cited Reference Count:  76
+ER  -
+
+TY  - JOUR
+AU  - Wei, SL
+AU  - Li, YD
+AU  - Lu, W
+AU  - Li, N
+AU  - Liang, B
+AU  - Dai, W
+AU  - Zhang, ZJ
+TI  - Unsupervised Galaxy Morphological Visual Representation with Deep Contrastive Learning
+T2  - PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC
+LA  - English
+KW  - CLASSIFICATION
+AB  - Galaxy morphology reflects structural properties that contribute to the understanding of the formation and evolution of galaxies. Deep convolutional networks have proven to be very successful in learning hidden features that allow for unprecedented performance in the morphological classification of galaxies. Such networks mostly follow the supervised learning paradigm, which requires sufficient labeled data for training. However, the labeling of a million galaxies is an expensive and complicated process, particularly for forthcoming survey projects. In this paper, we present an approach, based on contrastive learning, with aim of learning galaxy morphological visual representation using only unlabeled data. Considering the properties of low semantic information and contour dominated of galaxy images, the feature extraction layer of the proposed method incorporates vision transformers and a convolutional network to provide rich semantic representation via the fusion of multi-hierarchy features. We train and test our method on three classifications of data sets from Galaxy Zoo 2 and SDSS-DR17, and four classifications from Galaxy Zoo DECaLS. The testing accuracy achieves 94.7%, 96.5% and 89.9%, respectively. The experiment of cross validation demonstrates our model possesses transfer and generalization ability when applied to new data sets. The code that reveals our proposed method and pretrained models are publicly available and can be easily adapted to new surveys. (6)
+AD  - Kunming Univ Sci & Technol, Fac Informat Engn & Automat, Kunming 650500, Peoples R ChinaAD  - Kunming Univ Sci & Technol, Comp Technol Applicat Key Lab Yunnan Prov, Kunming 650500, Peoples R ChinaAD  - Chinese Acad Sci, Natl Astron Observ, Beijing 100012, Peoples R ChinaAD  - Kunming Univ Sci & Technol, Fac Sci, Kunming 650500, Peoples R ChinaC3  - Kunming University of Science & TechnologyC3  - Kunming University of Science & TechnologyC3  - Chinese Academy of SciencesC3  - National Astronomical Observatory, CASC3  - Yunnan Astronomical Observatory, NAOC, CASC3  - Kunming University of Science & TechnologyFU  - Chinese Academy of Sciences (CAS) [U1831204, U1931141]; Funds for International Cooperation and Exchange of the National Natural Science Foundation of China [11961141001]; National Key Research and Development Program of China [2020SKA0110300]; National Natural Science Foundation of China [11903009]; National Natural Science Foundation of China (NSFC) [U1831204, U1931141]; Yunnan Ten Thousand Talents Plan Young & Elite Talents Project
+FX  - We thank the referee for useful comments that helped to improve the paper. This work was supported by the National Key Research and Development Program of China (2020SKA0110300), Funds for International Cooperation and Exchange of the National Natural Science Foundation of China (11961141001), and the Joint Research Fund in Astronomy (U1831204, U1931141) under a cooperative agreement between the National Natural Science Foundation of China (NSFC) and the Chinese Academy of Sciences (CAS), National Natural Science Foundation of China (No.11903009). The authors acknowledge financial support from the Yunnan Ten Thousand Talents Plan Young & Elite Talents Project.
+PU  - IOP Publishing Ltd
+PI  - BRISTOL
+PA  - TEMPLE CIRCUS, TEMPLE WAY, BRISTOL BS1 6BE, ENGLAND
+SN  - 0004-6280
+SN  - 1538-3873
+J9  - PUBL ASTRON SOC PAC
+JI  - Publ. Astron. Soc. Pac.
+DA  - NOV 1
+PY  - 2022
+VL  - 134
+IS  - 1041
+C7  - 114508
+DO  - 10.1088/1538-3873/aca04e
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:000892383900001
+N1  - Times Cited in Web of Science Core Collection:  24
+Total Times Cited:  29
+Cited Reference Count:  46
+ER  -
+
+TY  - JOUR
+AU  - Ma, CR
+AU  - Sun, ZC
+AU  - Jing, T
+AU  - Cai, Z
+AU  - Ting, YS
+AU  - Huang, S
+AU  - Li, MY
+TI  - Can AI Dream of Unseen Galaxies? Conditional Diffusion Model for Galaxy Morphology Augmentation
+T2  - ASTROPHYSICAL JOURNAL SUPPLEMENT SERIES
+LA  - English
+KW  - DEEP-LEARNING FRAMEWORK
+KW  - SDSS-IV MANGA
+KW  - STAR-FORMATION
+KW  - TIDAL FEATURES
+KW  - DISK GALAXY
+KW  - BULGE FORMATION
+KW  - SPIRAL ARMS
+KW  - ZOO DUST
+KW  - JWST
+KW  - POPULATION
+AB  - Observational astronomy relies on visual feature identification to detect critical astrophysical phenomena. While machine learning (ML) increasingly automates this process, models often struggle with generalization in large-scale surveys due to the limited representativeness of labeled datasets-whether from simulations or human annotation-a challenge pronounced for rare yet scientifically valuable objects. To address this, we propose a conditional diffusion model to synthesize realistic galaxy images for augmenting ML training data (hereafter GalaxySD). Leveraging the Galaxy Zoo 2 (GZ2) dataset, which contains visual feature-galaxy image pairs from volunteer annotation, we demonstrate that GalaxySD generates diverse, high-fidelity galaxy images that closely adhere to the specified morphological feature conditions. Moreover, this model enables generative extrapolation to project well-annotated data into unseen domains and advance rare object detection. Integrating synthesized images into ML pipelines improves performance in standard morphology classification, boosting completeness and purity by up to 30% across key metrics. For rare object detection, using early-type galaxies with prominent dust lane features (similar to 0.1% in the GZ2 dataset) as a test case, our approach doubled the number of detected instances-from 352 to 872-compared to previous studies based on visual inspection. This study highlights the power of generative models to bridge gaps between scarce labeled data and the vast, uncharted parameter space of observational astronomy and sheds insight for future astrophysical foundation model developments. Our project homepage is available at https://galaxysd-webpage.streamlit.app/.
+AD  - Tsinghua Univ, Tsinghua Shenzhen Int Grad Sch, Shenzhen, Peoples R ChinaAD  - Pengcheng Lab, Dept Strateg & Adv Interdisciplinary Res, Shenzhen, Peoples R ChinaAD  - Tsinghua Univ, Dept Astron, Beijing, Peoples R ChinaAD  - Qinghai Univ, Sch Math & Phys, Xining, Peoples R ChinaAD  - Ohio State Univ, Dept Astron, Columbus, OH 43210 USAAD  - Ohio State Univ, Ctr Cosmol & AstroParticle Phys CCAPP, Columbus, OH 43210 USAC3  - Tsinghua UniversityC3  - University Town of ShenzhenC3  - Tsinghua Shenzhen International Graduate SchoolC3  - Peng Cheng LaboratoryC3  - Tsinghua UniversityC3  - Qinghai UniversityC3  - University System of OhioC3  - Ohio State UniversityC3  - University System of OhioC3  - Ohio State UniversityFU  - MOST divided by National Key Research and Development Program of China (NKPs) [2023YFA1605600]; MOST divided by National Natural Science Foundation of China (NSFC) [12273015, 12433003]; Tsinghua University (THU) [20223080023]
+FX  - Z.S. and S.H. acknowledge support from the National Natural Science Foundation of China (grants Nos. 12273015 and 12433003) and the China Crewed Space Program through its Space Application System. M.L. and Z.C. acknowledge support from the National Key R&D Program of China (grant no. 2023YFA1605600) and Tsinghua University Initiative Scientific Research Program (No. 20223080023). C.M. acknowledges support from the Major Key Project of Peng Cheng Laboratory. The authors thank Hongming Tang, Yanhan Guo, and Huiling Liu for their valuable discussions and constructive comments. We also appreciate the helpful technical feedback provided by Morph AI Inc. The authors acknowledge the Tsinghua Astrophysics High-Performance Computing platform at Tsinghua University for providing computational and data storage resources that have contributed to the research results reported within this paper.
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 0067-0049
+SN  - 1538-4365
+J9  - ASTROPHYS J SUPPL S
+JI  - Astrophys. J. Suppl. Ser.
+DA  - FEB 1
+PY  - 2026
+VL  - 282
+IS  - 2
+C7  - 25
+DO  - 10.3847/1538-4365/ae1f10
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001660932100001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  145
+ER  -
+
+TY  - JOUR
+AU  - Chen, JZ
+AU  - Luo, ZJ
+AU  - Cheng, C
+AU  - Hou, J
+AU  - Zhang, SH
+AU  - Shu, CG
+TI  - Detecting Galactic Rings in the DESI Legacy Imaging Surveys with Semisupervised Deep Learning
+T2  - ASTROPHYSICAL JOURNAL SUPPLEMENT SERIES
+LA  - English
+KW  - DIGITAL SKY SURVEY
+KW  - GALAXY MORPHOLOGY CLASSIFICATION
+KW  - STAR-FORMATION HISTORY
+KW  - DARK ENERGY SURVEY
+KW  - BARRED GALAXIES
+KW  - MERGING GALAXIES
+KW  - DATA RELEASE
+KW  - GAS
+KW  - SPIRALS
+KW  - EVOLUTION
+AB  - The ring structures of disk galaxies are vital for understanding galaxy evolution and dynamics. However, due to the scarcity of ringed galaxies and challenges in their identification, traditional methods often struggle to efficiently obtain statistically significant samples. To address this, this study employs a novel semisupervised deep learning model, GC-SWGAN, aimed at identifying galaxy rings from high-resolution images of the Dark Energy Spectroscopic Instrument (DESI) Legacy Imaging Surveys. We selected over 5000 confirmed ringed galaxies from the Catalog of Southern Ringed Galaxies and the Northern Ringed Galaxies from the GZ2 catalog (GZ2-CNRG), both verified by morphology expert R. J. Buta, to create an annotated training set. Additionally, we incorporated strictly selected nonringed galaxy samples from the Galaxy Zoo 2 data set and utilized unlabeled data from the DESI Legacy Surveys to train our model. Through semisupervised learning, the model significantly reduced reliance on extensive annotated data while enhancing robustness and generalization. On the test set, it demonstrated exceptional performance in identifying ringed galaxies. With a probability threshold of 0.5, the classification accuracy reached 97%, with precision and recall for ringed galaxies at 94% and 93%, respectively. Building on these results, we predicted 750,000 galaxy images from the DESI Legacy Imaging Surveys with r-band apparent magnitudes less than 17.0 and redshifts in the range 0.0005 < z < 0.25, compiling the largest catalog of ringed galaxies to date, containing 62,962 galaxies with ring structures. This catalog provides essential data for subsequent research on the formation mechanisms and evolutionary history of galaxy rings.
+AD  - Shanghai Normal Univ, Shanghai Key Lab Astrophys, Shanghai 200234, Peoples R ChinaAD  - Chinese Acad Sci, Chinese Acad Sci South Amer Ctr Astron, Natl Astron Observ, Beijing 100101, Peoples R ChinaAD  - Chinese Acad Sci, Natl Astron Observ, 20A Datun Rd,, Beijing 100101, Peoples R ChinaAD  - Chinese Acad Sci, CAS Key Lab Opt Astron, Natl Astron Observ, Beijing 100101, Peoples R ChinaC3  - Shanghai Normal UniversityC3  - Chinese Academy of SciencesC3  - National Astronomical Observatory, CASC3  - Yunnan Astronomical Observatory, NAOC, CASC3  - Chinese Academy of SciencesC3  - National Astronomical Observatory, CASC3  - Yunnan Astronomical Observatory, NAOC, CASC3  - Chinese Academy of SciencesC3  - National Astronomical Observatory, CASC3  - Yunnan Astronomical Observatory, NAOC, CASFU  - China Manned Space Project [12141302]; Chinese Academy of Sciences (CAS); Innovation Program of Shanghai Municipal Education Commission [23010503900]; MOST divided by National Natural Science Foundation of China (NSFC)https://doi.org/10.13039/501100001809 [2025GDZKZD04]; National Key Research and Development Program of China; National Natural Science Foundation of China [2022YFC2807303]; Program for Professor of Special Appointment (Eastern Scholar) at Shanghai Institutions of Higher Learning [23SG39]; Shanghai Education Development Foundation; Shanghai Municipal Education Commission; Shanghai Science and Technology Fund [CMS-CSST-2025-A05, CMS-CSST-2025-A07]; Shuguang Program
+FX  - Z.L. acknowledges support from the Innovation Program of Shanghai Municipal Education Commission (grant No. 2025GDZKZD04), the Shanghai Science and Technology Fund (grant No. 22YF1431500), and scientific research grants from the China Manned Space Project with grant Nos. CMS-CSST-2025-A05 and CMS-CSST-2025-A07. C.C. acknowledges support from the National Natural Science Foundation of China (grant No. 12173045). S.Z. acknowledges support from the National Natural Science Foundation of China (grant No. 12173026), the National Key Research and Development Program of China (grant No. 2022YFC2807303), the Shanghai Science and Technology Fund (grant No. 23010503900), the Program for Professor of Special Appointment (Eastern Scholar) at Shanghai Institutions of Higher Learning, and the Shuguang Program (23SG39) of the Shanghai Education Development Foundation and Shanghai Municipal Education Commission. This work is also supported by the National Natural Science Foundation of China under grant No. 12141302. Additionally, this work is sponsored (in part) by the Chinese Academy of Sciences (CAS), through a grant to the CAS South America Center for Astronomy (CASSACA).
+PU  - IOP Publishing Ltd
+PI  - Bristol
+PA  - No.2 The Distillery, Glassfields, Avon Street, Bristol, ENGLAND
+SN  - 0067-0049
+SN  - 1538-4365
+J9  - ASTROPHYS J SUPPL S
+JI  - Astrophys. J. Suppl. Ser.
+DA  - SEP 1
+PY  - 2025
+VL  - 280
+IS  - 1
+C7  - 11
+DO  - 10.3847/1538-4365/adec98
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001564558900001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  3
+Cited Reference Count:  101
+ER  -
+
+TY  - JOUR
+AU  - Ward, C
+AU  - Melchior, P
+AU  - Sampson, ML
+AU  - Burke, CJ
+AU  - Siegel, J
+AU  - Remy, E
+AU  - Birmingham, S
+AU  - Ramey, E
+AU  - van Velzen, S
+TI  - Disentangling transients and their host galaxies with SCARLET2: A framework to forward model multi-epoch imaging
+T2  - ASTRONOMY AND COMPUTING
+LA  - English
+KW  - Methods
+KW  - Data analysis
+KW  - Machine learning
+KW  - Techniques
+KW  - Image processing
+KW  - OPTICAL VARIABILITY
+KW  - AGNS
+KW  - SKY
+AB  - Many science cases for wide-field time-domain surveys rely on accurate identification and characterization of the galaxies hosting transient and variable objects. In the era of the Legacy Survey of Space and Time (LSST) at the Vera C. Rubin Observatory the number of known transient and variable sources will grow by orders of magnitude, and many of these sources will be blended with their host galaxies and neighboring galaxies. A diverse range of applications - including the classification of nuclear and non-nuclear sources, identification of potential host galaxies in deep fields, extraction of host galaxy spectral energy distributions without requiring a transient-free reference image, and combined analysis of photometry from multiple surveys - will benefit from a flexible framework to model time-domain imaging of transients. We describe a time-domain extension of the SCARLET2 scene modeling code for multi-epoch, multi-band, and multi-resolution imaging data to extract simultaneous transient and host galaxy models. SCARLET2 leverages the benefits of data-driven priors on galaxy morphology, is fully GPU compatible, and can jointly model multi-resolution data from ground and space- based surveys. We demonstrate the method on simulated LSST-like supernova imaging, low-resolution Zwicky Transient Facility imaging of tidal disruption events, and Hyper Suprime Cam imaging of variable AGN out to z = 4 in the COSMOS fields. We show that SCARLET2 models provide accurate transient and host galaxy models as well as accurate measurement of host-transient spatial offsets, and demonstrate future applications to the search for 'wandering' massive black holes.
+AD  - Princeton Univ, Dept Astrophys Sci, Princeton, NJ 08544 USAAD  - Princeton Univ, Ctr Stat & Machine Learning, Princeton, NJ 08544 USAAD  - Yale Univ, Dept Astron, 266 Whitney Ave, New Haven, CT 06511 USAAD  - Univ Calif Berkeley, Dept Astron, Berkeley, CA 94720 USAAD  - Leiden Univ, Leiden Observ, Postbus 9513, NL-2300 RA Leiden, NetherlandsC3  - Princeton UniversityC3  - Princeton UniversityC3  - Yale UniversityC3  - University of California SystemC3  - University of California BerkeleyC3  - Leiden ObservatoryC3  - Leiden UniversityC3  - Leiden University - Excl LUMCFU  - LSST Discovery Alliance [AWD1008640]
+FX  - We thank the anonymous reviewers for their helpful feedback that was very beneficial to the paper. Charlotte Ward acknowledges support from the LSST Discovery Alliance under grant AWD1008640 (PI: Ward) .
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2213-1337
+SN  - 2213-1345
+J9  - ASTRON COMPUT
+JI  - Astron. Comput.
+DA  - APR
+PY  - 2025
+VL  - 51
+C7  - 100930
+DO  - 10.1016/j.ascom.2025.100930
+C6  - FEB 2025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001426079800001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  7
+Cited Reference Count:  54
+ER  -
+
