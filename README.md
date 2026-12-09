@@ -2,7 +2,7 @@
 
 Repositorio de planificación y construcción del **Proyecto de Investigación** (etapa previa a Tesis I) para la **Universidad Privada Antenor Orrego (UPAO) — Facultad de Ingeniería — Programa de Estudio de Ingeniería de Computación y Sistemas**.
 
-> **Estado actual:** Estructura documental, plantillas vacías 1:1 y skills normativas/metodológicas listas. **Ninguna sección del proyecto ha sido redactada todavía.** El siguiente paso del flujo de trabajo es la **revisión y recolección previa de literatura blanca** (`literatura/`) antes de redactar el Capítulo II (*Plan de Investigación*).
+> **Estado actual:** **Fase 0 y Fase 1 completadas.** La literatura blanca está congelada en `literatura/gold/` (**`67` fuentes verificadas**: `64` PDFs revisados por pares — `58` Q1, `5` Q2 y `1` doc. técnica arbitrada de Zoobot en JOSS — más `3` obras clásicas fundacionales en libro/capítulo bajo Vía Complementaria PRISMA 2020: Hubble 1936, de Vaucouleurs 1959 y RC3 1991, con `67` fichas, matriz de estado del arte y `referencias.bib`). **Ninguna sección del proyecto en `proyecto-investigacion/` ha sido redactada todavía**; el repositorio está listo para iniciar la **Fase 2 (redacción del Proyecto de Investigación)**.
 
 ---
 
@@ -77,6 +77,6 @@ tesis/
 ## 4. Hoja de Ruta Sugerida
 
 1. **Fase 0 — Configuración y Estructura *(Completada)*:** Mapeo 1:1 del formato `.docx`, creación de las 3 skills normativas/metodológicas y definición de la estructura de carpetas.
-2. **Fase 1 — Revisión de Literatura Blanca *(En curso)*:** Ejecutar búsquedas en bases de datos científicas siguiendo el pipeline Medallón en `literatura/` (`raw/` → `bronze/` [deduplicación, revisado por pares, Q1–Q3, Open Access] → `silver/` [título y abstract] → `gold/` [PDFs finales congelados, fichas, `matriz-estado-del-arte.md` y `referencias.bib`]).
-3. **Fase 2 — Redacción del Proyecto de Investigación:** Completar progresivamente `00-preliminares/`, `01-generalidades/` y `02-plan-de-investigacion/` aplicando las tres skills (`metodologia-sampieri-2018`, `normas-apa-7`, `lineas-investigacion-upao`) y actualizando el estado en [`proyecto-investigacion/INDICE-MAPA-PLANTILLA.md`](proyecto-investigacion/INDICE-MAPA-PLANTILLA.md).
+2. **Fase 1 — Revisión de Literatura Blanca *(Completada — Corpus Gold congelado `64 PDFs + 3 Clásicos = 67`)*:** Ejecutado el pipeline Medallón completo bajo PRISMA 2020 en `literatura/` (Track A: `775 raw → 555 únicos → 325 bronze → 125 silver → 115 PDFs leídos → 64 PDFs congelados en gold/`; Track B: `3` libros/capítulos clásicos fundacionales, con `67` fichas, `matriz-estado-del-arte.md`, `referencias.bib` y `resumen-prisma.md`).
+3. **Fase 2 — Redacción del Proyecto de Investigación *(Siguiente paso)*:** Completar progresivamente `00-preliminares/`, `01-generalidades/` y `02-plan-de-investigacion/` sustentándose exclusivamente en el corpus congelado de `literatura/gold/` y aplicando las tres skills (`metodologia-sampieri-2018`, `normas-apa-7`, `lineas-investigacion-upao`), actualizando [`proyecto-investigacion/INDICE-MAPA-PLANTILLA.md`](proyecto-investigacion/INDICE-MAPA-PLANTILLA.md).
 4. **Fase 3 — Ensamblaje y Revisión Final:** Transferir el contenido validado al entregable Word oficial (`1. Formato de proyecto de tesis - Ingeniería.docx`), verificando corrección de carátula, formato A3 horizontal de la Matriz de consistencia, consistencia APA 7 y tabla de contenidos automática.
