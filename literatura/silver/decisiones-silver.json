@@ -2905,5 +2905,23 @@
     "target_sections": "",
     "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
     "rationale": "Artículo histórico de Edwin Hubble sobre la relación distancia–velocidad radial y expansión cósmica en nebulosas extragalácticas, sin abordar la taxonomía ni clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0555",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Artículo fundacional de Edwin Hubble (1926, ApJ Q1) que establece formalmente la secuencia morfológica original de galaxias (elípticas E0–E7, espirales normales Sa–Sc, espirales barradas SBa–SBc e irregulares), piedra angular de toda la taxonomía morfológica moderna."
+  },
+  {
+    "record_id": "REC-0534",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Artículo fundacional de Gérard de Vaucouleurs (1963, ApJS Q1) que aplica y consolida el sistema revisado de clasificación Hubble–de Vaucouleurs (familias SA/SAB/SB, variedades r/s, etapas S0 a Sm/Im y anillos) sobre 1 500 galaxias brillantes."
   }
 ]
