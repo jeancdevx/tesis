@@ -60,13 +60,13 @@
 
 | Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 4.1. | Tipo de investigación | [4.1-tipo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.1-tipo-de-investigacion.md) | [ ] Pendiente |
-| 4.2. | Método de investigación | [4.2-metodo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.2-metodo-de-investigacion.md) | [ ] Pendiente |
-| 4.3. | Diseño del estudio | [4.3-diseno-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.3-diseno-del-estudio.md) | [ ] Pendiente |
-| 4.4. | Población y muestra | [4.4-poblacion-y-muestra.md](02-plan-de-investigacion/04-marco-metodologico/4.4-poblacion-y-muestra.md) | [ ] Pendiente |
-| 4.5. | Técnicas e instrumentos de recolección de datos | [4.5-tecnicas-e-instrumentos-recoleccion-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.5-tecnicas-e-instrumentos-recoleccion-datos.md) | [ ] Pendiente |
-| 4.6. | Procedimiento de ejecución del estudio | [4.6-procedimiento-de-ejecucion-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.6-procedimiento-de-ejecucion-del-estudio.md) | [ ] Pendiente |
-| 4.7. | Técnicas de procesamiento y análisis de datos | [4.7-tecnicas-de-procesamiento-y-analisis-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.7-tecnicas-de-procesamiento-y-analisis-datos.md) | [ ] Pendiente |
+| 4.1. | Tipo de investigación *(aplicada, cuantitativa, descriptiva)* | [4.1-tipo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.1-tipo-de-investigacion.md) | [x] Completado |
+| 4.2. | Método de investigación *(deductivo; sonda lineal dual)* | [4.2-metodo-de-investigacion.md](02-plan-de-investigacion/04-marco-metodologico/4.2-metodo-de-investigacion.md) | [x] Completado |
+| 4.3. | Diseño del estudio *(no experimental, transeccional descriptivo)* | [4.3-diseno-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.3-diseno-del-estudio.md) | [x] Completado |
+| 4.4. | Población y muestra *(Nair, EFIGI y MaNGA; muestreo combinado)* | [4.4-poblacion-y-muestra.md](02-plan-de-investigacion/04-marco-metodologico/4.4-poblacion-y-muestra.md) | [x] Completado |
+| 4.5. | Técnicas e instrumentos de recolección de datos *(datos secundarios y pipeline reproducible)* | [4.5-tecnicas-e-instrumentos-recoleccion-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.5-tecnicas-e-instrumentos-recoleccion-datos.md) | [x] Completado |
+| 4.6. | Procedimiento de ejecución del estudio *(6 fases reproducibles)* | [4.6-procedimiento-de-ejecucion-del-estudio.md](02-plan-de-investigacion/04-marco-metodologico/4.6-procedimiento-de-ejecucion-del-estudio.md) | [x] Completado |
+| 4.7. | Técnicas de procesamiento y análisis de datos *(métricas, ECE/Brier; Tabla 4)* | [4.7-tecnicas-de-procesamiento-y-analisis-datos.md](02-plan-de-investigacion/04-marco-metodologico/4.7-tecnicas-de-procesamiento-y-analisis-datos.md) | [x] Completado |
 
 #### 5. ASPECTOS ADMINISTRATIVOS
 
@@ -81,11 +81,11 @@
 
 | Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 6. | REFERENCIAS BIBLIOGRÁFICAS (Normas APA 7ma edición) | [6-referencias-bibliograficas.md](02-plan-de-investigacion/06-referencias-bibliograficas/6-referencias-bibliograficas.md) | [ ] Pendiente |
+| 6. | REFERENCIAS BIBLIOGRÁFICAS *(54 fuentes, Normas APA 7.ª edición)* | [6-referencias-bibliograficas.md](02-plan-de-investigacion/06-referencias-bibliograficas/6-referencias-bibliograficas.md) | [x] Completado |
 
 #### 7. ANEXOS
 
 | Numeración exacta en `.docx` | Sección | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 7. — Anexo 1 | Anexo 1. Instrumentos de recolección de datos | [anexo-1-instrumentos-de-recoleccion-de-datos.md](02-plan-de-investigacion/07-anexos/anexo-1-instrumentos-de-recoleccion-de-datos.md) | [ ] Pendiente |
-| 7. — Anexo 2 | Anexo 2. Otros | [anexo-2-otros.md](02-plan-de-investigacion/07-anexos/anexo-2-otros.md) | [ ] Pendiente |
+| 7. — Anexo 1 | Anexo 1. Instrumentos de recolección de datos *(Tablas A1–A2)* | [anexo-1-instrumentos-de-recoleccion-de-datos.md](02-plan-de-investigacion/07-anexos/anexo-1-instrumentos-de-recoleccion-de-datos.md) | [x] Completado |
+| 7. — Anexo 2 | Anexo 2. Otros — Síntesis PRISMA 2020 *(Tabla A3)* | [anexo-2-otros.md](02-plan-de-investigacion/07-anexos/anexo-2-otros.md) | [x] Completado |
