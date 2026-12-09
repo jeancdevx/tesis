@@ -2,8 +2,8 @@
 
 ### 3.1. De acuerdo con la orientación o finalidad
 
-<!-- Indicar y fundamentar el tipo de investigación según su orientación o finalidad (ej. básica o aplicada). -->
+**Investigación aplicada.** El estudio utiliza conocimientos, metodologías y modelos tecnológicos ya establecidos en inteligencia artificial y astroinformática —en particular, el modelo preentrenado de pesos abiertos Zoobot (Walmsley et al., 2023) y la taxonomía morfológica de Hubble–de Vaucouleurs / T-Type (de Vaucouleurs, 1959, 1963; de Vaucouleurs et al., 1991; Hubble, 1926)— para evaluar su comportamiento operativo en un problema concreto de clasificación automática de imágenes astronómicas provenientes de distintos catálogos observacionales, sin pretender formular una nueva teoría fundamental ni diseñar una arquitectura desde cero.
 
 ### 3.2. De acuerdo con la técnica de contrastación
 
-<!-- Indicar y fundamentar el tipo de investigación según la técnica de contrastación (ej. descriptiva, explicativa, experimental, etc.). -->
+**Investigación descriptiva (enfoque cuantitativo y diseño no experimental, transeccional descriptivo).** Conforme a Hernández-Sampieri y Mendoza (2018), el estudio adopta la ruta cuantitativa porque mide de manera objetiva y estandarizada el desempeño del modelo mediante métricas numéricas de clasificación y calibración, y corresponde al alcance descriptivo —el de mayor alcance en el proyecto— porque busca especificar con precisión las propiedades, perfiles y variaciones de desempeño del modelo Zoobot por clase morfológica y a través de distintos dominios observacionales (pp. 108–109). Por su propia naturaleza descriptiva, el diseño es **no experimental y transeccional descriptivo**, dado que no existe manipulación deliberada de variables ni intervención experimental sobre los objetos celestes ni sobre los procesos de captura telescópica; se analizan imágenes y etiquetas de catálogos astronómicos ya existentes en un corte temporal único, realizando descripciones comparativas entre dominios observacionales tal como contemplan Hernández-Sampieri y Mendoza (2018, pp. 174–178).
