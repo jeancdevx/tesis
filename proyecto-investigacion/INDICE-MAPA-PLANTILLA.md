@@ -42,10 +42,10 @@
 
 | Numeración exacta en `.docx` | Sección / Subsecciones | Archivo Markdown | Estado |
 | :--- | :--- | :--- | :---: |
-| 2.1. | Marco histórico | [2.1-marco-historico.md](02-plan-de-investigacion/02-marco-teorico/2.1-marco-historico.md) | [ ] Pendiente |
-| 2.2. | Investigaciones antecedentes relacionadas con el tema | [2.2-investigaciones-antecedentes.md](02-plan-de-investigacion/02-marco-teorico/2.2-investigaciones-antecedentes.md) | [ ] Pendiente |
-| 2.3. (2.3.1., 2.3.2.) | Base teórica (Variable independiente; Variable dependiente) | [2.3-base-teorica.md](02-plan-de-investigacion/02-marco-teorico/2.3-base-teorica.md) | [ ] Pendiente |
-| 2.4. | Definición de términos básicos | [2.4-definicion-de-terminos-basicos.md](02-plan-de-investigacion/02-marco-teorico/2.4-definicion-de-terminos-basicos.md) | [ ] Pendiente |
+| 2.1. | Marco histórico | [2.1-marco-historico.md](02-plan-de-investigacion/02-marco-teorico/2.1-marco-historico.md) | [x] Completado |
+| 2.2. | Investigaciones antecedentes relacionadas con el tema *(8 antecedentes Q1–Q2, 2023–2026, prosa ≤ 3 párr.)* | [2.2-investigaciones-antecedentes.md](02-plan-de-investigacion/02-marco-teorico/2.2-investigaciones-antecedentes.md) | [x] Completado |
+| 2.3. (2.3.1., 2.3.2.) | Base teórica *(2.3.1 Dominios observacionales; 2.3.2 Desempeño de Zoobot en taxonomía Hubble–de Vaucouleurs)* | [2.3-base-teorica.md](02-plan-de-investigacion/02-marco-teorico/2.3-base-teorica.md) | [x] Completado |
+| 2.4. | Definición de términos básicos *(12 términos en orden alfabético, prosa APA 7)* | [2.4-definicion-de-terminos-basicos.md](02-plan-de-investigacion/02-marco-teorico/2.4-definicion-de-terminos-basicos.md) | [x] Completado |
 
 #### 3. HIPÓTESIS Y VARIABLES
 
