@@ -1,0 +1,2909 @@
+[
+  {
+    "record_id": "REC-0001",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aunque utiliza Zoobot sobre imágenes simuladas y reales de JWST, su tarea es la descomposición fotométrica AGN-galaxia anfitriona (regresión de f_AGN) y no la clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0002",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Aunque la tarea objetivo es detección de lentes gravitacionales fuertes en Euclid Q1, evalúa explícitamente el desempeño por transferencia de Zoobot (preentrenado en morfología galáctica heterogénea) frente a otros cuatro modelos ML, demostrando su superioridad como backbone."
+  },
+  {
+    "record_id": "REC-0003",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza un clasificador DL de barras en HSC-SSP únicamente como insumo astrofísico para investigar la alimentación de AGN hasta z~0.8, sin evaluar taxonomía morfológica, métricas del clasificador ni cambio de dominio."
+  },
+  {
+    "record_id": "REC-0004",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla un modelo generativo basado en wavelet scattering para sintetizar imágenes galácticas realistas y calibrar el sesgo de cizalla en weak lensing de Euclid, sin abordar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0005",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Aborda directamente el cambio de dominio (diferencias de SNR y resolución) en clasificación morfológica detallada entre Galaxy Zoo DECaLS y BASS/MzLS mediante adaptación de dominio no supervisada, publicando un catálogo de 248 088 galaxias."
+  },
+  {
+    "record_id": "REC-0006",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Evalúa técnicas de aprendizaje de variedades (LLE, UMAP, t-SNE, PCA) y clasificadores clásicos sobre Galaxy Zoo DECaLS para morfología de forma y textura, contrastando su estructura de agrupamiento con la clasificación astronómica humana."
+  },
+  {
+    "record_id": "REC-0007",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Adapta Zoobot (preentrenado en Galaxy Zoo) para medir morfologías detalladas en imágenes emuladas de Euclid (HST COSMOS / GZ: Hubble), cuantificando variaciones de desempeño por tipo morfológico, tamaño de entrenamiento y cortes de magnitud."
+  },
+  {
+    "record_id": "REC-0008",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Compara seis métodos ML —incluyendo Zoobot— en detección de fusiones galácticas a través de tres dominios (IllustrisTNG, Horizon-AGN y observaciones reales HSC-SSP), cuantificando una caída de 20–40% en recall por domain shift y destacando el mayor F1 de Zoobot."
+  },
+  {
+    "record_id": "REC-0009",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Demuestra en imágenes SDSS de Galaxy Zoo: Clump Scout que usar Zoobot como backbone preentrenado en dominio astronómico supera a backbones preentrenados en ImageNet para la detección de rasgos morfológicos (grumos de formación estelar)."
+  },
+  {
+    "record_id": "REC-0010",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Realiza fine-tuning de Zoobot (preentrenado en GZ DECaLS) con imágenes sintéticas HSC-SSP para clasificar morfologías de fusión en observaciones reales de Subaru HSC-SSP, evaluando precisión y completitud en transferencia cross-survey."
+  },
+  {
+    "record_id": "REC-0011",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo morfológico Galaxy Zoo DESI para 8.67 millones de galaxias en DECaLS, MzLS, BASS y DES usando modelos DL de Zoobot entrenados en votos ciudadanos, constituyendo una referencia central de morfología multi-relevamiento."
+  },
+  {
+    "record_id": "REC-0012",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Aplica directamente la CNN Zoobot al archivo completo de imágenes espaciales HST F814W (126 millones de fuentes) para construir un catálogo probabilístico de 21 926 sistemas de galaxias en interacción."
+  },
+  {
+    "record_id": "REC-0013",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Describe oficialmente el paquete de software de código abierto Zoobot y su arquitectura de modelos profundos preentrenados y adaptables para clasificación morfológica de galaxias, pieza central del objeto de estudio."
+  },
+  {
+    "record_id": "REC-0014",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo visual y de aprendizaje profundo Galaxy Zoo DECaLS (314 000 galaxias), evidenciando cómo la mayor profundidad respecto a SDSS revela rasgos morfológicos adicionales y estableciendo el entrenamiento base de Zoobot."
+  },
+  {
+    "record_id": "REC-0015",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Artículo metodológico seminal que introduce Zoobot y demuestra que el aprendizaje supervisado de representaciones sobre Galaxy Zoo DECaLS permite transfer learning eficaz a nuevas tareas morfológicas con pocas etiquetas, superando a ImageNet."
+  },
+  {
+    "record_id": "REC-0016",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Introduce ASTRONOMALY, un marco general de detección activa de anomalías aplicable a imágenes, curvas de luz y espectros, sin enfocarse en clasificación morfológica de galaxias Hubble/T-Type ni cambio de dominio."
+  },
+  {
+    "record_id": "REC-0017",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Emplea aprendizaje profundo semisupervisado (GC-SWGAN) con etiquetas morfológicas verificadas por R. J. Buta (GZ2-CNRG y CSRG) para clasificar anillos galácticos en imágenes DESI-LS y publicar un catálogo de 62 962 galaxias anilladas."
+  },
+  {
+    "record_id": "REC-0018",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Ajusta (fine-tuning) el modelo preentrenado Zoobot con etiquetas de consenso experto para clasificar 42 965 candidatas a galaxias enanas de bajo brillo superficial en el relevamiento óptico UNIONS."
+  },
+  {
+    "record_id": "REC-0019",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Introduce AstroCLIP, modelo fundacional multimodal auto-supervisado (ViT) sobre DESI y DESI-LS evaluado explícitamente sin fine-tuning en clasificación morfológica de galaxias frente a modelos supervisados y single-modal."
+  },
+  {
+    "record_id": "REC-0020",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Cuantifica controladamente el impacto de la profundidad y resolución de imagen en CNNs morfológicas modeladas para cinco relevamientos reales (SDSS, DECaLS, CFIS, HSC-SSP y LSST) e incluye un experimento explícito de inferencia cross-survey."
+  },
+  {
+    "record_id": "REC-0021",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Compara y valida cruzadamente las clasificaciones morfológicas de DESI+Zoobot frente a KiDS (Galaxy Zoo y expertos) en los campos GAMA, demostrando un sesgo sistemático hacia galaxias 'smooth' en DESI+Zoobot por menor profundidad y resolución."
+  },
+  {
+    "record_id": "REC-0022",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Aplica el marco de aprendizaje profundo Morpheus a imágenes NIR de JWST y compara sus clasificaciones morfológicas con las obtenidas previamente en HST CANDELS, evidenciando reclasificaciones causadas por diferencias de profundidad y resolución."
+  },
+  {
+    "record_id": "REC-0024",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Construye y libera un catálogo morfológico de ~400 000 galaxias en JWST COSMOS-Web mediante aprendizaje profundo siguiendo clases globales de la secuencia de Hubble (esferoides, discos, bulbos, peculiares) y barras estelares."
+  },
+  {
+    "record_id": "REC-0025",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Publica el catálogo morfológico de referencia MDLM-VAC-DR17 para SDSS-IV MaNGA con clasificación basada en escala T-Type, separación fina E/S0, análisis de dispersión en tipos intermedios (-1 < T-Type < 2), incertidumbres k-fold e inspección visual."
+  },
+  {
+    "record_id": "REC-0026",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Propone DBMR-GalaxyNet (ConvNeXt con adaptador equivariante a rotaciones y supervisión auxiliar de descriptores estructurales) logrando alta exactitud en clasificación morfológica fina sobre Galaxy7 y Galaxy10 DECaLS."
+  },
+  {
+    "record_id": "REC-0027",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Introduce AstroSight, un enfoque basado en modelos multimodales grandes de lenguaje afinados para clasificación morfológica en Galaxy Zoo 2 y predicción de atributos estructurales continuos, comparado con CNNs, ViTs y modelos astronómicos."
+  },
+  {
+    "record_id": "REC-0028",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Evalúa empíricamente el efecto de las aumentaciones de imagen y el tamaño del conjunto de entrenamiento al entrenar múltiples versiones de Zoobot sobre 230 000 galaxias de Galaxy Zoo DECaLS, identificando límites de saturación del modelo."
+  },
+  {
+    "record_id": "REC-0029",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Compara directamente EfficientNet con pesos preentrenados de Zoobot frente a pesos de ImageNet en la clasificación de galaxias espirales de Galaxy Zoo 2 por número de brazos, analizando confusiones entre clases y mapas XAI."
+  },
+  {
+    "record_id": "REC-0030",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Entrena y evalúa Zoobot exclusivamente sobre imágenes sintéticas JWST generadas a partir de simulaciones IllustrisTNG para clasificar etapas de fusión, sin vinculación con taxonomía Hubble/T-Type ni validación sobre observaciones reales."
+  },
+  {
+    "record_id": "REC-0031",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se centra en métricas de evaluación para modelos generativos de imágenes sintéticas de galaxias y detección de mode collapse, no en la clasificación morfológica ni evaluación de clasificadores galácticos."
+  },
+  {
+    "record_id": "REC-0032",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Contrasta la clasificación morfológica no supervisada (VQ-VAE + clustering jerárquico) frente a los tipos clásicos de la secuencia de Hubble (E, S0, espirales tempranas/tardías, irregulares), evidenciando la ambigüedad visual intrínseca en clases transicionales."
+  },
+  {
+    "record_id": "REC-0033",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Propone CLIP-GMC preentrenado con pares imagen-texto de SDSS Galaxy Zoo 2 y evalúa su transferibilidad cross-dataset y few-shot en Galaxy10 DECaLS y Galaxy MNIST, comparando directamente exactitud y macro-F1 frente a Zoobot2 (GZ-Evo)."
+  },
+  {
+    "record_id": "REC-0034",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza detecciones de barras generadas por Zoobot en Euclid Q1 como insumo astrofísico para medir la evolución de la fracción de barras con la masa estelar y el corrimiento al rojo, sin evaluar el desempeño del clasificador ni el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0035",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Libera el catálogo morfológico Galaxy Zoo: Cosmic Dawn (>41 000 galaxias en HSC ultraprofundo del campo Euclid Deep Field North) construido combinando voluntarios y aprendizaje activo con Zoobot como conjunto verdad para futuros relevamientos (UNIONS, Rubin)."
+  },
+  {
+    "record_id": "REC-0036",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Entrena una CNN interpretable (Katachi) en imágenes MaNGA para predecir parámetros físicos y reconstruir historias de formación estelar (M*, SFR, t50), sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0037",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica Vision Transformers e inspección ciudadana (Space Warps) a la búsqueda de lentes gravitacionales fuertes en DES Y6, sin relación con morfología galáctica Hubble/T-Type ni Zoobot."
+  },
+  {
+    "record_id": "REC-0038",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Registro duplicado de REC-0034 con título truncado; emplea clasificaciones de barras de Zoobot en Euclid Q1 de manera tangencial para estudiar la evolución astrofísica de la fracción de barras frente a simulaciones."
+  },
+  {
+    "record_id": "REC-0039",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se enfoca exclusivamente en la búsqueda de lentes gravitacionales fuertes en galaxias tardías de canto en UNIONS mediante una CNN entrenada desde cero en simulaciones, sin evaluar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0040",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Actualiza el marco USmorph integrando codificación con el modelo grande preentrenado ConvNeXt, PCA y agrupamiento por votación para clasificar morfología de galaxias en imágenes HST COSMOS con miras a CSST."
+  },
+  {
+    "record_id": "REC-0041",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta TinyLensGPU para acelerar el modelado físico de parámetros de lentes gravitacionales fuertes (radio de Einstein) en simulaciones CSST y SLACS, ajeno a la clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0042",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Demuestra transfer learning cross-survey sin fine-tuning de modelos Transformer (DETR/ViT) entrenados en DES hacia imágenes HSC dos magnitudes más profundas tras normalización de brillo superficial para detectar galaxias de bajo brillo superficial."
+  },
+  {
+    "record_id": "REC-0043",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Ajusta OpenCLIP exclusivamente sobre un conjunto de radio-galaxias (FR-I, FR-II, FR-x, R-type) del relevamiento en radio EMU, fuera del dominio óptico/NIR y la taxonomía Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0044",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa sistemáticamente modelos fundacionales de visión y estrategias de fine-tuning ante cambios de distribución en clasificación de imágenes ópticas de galaxias (junto a datos radio), estableciendo buenas prácticas de adaptación en astrofísica."
+  },
+  {
+    "record_id": "REC-0045",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Trata sobre predicción genómica de modelos de genes eucariotas en biología (Helixer), recuperado erróneamente por mencionar la plataforma bioinformática Galaxy ToolShed."
+  },
+  {
+    "record_id": "REC-0046",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla un modelo de aprendizaje automático para medir la fracción de luz intracúmulo (ICL) en imágenes de cúmulos de galaxias, sin relación con la clasificación morfológica de galaxias individuales."
+  },
+  {
+    "record_id": "REC-0047",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aborda la segmentación y caracterización morfológica de nanopartículas en micrografías de ciencia de materiales usando SAM, mencionando galaxias únicamente como analogía introductoria."
+  },
+  {
+    "record_id": "REC-0048",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Construye catálogos de candidatos a cuásares (CatSouth/CatGlobe) y estima redshifts fotométricos y espectroscópicos con Gaia DR3, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0049",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Compara sistemáticamente backbones preentrenados ligeros (ConvNeXt, EfficientNet, RegNet y modelos de atención) en escenarios de fine-tuning con pocos datos a través de varios dominios incluyendo explícitamente imágenes de galaxias."
+  },
+  {
+    "record_id": "REC-0050",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica redes neuronales bayesianas a la estimación de redshifts a partir de espectros sin rendija simulados para CSST, sin tratar morfología de galaxias en imágenes."
+  },
+  {
+    "record_id": "REC-0052",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone un modelo de difusión condicional (DiffLense) para super-resolución de imágenes de lentes gravitacionales fuertes (HSC a HST), ajeno a la clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0053",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Explora el aprendizaje auto-supervisado de representaciones (BYOL) en imágenes ópticas de Galaxy Zoo DECaLS, validando las características aprendidas mediante clasificación morfológica supervisada y agrupamiento no supervisado."
+  },
+  {
+    "record_id": "REC-0054",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla emuladores neuronales rápidos de espectros de potencia angular cosmológicos para agrupamiento galáctico y lentes débiles, sin relación con morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0055",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Evalúa GPT-4-vision para clasificar resonancias de movimiento medio de asteroides a partir de series temporales, fuera del dominio de morfología extragaláctica."
+  },
+  {
+    "record_id": "REC-0056",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Desarrolla una CNN con atención por capas y convolución deformable entrenada en siete clases de Galaxy Zoo DECaLS (94.5% exactitud, 94.3% F1 macro) y genera un catálogo público de ~71 millones de galaxias en DESI Legacy Surveys DR9."
+  },
+  {
+    "record_id": "REC-0057",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa Convolutional vision Transformer (CvT) en clasificación morfológica de cinco clases bajo distintos niveles de ruido/SNR y valida su desempeño a diferentes redshifts comparando dos dominios observacionales: SDSS GZ2 y HST GZ CANDELS."
+  },
+  {
+    "record_id": "REC-0058",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone un método híbrido (hayate) para estimación de redshifts fotométricos (photo-z) combinando redes neuronales y ajuste de plantillas SED, sin relación con morfología galáctica."
+  },
+  {
+    "record_id": "REC-0059",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Propone una CNN personalizada para clasificar cinco clases morfológicas en Galaxy Zoo 2 (96.83% de exactitud) y la compara sistemáticamente frente a ResNet-50, DenseNet, EfficientNet, Inception y MobileNet mediante métricas estándar."
+  },
+  {
+    "record_id": "REC-0060",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Aplica clustering difuso (Fuzzy C-Means) y métodos explicables (SHAP/LIME) sobre datos de Galaxy Zoo para abordar la incertidumbre inherente a las clasificaciones morfológicas de voluntarios no expertos."
+  },
+  {
+    "record_id": "REC-0062",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Presenta la primera publicación de datos de Radio Galaxy Zoo con 100 185 clasificaciones de fuentes en radio (FIRST y ATLAS), fuera del dominio óptico/NIR Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0063",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Evalúa aprendizaje auto-supervisado (DINO) sobre imágenes de continuo en radio de MeerKAT para clasificación morfológica FRI/FRII de radio-galaxias, fuera del dominio óptico/NIR."
+  },
+  {
+    "record_id": "REC-0064",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica una CNN exclusivamente a la búsqueda de lentes gravitacionales fuertes (SuGOHI-X) en imágenes HSC-SSP, sin tratar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0065",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Entrena y ajusta codificadores Transformer (TEGLIE) para buscar lentes gravitacionales fuertes en el relevamiento KiDS, sin foco en morfología galáctica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0066",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla SFHNet para ajustar diagramas color-magnitud de poblaciones estelares resueltas y medir la historia de formación estelar en galaxias cercanas, ajeno a la clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0069",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Entrena CNNs sobre simulaciones hidrodinámicas IllustrisTNG100 para inferir el contenido y distribución espacial de materia oscura, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0070",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Cuantifica el beneficio estadístico del preentrenamiento en imágenes no astronómicas sobre AlexNet para clasificar la morfología de 14 034 galaxias de SDSS DR4, mejorando exactitud y reduciendo costo computacional."
+  },
+  {
+    "record_id": "REC-0071",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Propone estandarización rotacional mediante PCA y entrenamiento guiado por rasgos específicamente para la clasificación morfológica de radio-galaxias en observatorios de radio."
+  },
+  {
+    "record_id": "REC-0072",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone aprendizaje jerárquico con muestreo ponderado y label smoothing (HIWL) en Galaxy Zoo (96.32% exactitud) para mitigar explícitamente el desbalance de clases y la discrepancia entre clases discretas y transiciones morfológicas continuas."
+  },
+  {
+    "record_id": "REC-0073",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Entrena una red residual equivariante a la quiralidad en SDSS (Galaxy Zoo 1) para clasificar sentido de brazos espirales y la aplica a DESI, mostrando un ~30% más de espirales clasificables por mayor calidad de imagen y corrección de sesgos humanos."
+  },
+  {
+    "record_id": "REC-0074",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Introduce campos neuronales continuos (HERCULENS) para reconstruir potenciales gravitacionales de lentes fuertes en imágenes simuladas HST, sin relación con morfología galáctica."
+  },
+  {
+    "record_id": "REC-0076",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica;4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta GaMPEN para estimar parámetros morfológicos (B/T, radio efectivo) y posteriores bayesianos calibrados (<=5% desviación) en 8 millones de galaxias HSC Wide mediante transfer learning sim-to-real y validación cruzada con catálogos externos."
+  },
+  {
+    "record_id": "REC-0077",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Estudia autenticación continua por dinámica de tecleo en teléfonos inteligentes Samsung Galaxy, constituyendo un falso positivo léxico completamente ajeno a la astrofísica."
+  },
+  {
+    "record_id": "REC-0079",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento;2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Adapta modelos de aprendizaje profundo entrenados en SDSS hacia imágenes espaciales HST-ACS COSMOS (z<1) mediante transfer learning para clasificar 85 378 galaxias en tipos de Hubble (E, S0, Sp, IrrM), destacando la separación de lenticulares S0."
+  },
+  {
+    "record_id": "REC-0080",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Evalúa un sistema clínico de tamizaje de cáncer cervical en Zambia con imágenes tomadas mediante un teléfono Samsung Galaxy J8, totalmente fuera del dominio astrofísico."
+  },
+  {
+    "record_id": "REC-0081",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Diseña la arquitectura ligera EfficientNet-G3 para clasificación morfológica de galaxias en el conjunto Galaxy Zoo Challenge (96.63% exactitud y 97.1% F1), logrando mayor eficiencia paramétrica frente a ResNet y DenseNet."
+  },
+  {
+    "record_id": "REC-0082",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Entrena una CNN (APOGEE Net) sobre espectros estelares para predecir temperatura efectiva, gravedad superficial y metalicidad de estrellas, ajeno a la morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0084",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aborda una intervención didáctica escolar sobre creatividad humana e IA utilizando recursos educativos de Galaxy Zoo, sin evaluación técnica ni catálogo morfológico de galaxias."
+  },
+  {
+    "record_id": "REC-0085",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Evalúa Few-shot Learning basado en redes siamesas frente a AlexNet, VGG16 y ResNet50 en cinco clases morfológicas de Galaxy Zoo, demostrando mayor desempeño en regímenes de entrenamiento con pocos datos etiquetados."
+  },
+  {
+    "record_id": "REC-0086",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Propone reconstrucción de imágenes mediante CNN a partir de datos simulados de interferometría de radio para radio-galaxias, sin vínculo con morfología óptica/NIR."
+  },
+  {
+    "record_id": "REC-0087",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Utiliza transfer learning en imágenes multibanda SDSS para estimar masas totales de cúmulos de galaxias (calibradas en rayos X/SZ), no para clasificar la morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0088",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Entrena CNNs en clasificaciones morfológicas de Galaxy Zoo y emplea mapas de saliencia (SmoothGrad) para extraer rasgos estructurales (barras) y auditar posibles sesgos en los conjuntos de entrenamiento morfológico."
+  },
+  {
+    "record_id": "REC-0089",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Estima redshifts fotométricos (photo-z) a partir de flujos e imágenes simuladas del telescopio CSST mediante redes híbridas MLP-CNN, sin relación con morfología galáctica."
+  },
+  {
+    "record_id": "REC-0090",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla métodos de aprendizaje profundo para detectar cuásares con lente gravitacional cuádruple en el Dark Energy Survey, ajeno a la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0091",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone una CNN para clasificar imágenes SDSS (Galaxy Zoo) en 10 clases detalladas del diapasón extendido de Hubble (Hubble Tuning Fork), logrando 84.73% de exactitud al discriminar subestructuras finas de discos."
+  },
+  {
+    "record_id": "REC-0093",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica aprendizaje no supervisado (attCAE_KNN) sobre Galaxy Zoo exclusivamente para detectar valores atípicos y anomalías astronómicas, sin evaluar clasificación morfológica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0096",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Estima redshifts fotométricos y sus funciones de densidad de probabilidad con redes neuronales bayesianas en simulaciones de CSST, sin tratar clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0097",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Entrena una red de cápsulas en imágenes SDSS con el objetivo principal de estimar redshifts fotométricos (photo-z), usando etiquetas espiral/elíptica solo como variable auxiliar interpretativa sin evaluar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0098",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone un método multimodal (PhotoRedshift-MML) para estimar redshifts fotométricos de cuásares en SDSS DR17, ajeno a la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0099",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Optimiza CNNs para clasificar imágenes médicas de tinciones de Gram en dispositivos móviles Galaxy S10, falso positivo léxico completamente fuera de dominio."
+  },
+  {
+    "record_id": "REC-0100",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes;2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone aprendizaje contrastivo no supervisado (ViT+CNN) de pesos abiertos para representación morfológica galáctica y valida su generalización y transferencia a través de tres conjuntos de datos distintos (Galaxy Zoo 2, SDSS-DR17 y GZ DECaLS)."
+  },
+  {
+    "record_id": "REC-0103",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Compara arquitecturas CNN específicamente para la clasificación morfológica de radio-galaxias en datos de radiotelescopios, fuera del dominio óptico/NIR."
+  },
+  {
+    "record_id": "REC-0104",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Evalúa aprendizaje few-shot y transfer learning (DenseNet) exclusivamente para clasificar morfologías de radio-galaxias (FRI, FRII, Bent, Compact), sin vínculo con morfología óptica/NIR."
+  },
+  {
+    "record_id": "REC-0105",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa CNNs con pesos preentrenados (transfer learning) y morfometría multibanda para clasificar galaxias en S-PLUS DR1 comparando con Galaxy Zoo 1 y analizando adaptabilidad entre relevamientos."
+  },
+  {
+    "record_id": "REC-0106",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se enfoca en separar galaxias de bajo brillo superficial de artefactos instrumentales en lugar de clasificar morfologías galácticas según la taxonomía de Hubble o T-Type."
+  },
+  {
+    "record_id": "REC-0107",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica redes convolucionales para identificar cúmulos de galaxias mediante el efecto Sunyaev–Zel'dovich en mapas milimétricos simulados, sin relación con la morfología óptica/NIR de galaxias."
+  },
+  {
+    "record_id": "REC-0108",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Construye un catálogo morfológico de más de 20 millones de galaxias en DES Y3 mediante CNN entrenada con etiquetas Galaxy Zoo 1, evaluando la degradación de precisión hacia objetos más débiles y mayor redshift."
+  },
+  {
+    "record_id": "REC-0110",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Compara arquitecturas CNN para clasificación morfológica de Hubble en 3 y 4 clases (elíptica, lenticular, espiral e irregular) sobre 14 034 galaxias SDSS clasificadas visualmente y verifica su desempeño en Galaxy Zoo."
+  },
+  {
+    "record_id": "REC-0111",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aborda el crecimiento de estructuras cosmológicas a gran escala sin tratar la clasificación morfológica de galaxias en imágenes astronómicas."
+  },
+  {
+    "record_id": "REC-0112",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Clasifica radiogalaxias gigantes en relevamientos de radio (NVSS y FIRST), fuera del ámbito de la morfología óptica/NIR basada en la taxonomía de Hubble."
+  },
+  {
+    "record_id": "REC-0113",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Se limita a la detección y clasificación de radiogalaxias según la morfología de radio Fanaroff–Riley (FR I y FR II), sin vínculo con la taxonomía óptica de Hubble ni T-Type."
+  },
+  {
+    "record_id": "REC-0116",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Clasifica cúmulos estelares compactos en el relevamiento PHANGS-HST mediante transfer learning, no morfología global de galaxias."
+  },
+  {
+    "record_id": "REC-0117",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla una CNN multiescala para identificar cúmulos estelares en imágenes del HST (LEGUS), sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0118",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza transfer learning basado en Galaxy Zoo Hubble únicamente como insumo para estudiar la dependencia ambiental de la fracción de espirales en HSC-SSP, sin evaluar metodológicamente el modelo ni el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0119",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Identifica estrellas pre-secuencia principal y estima sus edades usando fotometría de Gaia y 2MASS, sin relación con la morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0120",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Ajusta perfiles espectrales de la línea Lyman alfa mediante redes neuronales profundas, ajeno a la clasificación morfológica de galaxias en imágenes."
+  },
+  {
+    "record_id": "REC-0121",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se centra exclusivamente en estimar corrimientos al rojo fotométricos (photo-z) a partir de imágenes en una banda de DESI-LS, sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0122",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone un modelo de difusión condicional (GalaxySD) entrenado en Galaxy Zoo 2 para aumentar datos morfológicos y mejorar la generalización en clasificación morfológica hacia dominios poco muestreados."
+  },
+  {
+    "record_id": "REC-0123",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Revisión comprehensiva de visión por computador astronómica que sintetiza clasificación morfológica de galaxias, benchmarks, métricas, variación de PSF, cambio de dominio, calibración de incertidumbre y modelos fundacionales."
+  },
+  {
+    "record_id": "REC-0124",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Construye un catálogo especializado de galaxias con estructuras polares en DESI DR10 usando CNN como apoyo de búsqueda sin evaluar la taxonomía general de Hubble/T-Type ni el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0125",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Infiere historias de ensamblaje y fracción estelar ex situ a partir de imágenes HSC y simulaciones IllustrisTNG mediante redes invertibles, sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0126",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Revisión desde la taxonomía visual clásica hasta el aprendizaje automático que demuestra cómo banda, resolución y profundidad convierten la morfología medida en una propiedad del sistema galaxia-instrumento-pipeline y exige reportar calibración, incertidumbre y dominio de validez."
+  },
+  {
+    "record_id": "REC-0129",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "media",
+    "target_sections": "2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Desarrolla un marco teórico y experimental sobre errores de calibración de incertidumbre (ECE y ENCE) en redes equivariantes aplicadas a dominios con escasez de datos como la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0134",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se enfoca en la estimación de corrimientos al rojo mediante redes neuronales guiadas por física y ajuste de plantillas, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0135",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Aplica statmorph e inspección visual asistida por aprendizaje profundo sobre ~400 galaxias enanas anfitrionas de AGN para estudiar el origen de la actividad nuclear, sin evaluar metodológicamente modelos de clasificación ni cambio de dominio."
+  },
+  {
+    "record_id": "REC-0138",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "media",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo COSMOS2025 de más de 700 000 galaxias combinando imágenes de JWST, HST y observatorios terrestres que integra mediciones morfológicas por ajuste de perfiles y clasificación mediante aprendizaje automático."
+  },
+  {
+    "record_id": "REC-0140",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone un modelo semisupervisado híbrido (GC-SWGAN) evaluado en Galaxy10 DECaLS para sostener el desempeño de clasificación morfológica de galaxias en escenarios con escasez de datos etiquetados."
+  },
+  {
+    "record_id": "REC-0141",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza la interpretabilidad causal y descomposición de información mutua en la estimación de masa estelar a partir de imágenes SDSS y WISE, sin abordar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0142",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa modelos generativos de traducción inter-dominio entre SDSS y CFHTLS, analizando en qué medida preservan estadísticas morfológicas e información física al mapear imágenes entre relevamientos."
+  },
+  {
+    "record_id": "REC-0143",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Entrena bosques aleatorios sobre imágenes simuladas de TNG y EAGLE para inferir la fracción estelar ex situ de galaxias, sin abordar clasificación morfológica ni taxonomía de Hubble."
+  },
+  {
+    "record_id": "REC-0144",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Evalúa sistemáticamente la robustez y eficiencia de generalización del esquema híbrido USmorph (autoencoder convolucional, clustering y GoogLeNet) en casi 100 000 imágenes de galaxias de COSMOS."
+  },
+  {
+    "record_id": "REC-0146",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla un algoritmo U-Net transformer (CAT-deblender) para desmezclar imágenes de galaxias superpuestas en DECaLS, sin realizar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0147",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Adapta por dominio CNNs entrenadas en HST/WFC3 hacia imágenes JWST/NIRCam (~20 000 galaxias CEERS), cuantificando la concordancia (~90 % early/late) y los sesgos morfológicos sistemáticos entre ambos dominios observacionales."
+  },
+  {
+    "record_id": "REC-0150",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Integra autoencoders variacionales y adaptación de dominio entre DECaLS y BASS+MzLS usando etiquetas de Galaxy Zoo DECaLS para lograr una clasificación morfológica insesgada entre distintos relevamientos ópticos."
+  },
+  {
+    "record_id": "REC-0151",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Propone una red de cápsulas convolucional multiescala (MSCCN) para la clasificación morfológica de galaxias con métricas macro-promediadas de 97 % en exactitud y F1-score."
+  },
+  {
+    "record_id": "REC-0153",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se enfoca en reducir ruido en imágenes individuales de Pan-STARRS mediante autoencoders evaluando la preservación de Gini y M20, sin realizar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0154",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Analiza la vulnerabilidad de modelos de aprendizaje profundo de morfología galáctica ante mayor ruido observacional y perturbaciones de píxel, demostrando ganancias de hasta 23 % en exactitud mediante adaptación de dominio."
+  },
+  {
+    "record_id": "REC-0155",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Emplea simulaciones IllustrisTNG100 y propiedades integrales tabulares para inferir historias de fusión con redes invertibles, sin tratar clasificación morfológica en imágenes observacionales."
+  },
+  {
+    "record_id": "REC-0156",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Evalúa modelos generativos de imágenes de galaxias y prueba la mitigación de domain shift exclusivamente en una tarea de eliminación de ruido (denoising), sin abordar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0157",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Emplea una CNN unidimensional para clasificar espectros ópticos de galaxias Seyfert 1.9 frente a Seyfert 2, ajeno a la clasificación morfológica basada en imágenes."
+  },
+  {
+    "record_id": "REC-0158",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Clasifica galaxias de OTELO y estima redshifts fotométricos utilizando únicamente fotometría tabular óptica e infrarroja (sin imágenes) como alternativa al ajuste SED."
+  },
+  {
+    "record_id": "REC-0159",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Trata exclusivamente la estimación de redshifts fotométricos en el relevamiento S-PLUS mediante aprendizaje automático, sin relación con la morfología galáctica."
+  },
+  {
+    "record_id": "REC-0161",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone un modelo generativo de mapeo cross-survey (SDSS a DES) que traduce imágenes entre dominios observacionales de distinta profundidad preservando rasgos morfológicos clave."
+  },
+  {
+    "record_id": "REC-0162",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aplica métodos de visión por computador a curvas de luz de estrellas binarias eclipsantes, fuera del dominio de la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0163",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Combina redes convolucionales y redes bayesianas (BCNN) para clasificar galaxias en una jerarquía de 10 clases derivada de la secuencia de Hubble, evaluando métricas jerárquicas sobre PGC y APM."
+  },
+  {
+    "record_id": "REC-0164",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Propone un enfoque híbrido de métricas morfométricas (EGG) y CNN que replica catálogos T-Type (~88 %) y clasificaciones visuales (~89 %) en SDSS y demuestra su extensión a imágenes del HST."
+  },
+  {
+    "record_id": "REC-0165",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Analiza críticamente la correspondencia entre las 18 clases de Hubble–de Vaucouleurs del catálogo EFIGI y el aprendizaje automático, evidenciando sensibilidad algorítmica a distribución de luz, inclinación y estrellas de campo."
+  },
+  {
+    "record_id": "REC-0169",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Incorpora un codificador ConvNeXt preentrenado con transfer learning y reducción UMAP dentro de USmorph para clasificar ~100 000 galaxias de COSMOS en cinco tipos morfológicos físicos."
+  },
+  {
+    "record_id": "REC-0170",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Investiga sistemáticamente el impacto del fine-tuning total frente a parcial, el grado de acuerdo entre voluntarios de Galaxy Zoo 1, la jerarquía morfológica y las métricas jerárquicas en el desempeño de CNNs."
+  },
+  {
+    "record_id": "REC-0171",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Evalúa capas convolucionales específicas para morfología galáctica (Focal y Wave) en esquemas de 4 y 11 clases utilizando F1-score ante desbalanceo y pruebas estadísticas no paramétricas."
+  },
+  {
+    "record_id": "REC-0172",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Evalúa a gran escala (hasta 800 448 galaxias combinando GZ1, GZ2, Hubble, CANDELS y DECaLS) la estabilidad de exactitud y F1 de ResNet50, EfficientNetV2S y Cavanagh frente al tamaño muestral y la incertidumbre de consenso."
+  },
+  {
+    "record_id": "REC-0173",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Evalúa un ensamble de agentes de aprendizaje por refuerzo profundo para clasificación morfológica de galaxias en Galaxy Zoo comparado con clasificadores profundos convencionales."
+  },
+  {
+    "record_id": "REC-0174",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Construye un catálogo morfológico homogéneo en DECaLS mediante galmex (índices CAS y MEGG con LightGBM probabilístico) y contrasta su consistencia frente a clasificaciones T-Type por CNN y etiquetas de Galaxy Zoo DECaLS."
+  },
+  {
+    "record_id": "REC-0175",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Compara cinco redes preentrenadas en ImageNet, reducción UMAP y esquemas de agrupamiento por votación dentro de USmorph para optimizar la extracción de rasgos morfológicos no supervisados."
+  },
+  {
+    "record_id": "REC-0176",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Desarrolla aprendizaje autosupervisado con autoencoders variacionales exclusivamente para la morfología Fanaroff–Riley de radiogalaxias en Radio Galaxy Zoo."
+  },
+  {
+    "record_id": "REC-0178",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Estima parámetros estructurales continuos tipo GALFIT (razón bulbo-total, radio efectivo y flujo) exclusivamente para galaxias anfitrionas de AGN en HSC, sin realizar clasificación morfológica taxonómica."
+  },
+  {
+    "record_id": "REC-0179",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Emplea un codificador dual preentrenado de ConvNeXt y Vision Transformer con aprendizaje contrastivo autosupervisado para la clasificación morfológica de galaxias en COSMOS-Web hasta z = 6."
+  },
+  {
+    "record_id": "REC-0180",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta un benchmark comparativo de más de 30 arquitecturas de aprendizaje automático y profundo sobre Galaxy Zoo evaluando precisión, sensibilidad, F1-score, latencia y eficiencia energética."
+  },
+  {
+    "record_id": "REC-0182",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Compara la clasificación morfológica con CNN entre imágenes infrarrojas de WISE y ópticas de SDSS, validando además la consistencia entre catálogos de referencia (HyperLEDA con tipos de Hubble frente a Galaxy Zoo 2)."
+  },
+  {
+    "record_id": "REC-0184",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Extrae representaciones latentes de radiogalaxias en Radio Galaxy Zoo para clasificar tipos Fanaroff–Riley (FR I y FR II), fuera del dominio óptico/NIR y la taxonomía de Hubble."
+  },
+  {
+    "record_id": "REC-0185",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Aplica transfer learning desde simulaciones hacia imágenes reales de HSC Wide mediante PSFGAN y GaMorNet para clasificar galaxias anfitrionas de AGN en dominadas por disco o bulbo analizando dependencia con magnitud y redshift."
+  },
+  {
+    "record_id": "REC-0186",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Compara transfer learning y deep metric learning entrenados en Galaxy Zoo 2 y EFIGI evaluándolos en el catálogo externo no visto Revised Shapley-Ames (RSA) sobre 9 tipos de Hubble, evidenciando brechas entre etiquetas ciudadanas y expertas."
+  },
+  {
+    "record_id": "REC-0187",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Desarrolla AstroVaDEr (VAE con mezcla gaussiana) en imágenes SDSS de Galaxy Zoo 2 para agrupamiento morfológico no supervisado, revelando la sensibilidad de las representaciones latentes a objetos compañeros de campo."
+  },
+  {
+    "record_id": "REC-0188",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica adaptación de dominio adversarial exclusivamente para estimar corrimientos al rojo fotométricos (photo-z) entre campos de HSC-CLAUDS, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0189",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta el modelado directo multi-época SCARLET2 para separar eventos transitorios de sus galaxias anfitrionas, sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0190",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Introduce SIDDA (coautorizado por M. Walmsley) combinando divergencia de Sinkhorn y redes equivariantes para mitigar covariate shift entre telescopios, ruido y PSF en imágenes astronómicas, mejorando exactitud (+40 %) y calibración (ECE y Brier score)."
+  },
+  {
+    "record_id": "REC-0191",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Demuestra adaptación de dominio universal (DeepAstroUDA) para clasificación morfológica de galaxias en 3 y 10 clases entre relevamientos discrepantes (SDSS frente a DECaLS y distinta profundidad), logrando mejoras de hasta 40 % en el dominio destino."
+  },
+  {
+    "record_id": "REC-0192",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Clasifica 46 176 galaxias en imágenes JWST/NIRCam de COSMOS-Web en cinco tipos morfológicos usando codificación dual ConvNeXt+ViT y aprendizaje contrastivo, validado con parámetros Sérsic y no paramétricos."
+  },
+  {
+    "record_id": "REC-0193",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Entrega un catálogo morfológico basado en aprendizaje profundo de 164 314 galaxias en S-PLUS DR3 (98,5 % de pureza entre tempranas y tardías) incorporando un clasificador auxiliar de calidad de imagen."
+  },
+  {
+    "record_id": "REC-0194",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa cinco herramientas de medición estructural en el Euclid Morphology Challenge (1,5 millones de galaxias simuladas), evidenciando degradación sistemática en morfologías realistas no analíticas y sensibilidad a priors."
+  },
+  {
+    "record_id": "REC-0195",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Entrena una CNN en simulaciones IllustrisTNG únicamente para separar post-fusiones de galaxias grumosas con el fin de estimar tasas cosmológicas de fusión en CANDELS, sin abordar taxonomía de Hubble ni evaluar cuantitativamente el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0196",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aborda la clasificación morfológica de espermatozoides humanos en el ámbito biomédico, completamente ajeno a la astrofísica y las galaxias."
+  },
+  {
+    "record_id": "REC-0197",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Propone un modelo ConvNeXt para clasificar morfología de espermatozoides en microscopía biomédica, fuera del dominio astronómico."
+  },
+  {
+    "record_id": "REC-0199",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Integra factorización tensorial en Faster R-CNN (T-Faster R-CNN) validado en Galaxy Zoo DECaLS para reducir complejidad computacional manteniendo el desempeño en clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0200",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Propone la arquitectura DMAGNet entrenada en Galaxy Zoo DECaLS (97,1 % de exactitud en seis clases) y la aplica a más de 14 millones de galaxias de BASS+MzLS en DESI-LS incorporando control de calidad de imágenes."
+  },
+  {
+    "record_id": "REC-0202",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Trata la identificación geomorfológica de fosas de dragado marino mediante imágenes de sonar, ajeno a la astrofísica."
+  },
+  {
+    "record_id": "REC-0204",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Clasifica la morfología de partículas finas atmosféricas en imágenes de microscopía electrónica de transmisión, fuera del dominio astronómico."
+  },
+  {
+    "record_id": "REC-0205",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Clasifica tipos morfológicos de neuronas en imágenes biomédicas mediante fusión difusa de CNNs, ajeno a la clasificación de galaxias."
+  },
+  {
+    "record_id": "REC-0207",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Identifica rasgos morfológicos tridimensionales de remolinos oceánicos en el Mar de China Meridional, fuera del dominio de la astrofísica."
+  },
+  {
+    "record_id": "REC-0208",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone MCL-Galaxy (ResNet-50 con aprendizaje contrastivo por momento y transfer learning) sobre Galaxy Zoo, logrando 90,12 % de exactitud y reduciendo la brecha entre representaciones no supervisadas y supervisadas."
+  },
+  {
+    "record_id": "REC-0210",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Evalúa la clasificación morfológica automática por recuperación de similitud con autoencoder convolucional (TSGICAS) entrenado en SDSS frente a tres catálogos de referencia (GZ2, EFIGI y Nair & Abraham NA10), obteniendo correlaciones de 0,735 a 0,815."
+  },
+  {
+    "record_id": "REC-0211",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aplica algoritmos supervisados a mediciones morfométricas de especies de anfibios (Bufo), completamente fuera del dominio astrofísico."
+  },
+  {
+    "record_id": "REC-0212",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Clasifica configuraciones morfológicas de estrellas binarias eclipsantes a partir de curvas de luz fotométricas (OGLE y Kepler), fuera del ámbito de la morfología galáctica."
+  },
+  {
+    "record_id": "REC-0213",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Evalúa un modelo fundacional de radio para clasificar radiogalaxias en tipos Fanaroff–Riley (FR I y FR II) en Radio Galaxy Zoo, sin relación con la morfología óptica/NIR de Hubble ni T-Type."
+  },
+  {
+    "record_id": "REC-0214",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Modela conjuntamente la distribución de polvo interestelar y la emisión estelar para recuperar SEDs no atenuadas, sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0215",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo visual MaNGA DR17 (10 059 galaxias en 13 tipos de Hubble) combinando imágenes SDSS y DESI Legacy Survey, documentando cómo la mayor profundidad de DESI altera los detalles estructurales visibles y ofreciendo una referencia para ML."
+  },
+  {
+    "record_id": "REC-0217",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Selecciona candidatos a galaxias de bajo brillo superficial (LSBGs) en BASS+MzLS para estudiar su bimodalidad de color y distribución espacial, sin desarrollar ni evaluar clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0218",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea clasificación morfológica por aprendizaje profundo solo como filtro inicial para estudiar el origen astrofísico de galaxias espirales pasivas en cúmulos de HSC-SSP, sin evaluar metodológicamente el modelo ni el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0219",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone una herramienta de búsqueda one-shot con características de ImageNet orientada a la detección de núcleos galácticos activos (AGN) en SDSS, no a la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0237",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Estudia aprendizaje semisupervisado, calibración y cambio de distribución exclusivamente sobre radiogalaxias de Radio Galaxy Zoo, sin vínculo con la morfología óptica/NIR ni la taxonomía de Hubble."
+  },
+  {
+    "record_id": "REC-0242",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Desarrolla un sistema basado en Vision Transformer para identificar especies de plantas combinando imágenes y metadatos ecológicos, fuera del dominio astronómico."
+  },
+  {
+    "record_id": "REC-0243",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aplica segmentación y CNNs para clasificar la morfología de material particulado generado durante la combustión de combustibles sólidos, ajeno a la astrofísica."
+  },
+  {
+    "record_id": "REC-0244",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Aplica adaptación de dominio few-shot a la clasificación morfológica de células sanguíneas en hematología médica, fuera del dominio de la astrofísica y las galaxias."
+  },
+  {
+    "record_id": "REC-0252",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta un catálogo morfológico de ~670 000 galaxias de SDSS generado con CNN entrenadas sobre Nair & Abraham (2010) y GZ2 para predecir T-Type (secuencia de Hubble), probabilidad E/S0 y atributos GZ2 con alta precisión."
+  },
+  {
+    "record_id": "REC-0265",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza clasificaciones existentes de Galaxy Zoo como covariable astrofísica para estudiar el apagado de la formación estelar en el valle verde sin evaluar ni proponer clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0267",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Publica el catálogo de referencia Galaxy Zoo 2 con clasificaciones visuales detalladas para 304 122 galaxias de SDSS, incluyendo medidas de sesgo, precisión y concordancia (>90 %) con tipos T profesionales."
+  },
+  {
+    "record_id": "REC-0270",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta el relevamiento espectroscópico en infrarrojo cercano 3D-HST para corrimientos al rojo y líneas de emisión (menciona 'T-type' solo por una enana marrón espectral), sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0273",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Publica el catálogo oficial Galaxy Zoo 1 con clasificaciones morfológicas visuales de casi 900 000 galaxias de SDSS junto con su análisis fundacional de precisión y corrección de sesgos observacionales."
+  },
+  {
+    "record_id": "REC-0279",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Establece el catálogo de referencia experto de 14 034 galaxias de SDSS DR4 clasificadas visualmente en la escala T-Type de Hubble–de Vaucouleurs y subestructuras, diseñado específicamente para calibrar clasificadores automáticos."
+  },
+  {
+    "record_id": "REC-0295",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Introduce el proyecto fundacional Galaxy Zoo para inspección visual masiva en SDSS, validando la consistencia frente a astrónomos profesionales y demostrando las limitaciones de usar color o concentración como sustitutos morfológicos."
+  },
+  {
+    "record_id": "REC-0310",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea la secuencia de Hubble únicamente como variable de agrupación para estimar tasas de supernovas por unidad de masa en galaxias cercanas."
+  },
+  {
+    "record_id": "REC-0345",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza la evolución astrofísica de la relación tamaño-masa e índices de Sérsic en CEERS/JWST y CANDELS sin evaluar clasificación taxonómica Hubble/T-Type ni desempeño de modelos morfológicos."
+  },
+  {
+    "record_id": "REC-0346",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Genera imágenes sintéticas de la simulación TNG50 para estudiar expectativas de evolución de tamaños en JWST/CEERS a alto corrimiento al rojo, sin clasificación morfológica Hubble/T-Type ni evaluación cross-domain."
+  },
+  {
+    "record_id": "REC-0347",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Presenta la identificación óptica/infrarroja de contrapartes para fuentes de radio del relevamiento LoTSS DR2 mediante Radio Galaxy Zoo, fuera del ámbito de la morfología óptica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0348",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Cataloga y clasifica la morfología de curvas de luz de 4584 estrellas binarias eclipsantes en TESS, fuera del dominio de galaxias."
+  },
+  {
+    "record_id": "REC-0349",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Demuestra que el aprendizaje auto-supervisado contrastivo sobre imágenes multibanda de SDSS aprende representaciones transferibles que superan modelos supervisados en clasificación morfológica de Galaxy Zoo 2 usando de 2 a 4 veces menos etiquetas."
+  },
+  {
+    "record_id": "REC-0350",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Obra precursora directa de Zoobot que introduce CNN bayesianas, un modelo generativo probabilístico de votos de Galaxy Zoo con calibración de posteriores y aprendizaje activo (BALD) para clasificación morfológica escalable."
+  },
+  {
+    "record_id": "REC-0351",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Compara métodos no paramétricos (CyMorph + aprendizaje automático tradicional) frente a aprendizaje profundo en SDSS-DR7/Galaxy Zoo para 2 y 3 clases morfológicas, analizando desbalance de clases y liberando un catálogo de 670 560 galaxias."
+  },
+  {
+    "record_id": "REC-0352",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone el algoritmo general Probabilistic Random Forest para datos astronómicos tabulares con incertidumbre y ruido, sin aplicación a clasificación morfológica de galaxias en imágenes."
+  },
+  {
+    "record_id": "REC-0353",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Desarrolla el clasificador Claran basado en Faster R-CNN exclusivamente para morfologías de fuentes de radio (FIRST y WISE en Radio Galaxy Zoo), sin relación con morfología óptica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0354",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Usa la morfología galáctica únicamente como covariable para analizar la secuencia principal de formación estelar global y localmente resuelta en espectroscopia de campo integral de SDSS-IV MaNGA."
+  },
+  {
+    "record_id": "REC-0355",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa una CNN entrenada en morfologías visuales de SDSS al transferirla sobre imágenes sintéticas tipo SDSS de IllustrisTNG en 4 clases de Hubble (E, S0/a, Sab, Scd), cuantificando incertidumbre y discrepancias morfológicas entre dominios."
+  },
+  {
+    "record_id": "REC-0356",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Presenta la asociación e identificación de contrapartes ópticas/IR para fuentes de radio de LoTSS-DR1 con LOFAR Galaxy Zoo, centrado en radio-fuentes y no en morfología óptica de galaxias."
+  },
+  {
+    "record_id": "REC-0357",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Estudio clave de cambio de dominio cross-survey que demuestra la caída en pureza y completitud al aplicar CNN entrenadas en SDSS directamente sobre imágenes de DES y cómo un ajuste fino con 300–500 galaxias corrige el desfase de PSF, seeing y profundidad."
+  },
+  {
+    "record_id": "REC-0358",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Propone una taxonomía morfológica automática mediante aprendizaje no supervisado basado en píxeles sobre campos profundos de HST y CANDELS (~60 000 galaxias), validando su concordancia con clasificaciones humanas de Galaxy Zoo: CANDELS."
+  },
+  {
+    "record_id": "REC-0359",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia la naturaleza espectroscópica del gas ionizado difuso (ancho equivalente de H-alfa) a lo largo de la secuencia de Hubble en CALIFA, empleando los tipos morfológicos solo como variable astrofísica."
+  },
+  {
+    "record_id": "REC-0360",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Desarrolla AstroCV con redes convolucionales y aumento de datos basado en múltiples conversiones FITS-a-RGB para mejorar la robustez en detección y clasificación morfológica de galaxias entre distintos instrumentos y relevamientos (SDSS, DECam, NGVS, NGFS)."
+  },
+  {
+    "record_id": "REC-0361",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Aplica descomposiciones fotométricas 2D sobre galaxias barradas seleccionadas de Galaxy Zoo para estudiar evolución secular y pseudobulbos, usando el catálogo morfológico solo como insumo astrofísico."
+  },
+  {
+    "record_id": "REC-0362",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza relaciones entre masa de gas HI, masa estelar y tasa de formación estelar en galaxias HI-WISE usando el T-Type únicamente como covariable física."
+  },
+  {
+    "record_id": "REC-0363",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Publica el catálogo de referencia Galaxy Zoo: Hubble para 119 849 galaxias observadas por HST/ACS con atributos vinculados al tipo de Hubble e introduce un método de calibración frente a sesgos de luminosidad y corrimiento al rojo."
+  },
+  {
+    "record_id": "REC-0364",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Investiga la transición espacialmente resuelta hacia la quiescencia y regiones LIER en SDSS-IV MaNGA, utilizando la distinción entre galaxias tempranas y tardías solo para interpretación evolutiva."
+  },
+  {
+    "record_id": "REC-0365",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Estudia la fracción de formación estelar oscurecida por polvo en función de la masa estelar entre z=0 y z=2.5 mediante fotometría UV/IR, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0366",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "media",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Introduce el sistema morfométrico no paramétrico Morfometryka (CASGM extendido, entropía y espiralidad) validado sobre Galaxy Zoo, EFIGI, Nair & Abraham y ~780 000 galaxias de SDSS, vinculando sus índices directamente con el T-Type visual."
+  },
+  {
+    "record_id": "REC-0367",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Construye un catálogo de ciencia ciudadana de cúmulos estelares en la galaxia de Andrómeda (M31) con imágenes de PHAT/HST, sin tratar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0368",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Presenta resultados iniciales de Radio Galaxy Zoo para inspección visual de morfologías de radio y colores infrarrojos de galaxias anfitrionas en FIRST/ATLAS y WISE, ajeno a la morfología óptica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0369",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Trabajo seminal que introduce redes neuronales convolucionales invariantes a rotación para predecir morfologías de Galaxy Zoo (>99 % de acuerdo en galaxias de alto consenso), inaugurando el paradigma moderno de deep learning en morfología galáctica."
+  },
+  {
+    "record_id": "REC-0370",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Usa espirales seleccionadas de SDSS DR7 y Galaxy Zoo 2 para investigar la alineación de sus ejes de espín con el campo de marea a gran escala, sin foco en clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0371",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza modelos cosmológicos teóricos de fuerza entrópica y el parámetro de expansión de Hubble, sin relación alguna con imágenes ni morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0372",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza clasificaciones de Galaxy Zoo: Hubble en COSMOS para medir la evolución cósmica de la fracción de barras estelares con el corrimiento al rojo como estudio astrofísico."
+  },
+  {
+    "record_id": "REC-0373",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Compila una muestra especializada de galaxias de disco de canto en SDSS cruzando catálogos existentes (EFIGI, RC3, Galaxy Zoo) para modelar perfiles estructurales de discos estelares, no una taxonomía morfológica general."
+  },
+  {
+    "record_id": "REC-0374",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Describe la décima liberación de datos espectroscópicos de SDSS-III (estrellas gigantes rojas de APOGEE y espectros de BOSS), sin clasificación morfológica en imágenes."
+  },
+  {
+    "record_id": "REC-0375",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Reporta el descubrimiento de un exoplaneta circumbinario mediante el proyecto ciudadano Planet Hunters en curvas de luz de Kepler, ajeno a morfología galáctica."
+  },
+  {
+    "record_id": "REC-0376",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea clases de Galaxy Zoo para comparar historias de formación estelar derivadas de espectros SDSS entre galaxias espirales y elípticas azules y rojas."
+  },
+  {
+    "record_id": "REC-0377",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Usa etiquetas de Galaxy Zoo como filtro de muestra para modelar las distribuciones de forma tridimensional intrínseca y extinción por polvo en espirales y elípticas de SDSS."
+  },
+  {
+    "record_id": "REC-0378",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia las propiedades del polvo y gas molecular en galaxias tempranas con bandas de polvo seleccionadas mediante Galaxy Zoo, con enfoque puramente astrofísico."
+  },
+  {
+    "record_id": "REC-0379",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza la dependencia ambiental y agrupamiento espacial de barras y bulbos usando el catálogo visual de Galaxy Zoo 2 únicamente como variable astrofísica."
+  },
+  {
+    "record_id": "REC-0380",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Estudia la función de masa estelar y subestelar (enanas marrones de tipo espectral T y objetos de masa planetaria) en el cúmulo sigma Orionis, sin relación con galaxias."
+  },
+  {
+    "record_id": "REC-0381",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta fotometría submilimétrica (250–500 micras) de 323 galaxias cercanas del Herschel Reference Survey para estudiar el medio interestelar y el polvo frío."
+  },
+  {
+    "record_id": "REC-0382",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Publica un catálogo ciudadano de burbujas infrarrojas y regiones de formación estelar en el plano galáctico de la Vía Láctea, ajeno a la morfología extragaláctica."
+  },
+  {
+    "record_id": "REC-0383",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza clasificaciones preliminares de Galaxy Zoo para seleccionar una muestra específica de 275 galaxias candidatas con anillos polares, sin abordar taxonomía Hubble/T-Type general ni clasificación automática."
+  },
+  {
+    "record_id": "REC-0384",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia funciones de luminosidad galáctica según el entorno en SDSS DR7 separando espirales y elípticas, utilizando la morfología únicamente como variable astrofísica."
+  },
+  {
+    "record_id": "REC-0385",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Usa clasificaciones de RC3 y Galaxy Zoo para caracterizar las galaxias anfitrionas de núcleos galácticos activos seleccionados en rayos X duros (Swift BAT)."
+  },
+  {
+    "record_id": "REC-0386",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza gradientes de color, tamaños e índices de Sérsic a z~2 en el HUDF para estudiar la evolución física temprana de la secuencia de Hubble, sin evaluar métodos ni catálogos de clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0387",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Obra fundacional de clasificación morfológica automatizada probabilística (SVM bayesiano en 4 tipos de Hubble: E, S0, Sab, Scd) para ~700 000 galaxias de SDSS DR7, validada frente a catálogos visuales y Galaxy Zoo 1."
+  },
+  {
+    "record_id": "REC-0388",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo de referencia EFIGI de 4458 galaxias locales en SDSS clasificadas por astrónomos a lo largo de toda la secuencia revisada de Hubble (en estrecho acuerdo con RC3) y 16 atributos morfológicos cuantitativos."
+  },
+  {
+    "record_id": "REC-0389",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Investiga la evolución ambiental de galaxias en el supercúmulo de Coma y la Gran Muralla usando una separación visual temprana/tardía únicamente como variable astrofísica."
+  },
+  {
+    "record_id": "REC-0390",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza nubes de condensados en espectros infrarrojos de enanas marrones frías de tipo espectral T (Ross 458C), ajeno al estudio de galaxias."
+  },
+  {
+    "record_id": "REC-0391",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea galaxias espirales clasificadas por Galaxy Zoo para medir el enrojecimiento por polvo en función de la inclinación en SDSS."
+  },
+  {
+    "record_id": "REC-0392",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Estudio pionero en reproducir clasificaciones visuales de Galaxy Zoo en SDSS DR6 mediante redes neuronales artificiales (>90 % de concordancia), demostrando la viabilidad del aprendizaje automático entrenado en GZ para futuros relevamientos."
+  },
+  {
+    "record_id": "REC-0393",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza votos de Galaxy Zoo para construir una muestra de pares en fusión y estimar la fracción astrofísica de fusiones mayores en el universo local, fuera de la taxonomía Hubble/T-Type y del desempeño de modelos."
+  },
+  {
+    "record_id": "REC-0394",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Explora entornos, colores, masas, formación estelar y actividad AGN en galaxias en fusión seleccionadas por Galaxy Zoo con enfoque estrictamente astrofísico."
+  },
+  {
+    "record_id": "REC-0395",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia la evolución cósmica de las fracciones de galaxias espirales y peculiares en la secuencia de Hubble hace 6 Gyr comparando GOODS y SDSS, sin proponer ni evaluar métodos de clasificación."
+  },
+  {
+    "record_id": "REC-0396",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudio astrofísico complementario que usa el catálogo de Nair & Abraham para analizar la dependencia de la fracción de galaxias barradas con la masa estelar y la historia de formación estelar."
+  },
+  {
+    "record_id": "REC-0397",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Deriva longitudes de escala exponenciales en galaxias de disco de SDSS cruzadas con LEDA, usando la morfología solo como covariable para relaciones estructurales."
+  },
+  {
+    "record_id": "REC-0398",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Reporta el descubrimiento de una enana marrón fría de tipo espectral T en UKIDSS DR6, sin vínculo con galaxias ni morfología."
+  },
+  {
+    "record_id": "REC-0399",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Investiga el objeto ionizado peculiar 'Hanny's Voorwerp' descubierto en Galaxy Zoo como posible eco de luz de cuásar, sin tratar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0400",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza el sentido de giro visual de espirales de Galaxy Zoo para probar la isotropía estadística cosmológica a gran escala."
+  },
+  {
+    "record_id": "REC-0401",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza multiplicidad binaria y transición espectral L/T en enanas marrones observadas con HST/NICMOS, sin relación con morfología galáctica."
+  },
+  {
+    "record_id": "REC-0402",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Mide velocidades de rotación espectroscópicas de enanas marrones ultrafrías (tipos M6.5–T8), fuera del ámbito extragaláctico."
+  },
+  {
+    "record_id": "REC-0403",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia la evolución de tamaños, poblaciones estelares y dispersión de color interna en el HDF-N para rastrear el surgimiento astrofísico de la secuencia de Hubble a alto redshift."
+  },
+  {
+    "record_id": "REC-0404",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza propiedades de polvo frío y funciones de luminosidad submilimétrica a lo largo de la secuencia de Hubble en el relevamiento SLUGS, usando la morfología solo como covariable."
+  },
+  {
+    "record_id": "REC-0405",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta datos espectrofotométricos ópticos integrados de 333 galaxias del cúmulo de Virgo sin abordar clasificación morfológica en imágenes."
+  },
+  {
+    "record_id": "REC-0406",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Compila un catálogo de contenido de gas y polvo del medio interestelar en 1916 galaxias normales parametrizado a lo largo de la secuencia de Hubble."
+  },
+  {
+    "record_id": "REC-0407",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia la relación entre densidad ambiental y tasa de formación estelar (H-alfa) en SDSS EDR, mencionando el índice de concentración solo como aproximación auxiliar de tipo morfológico."
+  },
+  {
+    "record_id": "REC-0408",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "media",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Estudio clásico del relevamiento OSU que compara clasificaciones en la secuencia de Hubble entre banda óptica B e infrarrojo cercano H, demostrando un desplazamiento sistemático de ~1 unidad T-Type dependiente de la banda observacional."
+  },
+  {
+    "record_id": "REC-0409",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza fracciones de masa de gas H I, poblaciones estelares y evolución astrofísica en galaxias enanas de bajo brillo superficial sin abordar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0412",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Presenta fotometría superficial UBR y perfiles de color de ~200 galaxias cercanas usando la secuencia de Hubble solo como eje de muestreo para estudiar formación estelar y metalicidad."
+  },
+  {
+    "record_id": "REC-0413",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Se enfoca en imágenes H-alfa y formación estelar masiva en 27 espirales tempranas (Sa-Sab), utilizando los catálogos de Hubble de manera tangencial como contexto astrofísico."
+  },
+  {
+    "record_id": "REC-0414",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Reporta un relevamiento espectroscópico seleccionado en ultravioleta para estimar la tasa local de formación estelar y la función de luminosidad UV, sin tratar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0422",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Obra seminal que formaliza redes neuronales artificiales y PCA para la clasificación morfológica automatizada de galaxias en escala continua T-Type y probabilidades bayesianas a posteriori, logrando acuerdo comparable al de expertos humanos."
+  },
+  {
+    "record_id": "REC-0427",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "media",
+    "target_sections": "2.1 Marco histórico; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Trabajo clásico que propone la clasificación morfológica automatizada en tipos tempranos y tardíos mediante índice de concentración y brillo superficial medio (≥85 % de acierto), sentando bases para métodos cuantitativos posteriores."
+  },
+  {
+    "record_id": "REC-0432",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza los tipos de Hubble de 983 espirales del Nearby Galaxies Catalog exclusivamente como covariable astrofísica para evaluar tasas y eficiencia de formación estelar con datos IRAS y CO."
+  },
+  {
+    "record_id": "REC-0433",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Investiga la dependencia astrofísica de la actividad AGN respecto a fuerza de barra y clases de brazos espirales en galaxias Sa-Sd de MaNGA sin evaluar clasificadores morfológicos ni cambio de dominio."
+  },
+  {
+    "record_id": "REC-0434",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Aplica bispectro de wavelets únicamente sobre galaxias simuladas para estimar parámetros físicos de fusiones (razón de masa y tiempo), sin vínculo con taxonomía Hubble/T-Type ni evaluación sobre datos reales."
+  },
+  {
+    "record_id": "REC-0435",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Entrena y evalúa una CNN exclusivamente en imágenes sintéticas de IllustrisTNG50 tipo CANDELS para detección binaria de fusiones galácticas, sin abordar clasificación morfológica Hubble/T-Type ni validación cuantitativa en observaciones."
+  },
+  {
+    "record_id": "REC-0436",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea Zoobot únicamente como herramienta auxiliar para seleccionar 698 fusiones en 4MOST CHANCES y analizar su distancia astrofísica a filamentos cósmicos, sin evaluar el desempeño del modelo."
+  },
+  {
+    "record_id": "REC-0437",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Evalúa la reconstrucción tridimensional de la red cósmica usando muestras espectroscópicas H-alfa simuladas de Euclid, ajeno a la clasificación morfológica de galaxias en imágenes."
+  },
+  {
+    "record_id": "REC-0438",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta una descripción general del lanzamiento Euclid Q1 (áreas observadas, fotometría, máscaras y acceso a datos) sin abordar específicamente clasificación morfológica ni evaluación de modelos."
+  },
+  {
+    "record_id": "REC-0439",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Detalla el pipeline MERge de detección de fuentes y fotometría multi-longitud de onda de Euclid Q1, tratando la morfología solo como metadato auxiliar sin evaluar taxonomía ni clasificadores."
+  },
+  {
+    "record_id": "REC-0440",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el primer catálogo oficial de morfología visual de Euclid Q1 (378 000 galaxias) construido mediante ajuste fino de los modelos fundacionales Zoobot sobre anotaciones de Galaxy Zoo, evidencia central de transferencia de Zoobot al dominio espacial."
+  },
+  {
+    "record_id": "REC-0441",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Busca sistemáticamente núcleos secundarios y candidatos a binarias de agujeros negros supermasivos en galaxias tempranas de Euclid Q1, fuera del foco de clasificación morfológica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0442",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Construye el catálogo morfológico paramétrico de perfiles de Sérsic de Euclid Q1 (VIS y NISP), evaluando su consistencia frente a HST, diferencias sistemáticas entre bandas ópticas e infrarrojas y la separación entre galaxias tempranas y tardías."
+  },
+  {
+    "record_id": "REC-0443",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Realiza un censo observacional específico de galaxias enanas en EDF-N de Euclid Q1 para estudiar su distribución ambiental, sin abordar clasificación morfológica general Hubble/T-Type ni aprendizaje profundo."
+  },
+  {
+    "record_id": "REC-0444",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Evalúa el modelo fundacional multimodal auto-supervisado AstroPT sobre ~300 000 imágenes ópticas/IR y SEDs de Euclid Q1 en clasificación morfológica frente a baselines supervisados, cuantificando además el impacto de añadir bandas infrarrojas."
+  },
+  {
+    "record_id": "REC-0445",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone el pipeline iterativo AgileLens basado en VGG16 exclusivamente para la identificación de lentes gravitacionales fuertes en Euclid Q1, ajeno a la morfología galáctica y a Zoobot."
+  },
+  {
+    "record_id": "REC-0446",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza CNN entrenadas en simulaciones para detectar fusiones en Euclid Q1 como insumo de un estudio astrofísico estadístico sobre su conexión con núcleos galácticos activos, sin evaluar taxonomía Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0447",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Desarrolla un modelo de aprendizaje profundo para estimar la fracción de contribución puntual de AGN (f_PSF) en Euclid Q1, sin realizar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0448",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Reporta el descubrimiento y modelado de cuatro candidatos a lentes gravitacionales de doble plano de fuente en Euclid Q1, fuera del ámbito de clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0449",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Presenta un catálogo de 497 lentes gravitacionales fuertes en Euclid Q1 mediante Space Warps y modelos de detección de lentes, sin evaluar clasificación morfológica ni transferibilidad de Zoobot."
+  },
+  {
+    "record_id": "REC-0450",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Evalúa clasificadores en ensamble (ciencia ciudadana y redes neuronales) específicamente para detección de lentes gravitacionales fuertes en Euclid Q1, sin relación con morfología Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0451",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Cuantifica la brecha simulación-observación exclusivamente en la detección de lentes gravitacionales fuertes en Euclid Q1, sin tratar clasificación morfológica de galaxias ni modelos tipo Zoobot."
+  },
+  {
+    "record_id": "REC-0452",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Introduce el modelo fundacional astronómico FAMA (masked autoencoder) junto a un benchmark estandarizado que incluye clasificación de galaxias, demostrando transferibilidad robusta entre distintos instrumentos para mitigar el cambio de dominio."
+  },
+  {
+    "record_id": "REC-0453",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza relaciones de escala entre agujeros negros supermasivos y masa estelar en 2435 galaxias de disco de DESI usando su morfología solo como criterio de selección astrofísico."
+  },
+  {
+    "record_id": "REC-0454",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Usa los conteos de brazos espirales ya catalogados por Euclid Zoobot como covariable astrofísica para correlacionarlos con concentración, masa estelar y formación estelar, sin evaluar el rendimiento clasificatorio del modelo."
+  },
+  {
+    "record_id": "REC-0455",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Aplica aprendizaje por transferencia mediante ajuste fino de Zoobot sobre 7042 espirales de SDSS DR18 para clasificar asimetría de disco (lopsidedness), reportando 87 ± 0.02 % de exactitud promedio en diez pruebas independientes."
+  },
+  {
+    "record_id": "REC-0456",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "alta",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Establece un pipeline escalable y contratos de evaluación reproducibles sobre 365 513 recortes de Galaxy Zoo Euclid Q1 con representaciones preentrenadas DINOv2 ViT-S/14, cuantificando macro-F1, R² y degradación por desbalance en espirales."
+  },
+  {
+    "record_id": "REC-0457",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_4_metricas_catalogos",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Compara cuantitativamente clasificadores morfológicos no paramétricos (Gini, M20, C) frente a CNN de última generación en imágenes simuladas y reales de HSC-SSP, evaluando su robustez ante nuevos datos y cambios de corrimiento al rojo."
+  },
+  {
+    "record_id": "REC-0459",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Evalúa explícitamente la transferibilidad de modelos de visión preentrenados con Galaxy Zoo frente a ImageNet y entrenamiento desde cero en otro dominio observacional astronómico (alertas de dominio temporal), demostrando superioridad del preentrenamiento astronómico."
+  },
+  {
+    "record_id": "REC-0460",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Estudia el efecto del entorno del cúmulo de Virgo y filamentos sobre radios de barras galácticas en DESI mediante análisis de Fourier, sin abordar clasificación morfológica ni desempeño de modelos."
+  },
+  {
+    "record_id": "REC-0461",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea un modelo Zoobot ajustado solo como filtro de selección de 593 espirales en JWST para analizar la evolución astrofísica de ángulos de paso con SpArcFiRe, sin evaluar el desempeño del clasificador."
+  },
+  {
+    "record_id": "REC-0462",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Adopta el modelo fundacional Zoobot como backbone extractor de características en imágenes multibanda (ugrizy) de HSC-SSP y CLAUDS para detección de subestructuras galácticas, validando cuantitativamente su transferencia (completitud ≥0.9, pureza ≥0.8)."
+  },
+  {
+    "record_id": "REC-0463",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza un catálogo morfológico existente del DESI Legacy Survey como variable explicativa para estudiar correlaciones astrofísicas entre AGN, fuerza de barra y prominencia del bulbo."
+  },
+  {
+    "record_id": "REC-0464",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_3_domain_shift",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Cuantifica directamente cómo condiciones observacionales y bandas fotométricas tipo Euclid (VIS, NISP y RGB) degradan el desempeño morfológico de Zoobot en detección de barras (31/141 recuperadas frente a 80/141 en A2), aportando evidencia directa de sensibilidad al dominio."
+  },
+  {
+    "record_id": "REC-0465",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_2_zoobot_dl",
+    "priority": "media",
+    "target_sections": "2.2 Antecedentes",
+    "exclusion_code": "",
+    "rationale": "Construye el catálogo morfológico EGIDE de 149 215 galaxias de canto en DESI Legacy Imaging Survey DR10 mediante ajuste fino del modelo Zoobot entrenado en Galaxy Zoo y validación manual posterior."
+  },
+  {
+    "record_id": "REC-0466",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Investiga la evolución cósmica de la fracción y longitud de barras en JWST NIRCam (1 ≤ z ≤ 4) mediante inspección visual, sin abordar taxonomía Hubble/T-Type ni evaluación de clasificadores automatizados."
+  },
+  {
+    "record_id": "REC-0467",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Aplica un detector de grumos basado en Zoobot como herramienta auxiliar para medir la fracción astrofísica de galaxias grumosas respecto a masa estelar y sSFR en CLAUDS y HSC-SSP, sin evaluar el modelo."
+  },
+  {
+    "record_id": "REC-0468",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Aplica aprendizaje auto-supervisado (BYOL) y activo (Astronomaly) sobre imágenes KiDS DR4 exclusivamente para descubrir lentes gravitacionales fuertes, sin relación con morfología galáctica ni Zoobot."
+  },
+  {
+    "record_id": "REC-0469",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Combina ajuste de SED y descomposición de imagen con aprendizaje profundo en JWST COSMOS-Web para estimar la fracción de contribución de AGN, ajeno a la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0470",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Se centra en reconstrucción de superresolución astronómica mediante CNN/Transformer y GAN (PSNR/SSIM) usando identificación de galaxias interactuantes solo como prueba secundaria, sin abordar taxonomía Hubble/T-Type ni evaluación cross-survey."
+  },
+  {
+    "record_id": "REC-0471",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Clasifica visualmente 1189 anfitrionas de AGN en rayos X duros (BASS) con el objetivo astrofísico de estudiar preferencias morfológicas y alimentación de AGN, sin evaluar clasificación automatizada ni cambio de dominio."
+  },
+  {
+    "record_id": "REC-0472",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Evalúa redes CNN para la búsqueda de lentes gravitacionales fuertes en observaciones tempranas de Euclid en el campo de Perseo, fuera del ámbito de clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0473",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Aplica técnicas de superresolución en imágenes Subaru HSC para estudiar la dependencia ambiental de fusiones galácticas a z ~ 2–5, sin evaluar taxonomía Hubble/T-Type ni modelos de clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0474",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Busca anomalías astrofísicas raras (lentes, galaxias medusa y fusiones) en ~100 millones de recortes del Hubble Legacy Archive con AnomalyMatch, sin foco en clasificación morfológica Hubble/T-Type ni Zoobot."
+  },
+  {
+    "record_id": "REC-0475",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone redes interpretables de características dispersas (SFNet) para predecir propiedades espectroscópicas como razones de líneas de emisión y metalicidad desde recortes de imagen, sin realizar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0476",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Compila y segmenta corrientes estelares y rasgos de marea tenues en imágenes residuales de DESI (STRRINGS) para restringir halos de materia oscura, fuera del alcance de clasificación morfológica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0477",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Ajusta Zoobot con etiquetas de Galaxy Cruise solo para seleccionar fusiones en HSC-SSP y estudiar su relación astrofísica con formación estelar y AGN mediante ProSpect, sin evaluar métricas de desempeño del clasificador."
+  },
+  {
+    "record_id": "REC-0478",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Utiliza detecciones de grumos de formación estelar mediante Faster R-CNN en SDSS para estudiar astrofísicamente su prevalencia frente a la densidad ambiental y sSFR, sin abordar clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0479",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Comentario en Nature Astronomy dedicado exclusivamente a los descubrimientos de lentes gravitacionales fuertes con Euclid, ajeno a la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0480",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea etapas morfológicas de interacción en COSMOS como variable astrofísica para analizar escalas temporales de formación estelar y crecimiento de agujeros negros supermasivos."
+  },
+  {
+    "record_id": "REC-0481",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Evalúa la escalabilidad de Astronomaly (isolation forest y aprendizaje activo) para búsqueda de anomalías en 4 millones de imágenes DECaLS, sin foco en clasificación morfológica Hubble/T-Type ni evaluación cross-domain de Zoobot."
+  },
+  {
+    "record_id": "REC-0482",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Analiza astrofísicamente cómo el entorno de grupos y cúmulos (densidad local, dispersión de velocidades y masa) afecta la fracción de fusiones galácticas, sin evaluar clasificación morfológica."
+  },
+  {
+    "record_id": "REC-0483",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Propone un método general de detección personalizada de anomalías mediante aprendizaje activo profundo (ahunt) probado en MNIST, CIFAR10 y DECaLS, ajeno a la clasificación morfológica Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0484",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_RADIO_O_SIMULACION_PURA",
+    "rationale": "Construye una taxonomía semántica mediante procesamiento de lenguaje natural exclusivamente para morfología de radiogalaxias en Radio Galaxy Zoo EMU, fuera del dominio óptico/NIR de Hubble."
+  },
+  {
+    "record_id": "REC-0485",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Estudio de biología evolutiva e ictiología sobre morfología alimentaria y biomecánica mandibular en peces lepidófagos, completamente ajeno a la astrofísica."
+  },
+  {
+    "record_id": "REC-0486",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Genera un catálogo de corrimientos al rojo fotométricos y masas estelares en DESI Legacy Imaging Surveys mediante kNN y ajuste de poblaciones estelares, sin abordar clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0487",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "1.1 Planteamiento; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Presenta el catálogo morfológico de referencia SDSS-IV MaNGA Deep Learning Morphology (MDLM-VAC) en escala T-Type con separación fina E/S0 junto con PyMorph, validando su mayor confiabilidad y consistencia fotométrica y cinemática."
+  },
+  {
+    "record_id": "REC-0488",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Compila un catálogo de distribuciones espectrales de energía y poblaciones estelares en 11 bandas para galaxias SDSS (RCSED), enlazando clasificaciones preexistentes de Galaxy Zoo solo como metadato auxiliar."
+  },
+  {
+    "record_id": "REC-0489",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_FUERA_DOMINIO",
+    "rationale": "Analiza albedos infrarrojos y esquemas taxonómicos espectrofotométricos (Tholen, Bus-DeMeo) de asteroides del sistema solar en NEOWISE, fuera del dominio de galaxias."
+  },
+  {
+    "record_id": "REC-0490",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_USO_TANGENCIAL",
+    "rationale": "Emplea la morfología visual de Galaxy Zoo en SDSS DR6 únicamente como filtro para seleccionar y caracterizar astrofísicamente una muestra de 204 galaxias tempranas azules con formación estelar."
+  },
+  {
+    "record_id": "REC-0491",
+    "decision": "INCLUDE",
+    "thematic_axis": "eje_1_taxonomia",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica; 4. Marco metodológico",
+    "exclusion_code": "",
+    "rationale": "Construye uno de los catálogos visuales de referencia clásicos de clasificación morfológica de galaxias en SDSS DR3 (2253 galaxias brillantes completas hasta r = 16 en banda g), base fundamental de verdad terreno para taxonomía de Hubble/T-Type."
+  },
+  {
+    "record_id": "REC-0492",
+    "decision": "INCLUDE",
+    "thematic_axis": "fundacional",
+    "priority": "alta",
+    "target_sections": "2.1 Marco histórico; 2.2 Antecedentes; 2.3 Base teórica",
+    "exclusion_code": "",
+    "rationale": "Estudio pionero que introduce por primera vez las redes neuronales artificiales para la clasificación morfológica automatizada de galaxias en cinco clases de Hubble (E, S0, Sa+Sb, Sc+Sd, Irr) interpretadas como probabilidades bayesianas."
+  },
+  {
+    "record_id": "REC-0502",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Analiza fotometría UBV, curvas de luz, enrojecimiento y módulo de distancia de la supernova tipo II SN 1979c en M100, sin relación con la clasificación morfológica de galaxias."
+  },
+  {
+    "record_id": "REC-0529",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Revisa la distribución espacial y el agrupamiento jerárquico a gran escala de galaxias y cúmulos (0.1–100 Mpc), sin tratar taxonomía ni clasificación morfológica galáctica."
+  },
+  {
+    "record_id": "REC-0530",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Reanaliza conteos de galaxias de Hubble y Lick para modelar la función de absorción y extinción galáctica de la Vía Láctea, ajeno a la morfología de galaxias."
+  },
+  {
+    "record_id": "REC-0552",
+    "decision": "EXCLUDE",
+    "thematic_axis": "",
+    "priority": "",
+    "target_sections": "",
+    "exclusion_code": "EXC_ASTRO_NO_MORFOLOGIA",
+    "rationale": "Artículo histórico de Edwin Hubble sobre la relación distancia–velocidad radial y expansión cósmica en nebulosas extragalácticas, sin abordar la taxonomía ni clasificación morfológica."
+  }
+]
